@@ -14,4 +14,6 @@ Sorszám: `1` = délelőtti, `2` = esti poszt. Ha egy napra nincs mappa, a Make 
 ## Szabályok
 - Ár, napszám, ellátás csak a wayziotravel.hu adott út-oldaláról (soha nem becsült).
 - Képek: Pexels (ingyenes, forrás a `poszt.json`-ban) vagy saját Wayzio-felvétel.
+- Insta-felhívás: „Írd be kommentbe: UTAZÁS” (egy ManyChat-szabály kezeli).
+- Csak hétköznap (H–P) van poszt, napi kettő: 1 = 10:00, 2 = 18:00.
 - Semmi titkos adat (jelszó, kulcs, token) nem kerülhet ide – a tároló nyilvános.
