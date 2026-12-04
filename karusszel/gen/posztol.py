@@ -63,10 +63,12 @@ def cel_mappa(cel):
         return cel.strip("/")
     # Az ütemező téli és nyári időre is indul (UTC-ben dupla időpont); csak magyar 12 és 19 órakor posztolunk.
     most = dt.datetime.now(ZoneInfo("Europe/Budapest"))
-    if most.hour not in (12, 19):
-        print(f"Most magyar idő szerint {most:%H:%M} van – ez nem posztolási időpont, kihagyom.")
+    # A GitHub ütemezője akár egy órát is késhet, ezért nem pontos órát nézünk, hanem idősávot:
+    # 12:00–18:59 között a nap 1. posztja, 19:00 után a 2. Ami már kint van, azt a mar_kint_van() kiszűri.
+    if most.hour < 12:
+        print(f"Most magyar idő szerint {most:%H:%M} van – még nincs posztolási idő, kihagyom.")
         sys.exit(0)
-    return f"{most.date().isoformat()}/{1 if most.hour == 12 else 2}"
+    return f"{most.date().isoformat()}/{1 if most.hour < 19 else 2}"
 
 
 def poszt_adat(mappa):

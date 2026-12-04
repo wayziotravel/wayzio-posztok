@@ -3,10 +3,10 @@ on:
   schedule:
     # Magyar idő szerint 12:00 és 19:00. Téli időben 11 és 18 UTC, nyári időben 10 és 17 UTC;
     # a szkript magyar idő szerint dönti el, melyik futás posztol, a másik kihagy.
-    # A GitHub az egész órás indításokat gyakran késlelteti vagy kihagyja, ezért óránként háromszor próbálkozunk.
-    # Ami már kint van, azt a szkript nem posztolja újra (a leírás alapján ellenőrzi).
-    - cron: "7,27,47 10,11 * * *"
-    - cron: "7,27,47 17,18 * * *"
+    # A GitHub ütemezője késhet vagy kihagyhat futásokat, ezért napközben félóránként próbálkozunk.
+    # A szkript idősáv alapján dönt (12:00-tól az 1., 19:00-tól a 2. poszt), és ami már kint van,
+    # azt nem posztolja újra (a leírás alapján ellenőrzi).
+    - cron: "2,32 10-22 * * *"
   workflow_dispatch:
     inputs:
       cel:
