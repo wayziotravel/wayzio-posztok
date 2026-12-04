@@ -1,0 +1,275 @@
+{
+ "slug": "olasz-7",
+ "orszag": "Olaszország",
+ "orszag_nagy": "OLASZ",
+ "napok": 7,
+ "ut": "Olasz klasszikus",
+ "ut_link": "https://wayziotravel.hu/utak/olaszorszag/olasz-klasszikus",
+ "orszag_link": "https://wayziotravel.hu/utak/olaszorszag",
+ "ig_szoveg": "7 nap Olaszországban: Róma, Firenze, Velence, ahogy az első olasz utad legyen 🇮🇹\n\nColosseum és Vatikán, aztán gyorsvasúttal Firenzébe a Dóm és a naplemente miatt, végül Velence csatornái és Burano színes házai. 210 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #olaszország #olaszutazás #utazás #útiterv",
+ "fb_szoveg": "7 nap Olaszországban: Róma, Firenze, Velence, ahogy az első olasz utad legyen 🇮🇹\n\nRóma, Firenze és Velence gyorsvasúttal, egy hét alatt. 210 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/olaszorszag\nEz a 7 napos út: https://wayziotravel.hu/utak/olaszorszag/olasz-klasszikus",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🏛️ Róma: https://www.getyourguide.com/s/?q=Rome&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n⛪ Vatikán: https://www.getyourguide.com/s/?q=Vatican Museums&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🎨 Firenze: https://www.getyourguide.com/s/?q=Florence&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🛶 Velence: https://www.getyourguide.com/s/?q=Venice&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🌈 Burano: https://www.getyourguide.com/s/?q=Burano&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "210 000 Ft",
+ "terkep": {
+  "iso": "ITA",
+  "sorrend": [
+   "Róma",
+   "Firenze",
+   "Velence"
+  ],
+  "kor": false,
+  "varosok": {
+   "Róma": [
+    41.9,
+    12.5,
+    26,
+    12,
+    "start"
+   ],
+   "Firenze": [
+    43.77,
+    11.26,
+    -24,
+    10,
+    "end"
+   ],
+   "Velence": [
+    45.44,
+    12.33,
+    26,
+    -10,
+    "start"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 34206528,
+   "pos": "50% 50%",
+   "alcim": "Róma · Firenze · Velence"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "7 nap · 3 város",
+   "szoveg": "A legtöbb első olasz út így néz ki, és jó okkal: a három város között gyorsvasúttal csak másfél-két óra az út.",
+   "w": 760,
+   "h": 850
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a hét",
+   "napok": [
+    [
+     "1",
+     "Érkezés Rómába",
+     "Esti séta: Trevi-kút, Pantheon, Piazza Navona."
+    ],
+    [
+     "2",
+     "Ókori Róma",
+     "Colosseum, Forum Romanum, este Trastevere."
+    ],
+    [
+     "3",
+     "Vatikán",
+     "Vatikáni Múzeumok, Sixtusi-kápolna, Szent Péter."
+    ],
+    [
+     "4",
+     "Firenze",
+     "Dóm, Ponte Vecchio, naplemente a Piazzale Michelangelón."
+    ],
+    [
+     "5",
+     "Firenze",
+     "Uffizi, Dávid-szobor, toszkán ebéd."
+    ],
+    [
+     "6",
+     "Velence",
+     "Szent Márk tér, gondola, délután Burano."
+    ],
+    [
+     "7",
+     "Hazautazás",
+     "Repülés Velencéből."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 13092365,
+   "pos": "50% 50%",
+   "nap": "1–3. nap",
+   "nev": "RÓMA",
+   "jelmondat": "Minden sarkon kétezer év történelem",
+   "honnan": "Budapestről, közvetlen járattal",
+   "ido": "~2 óra",
+   "meret": 250
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 15562413,
+   "pos": "50% 50%",
+   "cim": "Róma",
+   "bevezeto": "Rómában gyalogolj: a legszebb helyek a belvárosban pár percre vannak egymástól.",
+   "sorok": [
+    [
+     "Colosseum",
+     "Az időpontos jeggyel a Forum Romanum és a Palatinus is benne van."
+    ],
+    [
+     "Trevi-kút",
+     "Késő este vagy kora reggel: napközben nem fér el az ember."
+    ],
+    [
+     "Trastevere",
+     "Macskaköves utcák, borostyános házak, este itt vacsorázz."
+    ]
+   ],
+   "extra_cim": "Helyi kedvenc",
+   "extra": "Egy <b>carbonara</b> vagy <b>cacio e pepe</b> egy kis trattoriában, aztán fagylalt sétálás közben."
+  },
+  {
+   "tipus": "duo",
+   "cim": "Még két kedvenc Rómában",
+   "elemek": [
+    {
+     "kep": 5659303,
+     "pos": "50% 50%",
+     "cimke": "Fél nap",
+     "nev": "VATIKÁN",
+     "szoveg": "A Sixtusi-kápolna és a Szent Péter-bazilika kupolája, ahonnan az egész várost látod."
+    },
+    {
+     "kep": 12268449,
+     "pos": "50% 50%",
+     "cimke": "Este",
+     "nev": "PIAZZA NAVONA",
+     "szoveg": "Bernini szökőkútjai, utcazenészek és egy aperitivo a téren."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 7042552,
+   "pos": "40% 50%",
+   "nap": "4–5. nap",
+   "nev": "FIRENZE",
+   "jelmondat": "A reneszánsz bölcsője, egy kézben elfér",
+   "honnan": "Rómából gyorsvasúttal",
+   "ido": "~1,5 óra",
+   "meret": 250
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 4179480,
+   "pos": "50% 50%",
+   "cim": "Firenze",
+   "bevezeto": "Firenze kicsi és gyalog bejárható, de tele van múzeumokkal. Ide kell a legtöbb előre foglalt jegy.",
+   "sorok": [
+    [
+     "Dóm",
+     "Brunelleschi kupolája. 463 lépcső vezet fel, de a kilátás minden lépést megér."
+    ],
+    [
+     "Uffizi",
+     "Botticelli Vénusz születése és Leonardo festményei egy épületben."
+    ],
+    [
+     "Accademia",
+     "Michelangelo Dávidja, élőben sokkal nagyobb, mint gondolnád."
+    ]
+   ],
+   "extra_cim": "Toszkán íz",
+   "extra": "Ebédre egy <b>bistecca alla fiorentina</b> vagy egy lampredottós szendvics a Mercato Centrale-ben."
+  },
+  {
+   "tipus": "duo",
+   "cim": "Firenze kedvencei",
+   "elemek": [
+    {
+     "kep": 36435317,
+     "pos": "50% 50%",
+     "cimke": "Naplementekor",
+     "nev": "PONTE VECCHIO",
+     "szoveg": "A középkori híd ötvösboltokkal, alatta az Arno aranyban."
+    },
+    {
+     "kep": 17565287,
+     "pos": "50% 50%",
+     "cimke": "Este",
+     "nev": "PIAZZALE MICHELANGELO",
+     "szoveg": "Innen látod egyben a várost a Dómmal. Vigyél egy üveg bort."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 10002258,
+   "pos": "50% 50%",
+   "nap": "6–7. nap",
+   "nev": "VELENCE",
+   "jelmondat": "Autó nélküli város a vízen",
+   "honnan": "Firenzéből gyorsvasúttal",
+   "ido": "~2 ó 15 p",
+   "meret": 250
+  },
+  {
+   "tipus": "duo",
+   "cim": "Velence kedvencei",
+   "elemek": [
+    {
+     "kep": 417344,
+     "pos": "50% 50%",
+     "cimke": "~45 perc vaporettóval",
+     "nev": "BURANO",
+     "szoveg": "Szivárványszínű halászházak a csatornák mentén. Délután a legszebb a fény."
+    },
+    {
+     "kep": 38507258,
+     "pos": "50% 50%",
+     "cimke": "Kora reggel",
+     "nev": "SZENT MÁRK TÉR",
+     "szoveg": "Reggel 8-kor még a galambok és a gondolák vannak csak a téren."
+    }
+   ]
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Jegyek előre",
+     "Colosseum, Vatikán, Uffizi és Dávid: időpontra szólnak, és hetekkel előre elfogynak."
+    ],
+    [
+     "Vonatjegy",
+     "A Frecciarossa- és az Italo-jegy előre foglalva akár fele annyiba kerül."
+    ],
+    [
+     "Kávé a pultnál",
+     "Állva, a pultnál feleannyi, mint asztalnál ülve. Így iszik minden olasz."
+    ],
+    [
+     "Mikor menj?",
+     "Április–június vagy szeptember–október: kellemes idő, kevesebb turista."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 14962475,
+   "pos": "50% 50%",
+   "benne": [
+    "Budapest–Róma és Velence–Budapest repülőjegy, feladott poggyásszal",
+    "6 éjszaka szállás reggelivel",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}
