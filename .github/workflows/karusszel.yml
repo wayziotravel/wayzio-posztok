@@ -1,0 +1,29 @@
+name: Karusszel-képek
+on:
+  schedule:
+    - cron: "30 3 * * *"   # minden nap 04:30 (téli magyar idő)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Függőségek
+        run: |
+          pip install playwright pillow
+          python -m playwright install --with-deps chromium
+      - name: Mai és holnapi karusszelek
+        run: python karusszel/gen/napi.py ki
+      - name: Feltöltés a karusszel-kepek ágra
+        run: |
+          mkdir -p ki && cd ki
+          echo "Ez az ág automatikusan készül (karusszel.yml), ne szerkeszd kézzel." > README.md
+          git init -q -b karusszel-kepek
+          git config user.name "wayzio-bot"
+          git config user.email "info@wayziotravel.hu"
+          git add -A && git commit -qm "Karusszel-képek $(date +%F)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" karusszel-kepek

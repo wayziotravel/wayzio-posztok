@@ -17,3 +17,10 @@ Sorszám: `1` = délelőtti, `2` = esti poszt. Ha egy napra nincs mappa, a Make 
 - Insta-felhívás: „Írd be kommentbe: UTAZÁS” (egy ManyChat-szabály kezeli).
 - Csak hétköznap (H–P) van poszt, napi kettő: 1 = 10:00, 2 = 18:00.
 - Semmi titkos adat (jelszó, kulcs, token) nem kerülhet ide – a tároló nyilvános.
+
+## Útvonal-karusszelek (`karusszel/`)
+Minden weboldalas útból egy 14–16 diás Instagram/Facebook-karusszel, naponta kettő (hétvégén is).
+- `karusszel/spec/<út>.json` – egy út tartalma (diák szövege, Pexels-képazonosítók, térkép, kommentek)
+- `karusszel/sorrend.json` – melyik nap melyik út megy
+- `karusszel/gen/` – renderelő (`render.py`), napi futtató (`napi.py`), térképek, betűk
+- A kész képek a `karusszel-kepek` ágra kerülnek (GitHub Actions, minden hajnalban). A Make innen olvas – lásd `karusszel/MAKE.md`.

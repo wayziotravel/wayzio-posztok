@@ -1,0 +1,276 @@
+{
+ "slug": "japan-10",
+ "orszag": "Japán",
+ "orszag_nagy": "JAPÁN",
+ "napok": 10,
+ "ut": "Arany útvonal",
+ "ut_link": "https://wayziotravel.hu/utak/japan/arany-utvonal",
+ "orszag_link": "https://wayziotravel.hu/utak/japan",
+ "ig_szoveg": "10 nap Japánban: a klasszikus első kör, amit a legtöbben választanak 🇯🇵\n\nTokió, egy éjszaka ryokanban a Fuji közelében, Kiotó templomai, Nara szarvasai és Oszaka utcai konyhája. 660 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #japán #japánutazás #utazás #útiterv",
+ "fb_szoveg": "10 nap Japánban: a klasszikus első kör 🇯🇵\n\nTokió, ryokan a Fuji közelében, Kiotó, Nara és Oszaka. 660 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes japán útvonalunk: https://wayziotravel.hu/utak/japan\nEz a 10 napos út: https://wayziotravel.hu/utak/japan/arany-utvonal",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🏯 Tokió: https://www.getyourguide.com/s/?q=Tokyo&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🗻 Hakone: https://www.getyourguide.com/s/?q=Hakone&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n⛩️ Kiotó: https://www.getyourguide.com/s/?q=Kyoto&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🦌 Nara: https://www.getyourguide.com/s/?q=Nara&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🍜 Oszaka: https://www.getyourguide.com/s/?q=Osaka&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "660 000 Ft",
+ "terkep": {
+  "iso": "JPN",
+  "sorrend": [
+   "Tokió",
+   "Hakone",
+   "Kiotó",
+   "Nara",
+   "Oszaka"
+  ],
+  "kor": false,
+  "varosok": {
+   "Tokió": [
+    35.68,
+    139.69,
+    30,
+    -8,
+    "start"
+   ],
+   "Hakone": [
+    35.23,
+    139.02,
+    6,
+    54,
+    "middle"
+   ],
+   "Kiotó": [
+    35.01,
+    135.77,
+    -10,
+    -30,
+    "end"
+   ],
+   "Nara": [
+    34.68,
+    135.8,
+    24,
+    44,
+    "start"
+   ],
+   "Oszaka": [
+    34.69,
+    135.5,
+    -26,
+    36,
+    "end"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 6547831,
+   "pos": "50% 70%",
+   "alcim": "5 állomás · Tokiótól Oszakáig"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "10 nap · 5 állomás",
+   "szoveg": "Az első japán utak klasszikusa: Tokió, egy éjszaka ryokanban a Fuji közelében, Kiotó templomai és Oszaka utcai konyhája.",
+   "w": 1000,
+   "h": 800
+  },
+  {
+   "tipus": "kartya",
+   "kep": 2816904,
+   "pos": "45% 50%",
+   "nap": "1–4. nap",
+   "nev": "TOKIÓ",
+   "jelmondat": "Neonfények és csendes szentélyek egyetlen városban",
+   "honnan": "Budapestről, egy átszállással",
+   "ido": "~14 óra",
+   "meret": 250
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 33110380,
+   "pos": "50% 40%",
+   "cim": "Tokió",
+   "bevezeto": "Az első este csak sétálj Shinjukuban, és ülj be egy apró izakajába az Omoide Yokochóban.",
+   "sorok": [
+    [
+     "A régi Tokió",
+     "Asakusa és a Senso-ji kora reggel, aztán az Ueno park és a csendes Yanaka negyed."
+    ],
+    [
+     "A modern Tokió",
+     "Shibuya kereszteződése, Harajuku és a Meiji-szentély erdeje."
+    ],
+    [
+     "Esti kilátás",
+     "A napot zárd egy kilátóban: alattad a világ egyik legnagyobb városa."
+    ]
+   ],
+   "extra_cim": "Tipp",
+   "extra": "A nagy látnivalókat reggel 9 előtt nézd meg. Délután már tömött minden."
+  },
+  {
+   "tipus": "duo",
+   "cim": "Kirándulás Tokióból",
+   "elemek": [
+    {
+     "kep": 34417837,
+     "pos": "50% 50%",
+     "cimke": "~2 óra vonattal",
+     "nev": "NIKKÓ",
+     "szoveg": "Díszes szentélyek a cédruserdőben, a folyó fölött a piros Sinkjó híddal."
+    },
+    {
+     "kep": 8285082,
+     "pos": "60% 40%",
+     "cimke": "~1 óra vonattal",
+     "nev": "KAMAKURA",
+     "szoveg": "A hatalmas bronz Nagy Buddha, templomok, és a tengerpart egy köpésre."
+    }
+   ]
+  },
+  {
+   "tipus": "duo",
+   "cim": "Még két kedvenc Tokióban",
+   "elemek": [
+    {
+     "kep": 2816903,
+     "pos": "50% 50%",
+     "cimke": "Este",
+     "nev": "SHIBUYA",
+     "szoveg": "Esőben a legszebb: a neonok visszatükröződnek az esernyők tengerén."
+    },
+    {
+     "kep": 36958111,
+     "pos": "50% 50%",
+     "cimke": "Bármikor",
+     "nev": "AMEYOKO",
+     "szoveg": "Zsúfolt piacutca Uenóban, olcsó utcai kajával és helyi hangulattal."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 1571746,
+   "pos": "40% 50%",
+   "nap": "5. nap",
+   "nev": "HAKONE",
+   "jelmondat": "Hegyi vasút, hajó az Asi-tavon, éjjel ryokan és onszen",
+   "honnan": "Tokióból vonattal",
+   "ido": "~1,5 óra",
+   "meret": 250
+  },
+  {
+   "tipus": "kartya",
+   "kep": 18848790,
+   "pos": "50% 40%",
+   "nap": "6–7. nap",
+   "nev": "KIOTÓ",
+   "jelmondat": "Ezer évig volt Japán fővárosa, és ma is érződik",
+   "honnan": "Hakonéból sinkanszennel",
+   "ido": "~2,5 óra",
+   "meret": 250
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 6547836,
+   "pos": "50% 50%",
+   "cim": "Kiotó",
+   "bevezeto": "Délelőtt sinkanszen, délután már a Fusimi Inari kapui alatt sétálsz. Kiotóban korán kelj.",
+   "sorok": [
+    [
+     "Fusimi Inari",
+     "Több ezer narancssárga torii kapu fut fel a hegyre."
+    ],
+    [
+     "Gion és Ponto-csó",
+     "Esti séta a gésák negyedében és a folyóparti keskeny sikátorban."
+    ],
+    [
+     "Arasijama",
+     "A bambuszerdő kora reggel, mielőtt megérkeznek a buszok."
+    ]
+   ],
+   "extra_cim": "7. nap délután",
+   "extra": "Az <b>Aranypavilon</b>, aztán a <b>Higasijama</b> negyed lejtős utcái a Jaszaka-pagodáig."
+  },
+  {
+   "tipus": "kartya",
+   "kep": 6547839,
+   "pos": "50% 45%",
+   "nap": "8. nap",
+   "nev": "NARA",
+   "jelmondat": "Szelíd szarvasok és a Tódaidzsi óriás Buddhája",
+   "honnan": "Kiotóból vonattal",
+   "ido": "~45 perc",
+   "meret": 250
+  },
+  {
+   "tipus": "kartya",
+   "kep": 4058530,
+   "pos": "50% 50%",
+   "nap": "8–10. nap",
+   "nev": "OSZAKA",
+   "jelmondat": "Japán konyhája, egy utolsó este a neonok alatt",
+   "honnan": "Narából vonattal",
+   "ido": "~40 perc",
+   "meret": 250
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 1440476,
+   "pos": "65% 50%",
+   "cim": "Oszaka",
+   "bevezeto": "Oszakában az evés a fő program. Az utolsó estéket töltsd itt, és ne spórolj a kóstolással.",
+   "sorok": [
+    [
+     "Dotonbori",
+     "Neonok a csatorna mentén, takojaki és okonomijaki minden sarkon."
+    ],
+    [
+     "Oszakai vár",
+     "A park tavasszal cseresznyevirágban úszik, a toronyból körbelátod a várost."
+    ],
+    [
+     "Kuromon piac",
+     "Friss tengeri herkentyűk, grillezett fésűkagyló és wagyu-nyárs."
+    ]
+   ],
+   "extra_cim": "Utolsó este",
+   "extra": "Menj fel az <b>Umeda Sky Building</b> tetőteraszára: 360 fokos kilátás a város fényeire."
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Suica kártya",
+     "Telefonra is felteheted: ezzel fizetsz metrón, vonaton és a kisboltban is."
+    ],
+    [
+     "JR Pass vagy külön jegy?",
+     "Erre az útvonalra a külön sinkanszenjegyek általában olcsóbbak. Mi kiszámoljuk neked."
+    ],
+    [
+     "Mikor menj?",
+     "Tavasszal a cseresznyevirágzás, ősszel a színes juharfák miatt a legszebb."
+    ],
+    [
+     "Készpénz",
+     "Kártyával szinte mindenhol fizethetsz, de a kis éttermekbe és templomokba vigyél jent is."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 36958103,
+   "pos": "50% 30%",
+   "benne": [
+    "Budapest–Tokió és Oszaka–Budapest repülőjegy, feladott poggyásszal",
+    "9 éjszaka szállás reggelivel, 1 éjszaka ryokanban vacsorával",
+    "Vonatjegyek a helyszínek között (sinkanszen és helyi vonatok)",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

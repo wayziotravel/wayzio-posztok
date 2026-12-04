@@ -1,0 +1,297 @@
+{
+ "slug": "izland-14",
+ "orszag": "Izland",
+ "orszag_nagy": "IZLAND",
+ "napok": 14,
+ "ut": "Izland nagy kör",
+ "ut_link": "https://wayziotravel.hu/utak/izland/izland-nagy-kor",
+ "orszag_link": "https://wayziotravel.hu/utak/izland",
+ "ig_szoveg": "14 nap Izlandon, körbe az egész szigeten, a nyugati fjordokkal együtt 🇮🇸\n\nVízesések a déli parton, jéghegyek Jökulsárlónban, halászfalvak keleten, bálnák északon, lundák a nyugati fjordokban és a Kirkjufell a végén. Bérautóval, 880 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #izland #izlandiutazás #utazás #útiterv",
+ "fb_szoveg": "14 nap Izlandon, körbe az egész szigeten 🇮🇸\n\nDéli part, Jökulsárlón, keleti fjordok, Mývatn, nyugati fjordok és Snæfellsnes. 880 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes izlandi útvonalunk: https://wayziotravel.hu/utak/izland\nEz a 14 napos kör: https://wayziotravel.hu/utak/izland/izland-nagy-kor",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🏙️ Reykjavík: https://www.getyourguide.com/s/?q=Reykjavik&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🧊 Jökulsárlón: https://www.getyourguide.com/s/?q=Jokulsarlon&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🥾 Gleccsertúra: https://www.getyourguide.com/s/?q=glacier hike Iceland&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🐋 Bálnales Húsavík: https://www.getyourguide.com/s/?q=Husavik whale watching&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n♨️ Mývatn: https://www.getyourguide.com/s/?q=Myvatn&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "880 000 Ft",
+ "terkep": {
+  "iso": "ISL",
+  "sorrend": [
+   "Reykjavík",
+   "Vík",
+   "Jökulsárlón",
+   "Keleti fjordok",
+   "Mývatn",
+   "Akureyri",
+   "Nyugati fjordok",
+   "Snæfellsnes"
+  ],
+  "kor": true,
+  "varosok": {
+   "Reykjavík": [
+    64.146,
+    -21.94,
+    22,
+    44,
+    "start"
+   ],
+   "Vík": [
+    63.419,
+    -19.006,
+    0,
+    52,
+    "middle"
+   ],
+   "Jökulsárlón": [
+    64.048,
+    -16.18,
+    10,
+    50,
+    "middle"
+   ],
+   "Keleti fjordok": [
+    65.26,
+    -14.01,
+    -24,
+    52,
+    "end"
+   ],
+   "Mývatn": [
+    65.6,
+    -16.99,
+    16,
+    46,
+    "start"
+   ],
+   "Akureyri": [
+    65.68,
+    -18.09,
+    -6,
+    -26,
+    "end"
+   ],
+   "Nyugati fjordok": [
+    66.07,
+    -23.13,
+    24,
+    -18,
+    "start"
+   ],
+   "Snæfellsnes": [
+    64.92,
+    -23.25,
+    0,
+    52,
+    "middle"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 28130160,
+   "pos": "50% 60%",
+   "alcim": "8 állomás · körbe a szigeten"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "14 nap · 8 állomás",
+   "szoveg": "Körbe az egész szigeten, a nyugati fjordok vad, kevéssé látogatott vidékével együtt. Bérautóval, a saját tempódban: két hét, kompromisszumok nélkül.",
+   "w": 1000,
+   "h": 760
+  },
+  {
+   "tipus": "kartya",
+   "kep": 18121485,
+   "pos": "50% 55%",
+   "nap": "1–2. nap",
+   "nev": "REYKJAVÍK",
+   "jelmondat": "Színes házak, a Hallgrímskirkja és egy kis város nagy hangulattal",
+   "honnan": "Budapestről közvetlen járattal",
+   "ido": "~4 óra",
+   "meret": 230
+  },
+  {
+   "tipus": "duo",
+   "cim": "Az Arany kör",
+   "elemek": [
+    {
+     "kep": 6178097,
+     "pos": "50% 50%",
+     "cimke": "Reykjavíkból ~2 óra",
+     "nev": "GULLFOSS",
+     "szoveg": "Kétlépcsős vízesés, ami egy szurdokba zuhan. Napsütésben szivárvány is jár hozzá."
+    },
+    {
+     "kep": 5111069,
+     "pos": "50% 50%",
+     "cimke": "Gullfosstól ~10 perc",
+     "nev": "GEYSIR",
+     "szoveg": "A Strokkur gejzír pár percenként tör ki. Állj a széllel szemben, ne háttal."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 31851520,
+   "pos": "40% 50%",
+   "nap": "3–4. nap",
+   "nev": "VÍK",
+   "jelmondat": "Fekete homok, bazaltoszlopok és vízesések a déli parton",
+   "honnan": "Reykjavíkból autóval",
+   "ido": "~2,5 óra",
+   "meret": 250
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 12708175,
+   "pos": "30% 50%",
+   "cim": "A déli part",
+   "bevezeto": "A déli part Izland legszebb szakasza: fél óránként megállsz egy vízesésnél.",
+   "sorok": [
+    [
+     "Seljalandsfoss",
+     "Ez az a vízesés, amelyiket hátulról is körbesétálhatod. Vigyél esőkabátot."
+    ],
+    [
+     "Skógafoss",
+     "60 méteres zúdulás, mellette lépcső vezet fel a tetejére."
+    ],
+    [
+     "Reynisfjara",
+     "Fekete homokos part bazaltoszlopokkal. A hullámok erősek, ne menj közel a vízhez."
+    ]
+   ],
+   "extra_cim": "Különleges élmény",
+   "extra": "<b>Gleccsertúra</b> hágóvassal és vezetővel: jégbarlangok és kék hasadékok testközelből."
+  },
+  {
+   "tipus": "kartya",
+   "kep": 29213510,
+   "pos": "50% 50%",
+   "nap": "5. nap",
+   "nev": "JÖKULSÁRLÓN",
+   "jelmondat": "Úszó jéghegyek a gleccserlagúnán, mellette a Gyémánt-part",
+   "honnan": "Víkből autóval",
+   "ido": "~2,5 óra",
+   "meret": 180
+  },
+  {
+   "tipus": "kartya",
+   "kep": 20126774,
+   "pos": "50% 60%",
+   "nap": "6. nap",
+   "nev": "KELETI FJORDOK",
+   "jelmondat": "Halászfalvak, csend és szinte egy turista sem",
+   "honnan": "Jökulsárlónból autóval",
+   "ido": "~4 óra",
+   "meret": 180
+  },
+  {
+   "tipus": "kartya",
+   "kep": 27197380,
+   "pos": "50% 50%",
+   "nap": "7–9. nap",
+   "nev": "ÉSZAK",
+   "jelmondat": "Vulkáni tájak, óriási vízesések és bálnák",
+   "honnan": "A keleti fjordokból autóval",
+   "ido": "~2,5 óra",
+   "meret": 250
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 16022216,
+   "pos": "50% 50%",
+   "cim": "Mývatn és környéke",
+   "bevezeto": "Északon a táj teljesen más: lávamezők, gőzölgő földek és Európa egyik legerősebb vízesése.",
+   "sorok": [
+    [
+     "Mývatn",
+     "Vulkáni tó pszeudokráterekkel, este fürdés a Mývatn Nature Baths meleg vizében."
+    ],
+    [
+     "Dettifoss",
+     "Hatalmas, szürke vízfal. A hangját előbb hallod, mint ahogy meglátod."
+    ],
+    [
+     "Goðafoss",
+     "Az „istenek vízesése”, egyenesen az út mellett."
+    ]
+   ],
+   "extra_cim": "Különleges élmény",
+   "extra": "<b>Bálnales Húsavíkból</b>: nyáron szinte biztos, hogy látsz bálnát."
+  },
+  {
+   "tipus": "duo",
+   "cim": "Még két kedvenc északon",
+   "elemek": [
+    {
+     "kep": 32636533,
+     "pos": "50% 50%",
+     "cimke": "9. nap",
+     "nev": "AKUREYRI",
+     "szoveg": "Észak fővárosa: kávézók, botanikus kert és fjord a város előtt."
+    },
+    {
+     "kep": 4338107,
+     "pos": "50% 50%",
+     "cimke": "Bálnales",
+     "nev": "HÚSAVÍK",
+     "szoveg": "Hajóval ki a Skjálfandi-öbölbe, ahol hosszúszárnyú bálnák úsznak."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 27205009,
+   "pos": "50% 50%",
+   "nap": "10–12. nap",
+   "nev": "NYUGATI FJORDOK",
+   "jelmondat": "Izland legvadabb, legkevésbé látogatott vidéke",
+   "honnan": "Akureyriből autóval",
+   "ido": "egész napos út",
+   "meret": 165
+  },
+  {
+   "tipus": "duo",
+   "cim": "Ezért éri meg a kitérő",
+   "elemek": [
+    {
+     "kep": 28744728,
+     "pos": "50% 40%",
+     "cimke": "Nyáron",
+     "nev": "LÁTRABJARG",
+     "szoveg": "Európa legnyugatibb pontja, madárszirt, ahol a lundák pár méterre ülnek tőled."
+    },
+    {
+     "kep": 12504205,
+     "pos": "50% 50%",
+     "cimke": "Patreksfjörður mellett",
+     "nev": "BA 64",
+     "szoveg": "Rozsdás hajóroncs a parton, Izland egyik legfotogénebb látványa."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 39103198,
+   "pos": "55% 50%",
+   "nap": "13. nap",
+   "nev": "SNÆFELLSNES",
+   "jelmondat": "A Kirkjufell, lávamezők és egész Izland egy félszigeten",
+   "honnan": "Komppal a fjordokból",
+   "ido": "~2,5 óra",
+   "meret": 170
+  },
+  {
+   "tipus": "ar",
+   "kep": 16047146,
+   "pos": "50% 40%",
+   "benne": [
+    "Budapest–Reykjavík retúr repülőjegy, feladott poggyásszal",
+    "13 éjszaka szállás vendégházakban, reggelivel",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}
