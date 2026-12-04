@@ -5,6 +5,7 @@ on:
   workflow_dispatch: {}
 permissions:
   contents: write
+  issues: write
 jobs:
   render:
     runs-on: ubuntu-latest
@@ -27,3 +28,16 @@ jobs:
           git config user.email "info@wayziotravel.hu"
           git add -A && git commit -qm "Karusszel-képek $(date +%F)"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" karusszel-kepek
+      - name: Készlet-ellenőrzés (figyelmeztetés, ha 7 napnál kevesebb maradt)
+        id: keszlet
+        run: python karusszel/gen/keszlet.py
+      - name: Figyelmeztető issue
+        if: steps.keszlet.outputs.figyelmeztetes == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          CIM="Karusszel-sor: kevesebb mint egy hétre elég"
+          if [ -z "$(gh issue list --repo ${{ github.repository }} --state open --search "$CIM in:title" --json number --jq '.[].number')" ]; then
+            gh issue create --repo ${{ github.repository }} --title "$CIM" \
+              --body "A karusszel-sorban már csak kb. ${{ steps.keszlet.outputs.maradt_nap }} napnyi poszt van (utolsó nap: ${{ steps.keszlet.outputs.utolso }}). Új utakat kell a karusszel/sorrend.json végére tenni. Ha pótoltad, zárd le ezt az issue-t."
+          fi

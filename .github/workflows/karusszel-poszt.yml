@@ -1,8 +1,10 @@
 name: Karusszel-posztolás (Instagram)
 on:
   schedule:
-    - cron: "0 11 * * *"   # 12:00 magyar téli idő – a nap 1. posztja
-    - cron: "0 19 * * *"   # 20:00 magyar téli idő – a nap 2. posztja
+    # Magyar idő szerint 12:00 és 19:00. Téli időben 11 és 18 UTC, nyári időben 10 és 17 UTC;
+    # a szkript magyar idő szerint dönti el, melyik futás posztol, a másik kihagy.
+    - cron: "0 10,11 * * *"
+    - cron: "0 17,18 * * *"
   workflow_dispatch:
     inputs:
       cel:

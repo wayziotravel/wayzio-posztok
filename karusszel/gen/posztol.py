@@ -4,7 +4,7 @@
 Használat (GitHub Actions futtatja):
     python karusszel/gen/posztol.py <cel> [--proba]
 
-<cel>:  "auto"      → a mai poszt (déli futásnál 1., esti futásnál 2.)
+<cel>:  "auto"      → a mai poszt (12 órakor az 1., 19 órakor a 2.)
         "proba/1"   → a karusszel-kepek ág proba/1 mappája
         "2026-12-05/1" → adott nap adott posztja
 --proba: mindent létrehoz az Instagram rendszerében, de NEM posztol ki.
@@ -13,6 +13,7 @@ Titkos adatok csak környezeti változóból (GitHub Secrets): IG_TOKEN, IG_ID.
 A kulcs soha nem kerül a naplóba: csak a kérés törzsében megy, és a hibaüzenetből is kiszűrjük.
 """
 import datetime as dt, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+from zoneinfo import ZoneInfo
 
 GRAPH = "https://graph.facebook.com/v25.0"
 REPO_RAW = "https://raw.githubusercontent.com/wayziotravel/wayzio-posztok/karusszel-kepek"
@@ -60,8 +61,12 @@ def var_kesz(cid, nev, max_mp=180):
 def cel_mappa(cel):
     if cel != "auto":
         return cel.strip("/")
-    most = dt.datetime.now(dt.timezone(dt.timedelta(hours=1)))  # magyar téli idő
-    return f"{most.date().isoformat()}/{1 if most.hour < 16 else 2}"
+    # Az ütemező téli és nyári időre is indul (UTC-ben dupla időpont); csak magyar 12 és 19 órakor posztolunk.
+    most = dt.datetime.now(ZoneInfo("Europe/Budapest"))
+    if most.hour not in (12, 19):
+        print(f"Most magyar idő szerint {most:%H:%M} van – ez nem posztolási időpont, kihagyom.")
+        sys.exit(0)
+    return f"{most.date().isoformat()}/{1 if most.hour == 12 else 2}"
 
 
 def poszt_adat(mappa):
