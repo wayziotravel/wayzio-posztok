@@ -1,0 +1,277 @@
+{
+ "slug": "japan-7",
+ "orszag": "Japán",
+ "orszag_nagy": "JAPÁN",
+ "napok": 7,
+ "ut": "Tokió és Kiotó",
+ "ut_link": "https://wayziotravel.hu/utak/japan/tokio-es-kioto",
+ "orszag_link": "https://wayziotravel.hu/utak/japan",
+ "ig_szoveg": "7 nap Japánban, 2 bázissal: Tokió és Kiotó, ahogy az első utadon érdemes 🇯🇵\n\nTokió neonjai és szentélyei, egy kirándulás Nikkóba vagy Kamakurába, aztán sinkanszennel Kiotóba: Fusimi Inari, Gion, Arasijama és Nara szarvasai. 510 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #japán #japánutazás #utazás #útiterv",
+ "fb_szoveg": "7 nap Japánban, 2 bázissal: Tokió és Kiotó 🇯🇵\n\nTokió neonjai és szentélyei, egy kirándulás Nikkóba vagy Kamakurába, aztán sinkanszennel Kiotóba. 510 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes japán útvonalunk: https://wayziotravel.hu/utak/japan\nEz a 7 napos út: https://wayziotravel.hu/utak/japan/tokio-es-kioto",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🏯 Tokió: https://www.getyourguide.com/s/?q=Tokyo&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n⛩️ Nikkó: https://www.getyourguide.com/s/?q=Nikko&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🗻 Kamakura: https://www.getyourguide.com/s/?q=Kamakura&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🍵 Kiotó: https://www.getyourguide.com/s/?q=Kyoto&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🦌 Nara: https://www.getyourguide.com/s/?q=Nara&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "510 000 Ft",
+ "terkep": {
+  "iso": "JPN",
+  "sorrend": [
+   "Tokió",
+   "Kiotó"
+  ],
+  "kor": false,
+  "varosok": {
+   "Tokió": [
+    35.68,
+    139.69,
+    30,
+    -8,
+    "start"
+   ],
+   "Kiotó": [
+    35.01,
+    135.77,
+    -24,
+    -24,
+    "end"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 33110380,
+   "pos": "50% 30%",
+   "alcim": "2 bázis · Tokió és Kiotó"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "7 nap · 2 bázis",
+   "szoveg": "Az első japán út legfontosabbjai egy hétben: Tokió neonjai és szentélyei, majd Kiotó templomai és gésanegyede. Két szállás, egy sinkanszenút.",
+   "w": 1000,
+   "h": 800
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a hét",
+   "napok": [
+    [
+     "1",
+     "Érkezés Tokióba",
+     "Sindzsuku, esti kilátás a Kormányzati Épületből."
+    ],
+    [
+     "2",
+     "Klasszikus Tokió",
+     "Aszakusza, Meidzsi-szentély, Sibuja kereszteződés."
+    ],
+    [
+     "3",
+     "Modern Tokió",
+     "TeamLab, Akihabara, Ginza."
+    ],
+    [
+     "4",
+     "Nikkó vagy Kamakura",
+     "Egynapos kirándulás a városon kívül."
+    ],
+    [
+     "5",
+     "Kiotó",
+     "Fusimi Inari kapui, Gion esti sétája."
+    ],
+    [
+     "6",
+     "Arasijama és Nara",
+     "Bambuszerdő, majd a szelíd szarvasok parkja."
+    ],
+    [
+     "7",
+     "Hazautazás",
+     "Repülés Oszakából."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 2816904,
+   "pos": "45% 50%",
+   "nap": "1–4. nap",
+   "nev": "TOKIÓ",
+   "jelmondat": "Neonfények és csendes szentélyek egyetlen városban",
+   "honnan": "Budapestről, egy átszállással",
+   "ido": "~14 óra",
+   "meret": 250
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 36958111,
+   "pos": "50% 45%",
+   "cim": "Tokió",
+   "bevezeto": "Négy nap Tokióban: az egyiket mindenképp szánd egy kirándulásra a városon kívül. A többin járd be a régit és az újat.",
+   "sorok": [
+    [
+     "Sindzsuku",
+     "Az első este ingyenes kilátás a Kormányzati Épület tetejéről a fényekre."
+    ],
+    [
+     "Aszakusza",
+     "A Szenszódzsi templom és a Nakamise utca, kora reggel még nyugodtan."
+    ],
+    [
+     "Sibuja",
+     "A híres kereszteződés, pár percre tőle a Meidzsi-szentély erdeje."
+    ]
+   ],
+   "extra_cim": "Modern Tokió",
+   "extra": "<b>TeamLab</b> digitális művészet, <b>Akihabara</b> kütyüi és a <b>Ginza</b> fényes utcái egy nap alatt."
+  },
+  {
+   "tipus": "duo",
+   "cim": "Kirándulás Tokióból",
+   "elemek": [
+    {
+     "kep": 34417837,
+     "pos": "50% 50%",
+     "cimke": "~2 óra vonattal",
+     "nev": "NIKKÓ",
+     "szoveg": "Díszes szentélyek a cédruserdőben, a folyó fölött a piros Sinkjó híddal."
+    },
+    {
+     "kep": 8285082,
+     "pos": "60% 40%",
+     "cimke": "~1 óra vonattal",
+     "nev": "KAMAKURA",
+     "szoveg": "A hatalmas bronz Nagy Buddha, templomok, és a tengerpart egy köpésre."
+    }
+   ]
+  },
+  {
+   "tipus": "duo",
+   "cim": "Még két kedvenc Tokióban",
+   "elemek": [
+    {
+     "kep": 2816903,
+     "pos": "50% 50%",
+     "cimke": "Este",
+     "nev": "SIBUJA",
+     "szoveg": "Esőben a legszebb: a neonok visszatükröződnek az esernyők tengerén."
+    },
+    {
+     "kep": 6493197,
+     "pos": "40% 50%",
+     "cimke": "Kora reggel",
+     "nev": "SZENSZÓDZSI",
+     "szoveg": "Tokió legrégebbi temploma. Reggel 7-kor még szinte csak a helyiek vannak itt."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 31193853,
+   "pos": "50% 55%",
+   "nap": "5–7. nap",
+   "nev": "KIOTÓ",
+   "jelmondat": "Ezer évig volt Japán fővárosa, és ma is érződik",
+   "honnan": "Tokióból sinkanszennel",
+   "ido": "~2 ó 15 p",
+   "meret": 250
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 6547836,
+   "pos": "50% 50%",
+   "cim": "Kiotó",
+   "bevezeto": "Kiotóban korán kelj: reggel még üresek a templomok, délután vessz el a kis utcákban.",
+   "sorok": [
+    [
+     "Fusimi Inari",
+     "Több ezer narancssárga torii kapu fut fel a hegyre. Reggel 7 előtt szinte egyedül leszel."
+    ],
+    [
+     "Gion",
+     "Esti séta a gésák régi negyedében, fából épült teaházak között."
+    ],
+    [
+     "Arasijama",
+     "A bambuszerdő kora reggel, mielőtt megérkeznek a buszok."
+    ]
+   ],
+   "extra_cim": "Különleges élmény",
+   "extra": "Teaszertartás egy hagyományos teaházban: így nemcsak fotókat viszel haza Japánból."
+  },
+  {
+   "tipus": "duo",
+   "cim": "Kirándulás Kiotóból",
+   "elemek": [
+    {
+     "kep": 6547839,
+     "pos": "50% 45%",
+     "cimke": "~45 perc vonattal",
+     "nev": "NARA",
+     "szoveg": "Szelíd szarvasok a parkban és a Tódaidzsi hatalmas bronz Buddhája."
+    },
+    {
+     "kep": 4058530,
+     "pos": "50% 50%",
+     "cimke": "~30 perc vonattal",
+     "nev": "OSZAKA",
+     "szoveg": "Ha marad egy estéd: utcai kaja a Dotonbori neonjai alatt. Innen repülsz haza."
+    }
+   ]
+  },
+  {
+   "tipus": "duo",
+   "cim": "Még két kedvenc Kiotóban",
+   "elemek": [
+    {
+     "kep": 18848790,
+     "pos": "50% 40%",
+     "cimke": "Naplementekor",
+     "nev": "KIJOMIZU-DERA",
+     "szoveg": "Faterasz a hegyoldalban, alatta az egész város."
+    },
+    {
+     "kep": 6547831,
+     "pos": "50% 60%",
+     "cimke": "Este",
+     "nev": "HIGASIJAMA",
+     "szoveg": "Lejtős kis utcák a Jaszaka-pagodával. Sötétedés után a legszebb."
+    }
+   ]
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Suica kártya",
+     "Telefonra is felteheted: ezzel fizetsz metrón, vonaton és a kisboltban is."
+    ],
+    [
+     "JR Pass vagy külön jegy?",
+     "Erre az útvonalra a külön sinkanszenjegyek általában olcsóbbak. Mi kiszámoljuk neked."
+    ],
+    [
+     "Mikor menj?",
+     "Tavasszal a cseresznyevirágzás, ősszel a színes juharfák miatt a legszebb."
+    ],
+    [
+     "Készpénz",
+     "Kártyával szinte mindenhol fizethetsz, de a kis éttermekbe és templomokba vigyél jent is."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 36958103,
+   "pos": "50% 30%",
+   "benne": [
+    "Budapest–Tokió és Oszaka–Budapest repülőjegy, feladott poggyásszal",
+    "6 éjszaka szállás reggelivel",
+    "Sinkanszen-jegy Tokió–Kiotó",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}
