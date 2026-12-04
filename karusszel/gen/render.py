@@ -166,11 +166,20 @@ def render(slug, outdir, datum=None, sorszam=None, url_alap=None):
     pj = {"datum": datum, "sorszam": sorszam, "slug": slug, "ut": sp["ut"], "ut_link": sp["ut_link"],
           "kulcsszo": "ORSZÁG", "dia_db": n, "ig_szoveg": sp["ig_szoveg"], "fb_szoveg": sp["fb_szoveg"],
           "fb_komment1": sp["fb_komment1"], "fb_komment2": sp.get("fb_komment2", ""),
-          "kepek": kepek, "ig_kepek": kepek[:10] if sp.get("ig_max10") else kepek,
+          "kepek": kepek, "ig_kepek": [kepek[i] for i in ig_valogatas(sp["diak"])],
           "kepforras": "Pexels (" + ", ".join(str(x) for x in sp_ids(sp)) + ")"}
     for i, u in enumerate(kepek, 1): pj[f"kep{i}"] = u
     (outdir / "poszt.json").write_text(json.dumps(pj, ensure_ascii=False, indent=2), encoding="utf-8")
     return pj
+
+IG_MAX = 10  # a Make Instagram-modulja legfeljebb 10 képet enged egy karusszelben
+IG_SORREND = ["borito", "terkep", "cta", "ar", "kartya", "reszlet", "duo", "napok", "tippek"]
+
+def ig_valogatas(diak):
+    """Instagramra a legfontosabb 10 dia, eredeti sorrendben (Facebookra mind megy)."""
+    if len(diak) <= IG_MAX: return list(range(len(diak)))
+    rang = sorted(range(len(diak)), key=lambda i: (IG_SORREND.index(diak[i]["tipus"]), i))
+    return sorted(rang[:IG_MAX])
 
 def sp_ids(sp):
     ids = []
