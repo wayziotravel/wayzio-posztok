@@ -1,6 +1,15 @@
 {
  "_leiras": "A karusszelek sorrendje. A 'kezdes' napjától naponta két poszt megy ki (1 = délben, 2 = este), a 'sor' sorrendjében. Új utat a sor végére írj; a már kiment posztok helyét ne cseréld.",
- "kezdes": "2026-12-08",
+ "kezdes": "2026-12-05",
  "naponta": 2,
- "sor": ["japan-16", "izland-14", "japan-7", "japan-10"]
+ "sor": [
+  "japan-16",
+  "izland-14",
+  "japan-7",
+  "japan-10"
+ ],
+ "proba": [
+  "japan-7"
+ ],
+ "_proba": "A 'proba' utak a karusszel-kepek ág proba/<n>/ mappájába kerülnek, nem a napi sorba. Teszthez való."
 }

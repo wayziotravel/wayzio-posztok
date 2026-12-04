@@ -22,3 +22,6 @@ if __name__ == "__main__":
             d = nap.isoformat(); out = ki / d / str(sorszam)
             render(slug, out, d, sorszam, f"{REPO_RAW}/{d}/{sorszam}")
             print("kész:", d, sorszam, slug)
+    for i, slug in enumerate(json.load(open(ROOT / "sorrend.json")).get("proba", []), 1):
+        render(slug, ki / "proba" / str(i), "proba", i, f"{REPO_RAW}/proba/{i}")
+        print("próba kész:", i, slug)
