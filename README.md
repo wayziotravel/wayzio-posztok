@@ -24,3 +24,7 @@ Minden weboldalas útból egy 14–16 diás Instagram/Facebook-karusszel, napont
 - `karusszel/sorrend.json` – melyik nap melyik út megy
 - `karusszel/gen/` – renderelő (`render.py`), napi futtató (`napi.py`), térképek, betűk
 - A kész képek a `karusszel-kepek` ágra kerülnek (GitHub Actions, minden hajnalban). A Make innen olvas – lásd `karusszel/MAKE.md`.
+- Instagram-posztolás Make nélkül: `karusszel/gen/posztol.py` + `.github/workflows/karusszel-poszt.yml` (12:00 és 20:00).
+  Mind a 14–16 dia kimegy. Kell hozzá két GitHub Secret: `IG_TOKEN` (nem lejáró Meta oldal-kulcs) és `IG_ID`.
+  Az ütemezett posztolás csak akkor fut, ha a `KARUSSZEL_ELES` repo-változó értéke `igen`.
+  Kézi próba: Actions → Karusszel-posztolás → Run workflow, mod = proba (nem posztol ki).

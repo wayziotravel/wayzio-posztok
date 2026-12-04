@@ -1,0 +1,43 @@
+name: Karusszel-posztolás (Instagram)
+on:
+  schedule:
+    - cron: "0 11 * * *"   # 12:00 magyar téli idő – a nap 1. posztja
+    - cron: "0 19 * * *"   # 20:00 magyar téli idő – a nap 2. posztja
+  workflow_dispatch:
+    inputs:
+      cel:
+        description: "Melyik poszt? auto = a mostani; vagy pl. proba/1, 2026-12-05/1"
+        default: "proba/1"
+      mod:
+        description: "proba = nem posztol ki, csak ellenőriz; eles = kiposztol"
+        type: choice
+        options: [proba, eles]
+        default: proba
+permissions:
+  contents: read
+concurrency:
+  group: karusszel-poszt
+  cancel-in-progress: false
+jobs:
+  posztol:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Ütemezett futás – csak ha az éles posztolás be van kapcsolva
+        if: github.event_name == 'schedule' && vars.KARUSSZEL_ELES != 'igen'
+        run: echo "Az ütemezett posztolás ki van kapcsolva (KARUSSZEL_ELES változó nem 'igen')."
+      - name: Posztolás
+        if: github.event_name == 'workflow_dispatch' || vars.KARUSSZEL_ELES == 'igen'
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_ID: ${{ secrets.IG_ID }}
+          CEL: ${{ github.event.inputs.cel || 'auto' }}
+          MOD: ${{ github.event.inputs.mod || 'eles' }}
+        run: |
+          if [ "$MOD" = "proba" ]; then
+            python karusszel/gen/posztol.py "$CEL" --proba
+          else
+            python karusszel/gen/posztol.py "$CEL"
+          fi
