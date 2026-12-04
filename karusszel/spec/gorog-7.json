@@ -1,0 +1,275 @@
+{
+ "slug": "gorog-7",
+ "orszag": "Görögország",
+ "orszag_nagy": "GÖRÖG",
+ "napok": 7,
+ "ut": "Athén és a Kükládok",
+ "ut_link": "https://wayziotravel.hu/utak/gorogorszag/athen-es-a-kukladok",
+ "orszag_link": "https://wayziotravel.hu/utak/gorogorszag",
+ "ig_szoveg": "7 nap Görögországban: Athén, aztán két sziget, amit mindenki szeret 🇬🇷\n\nKora reggel az Akropolisz, komppal Naxoszra a Portara naplementéjéért és a homokos strandokért, a végén Szantorini fehér falvai a kaldera felett. 220 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #görögország #görögutazás #utazás #útiterv",
+ "fb_szoveg": "7 nap Görögországban: Athén, aztán két sziget, amit mindenki szeret 🇬🇷\n\nAthén, Naxosz homokos strandjai és Szantorini a kaldera felett. 220 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/gorogorszag\nEz a 7 napos út: https://wayziotravel.hu/utak/gorogorszag/athen-es-a-kukladok",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🏛️ Athén: https://www.getyourguide.com/s/?q=Athens&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🌅 Sounion: https://www.getyourguide.com/s/?q=Cape Sounion&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n⛵ Naxosz: https://www.getyourguide.com/s/?q=Naxos&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🍷 Szantorini: https://www.getyourguide.com/s/?q=Santorini&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "220 000 Ft",
+ "terkep": {
+  "iso": "GRC",
+  "sorrend": [
+   "Athén",
+   "Naxosz",
+   "Szantorini"
+  ],
+  "kor": false,
+  "varosok": {
+   "Athén": [
+    37.98,
+    23.73,
+    -26,
+    -26,
+    "end"
+   ],
+   "Naxosz": [
+    37.1,
+    25.38,
+    26,
+    -14,
+    "start"
+   ],
+   "Szantorini": [
+    36.42,
+    25.43,
+    26,
+    40,
+    "start"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 6604243,
+   "pos": "50% 50%",
+   "alcim": "Athén · Naxosz · Szantorini"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "7 nap · 3 állomás",
+   "szoveg": "Athén ókori öröksége után két sziget: a családias, homokos strandú Naxosz és Szantorini a kaldera felett. Két kompút, sok pihenés.",
+   "w": 900,
+   "h": 820
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a hét",
+   "napok": [
+    [
+     "1",
+     "Érkezés Athénba",
+     "Esti séta a Plakában, vacsora Akropolisz-kilátással."
+    ],
+    [
+     "2",
+     "Akropolisz",
+     "Nyitáskor fel a sziklára, utána a múzeum és a Monasztiraki piac."
+    ],
+    [
+     "3",
+     "Komppal Naxoszra",
+     "Délután strand, este a Portara naplementekor."
+    ],
+    [
+     "4",
+     "Naxosz belseje",
+     "Hegyi falvak, márványutcák, aztán a Plaka strand."
+    ],
+    [
+     "5",
+     "Szantorini",
+     "Gyorskomppal át, este séta Firában."
+    ],
+    [
+     "6",
+     "Kaldera",
+     "Hajótúra a vulkán körül, borkóstoló, naplemente Oiában."
+    ],
+    [
+     "7",
+     "Hazautazás",
+     "Repülés Szantoriniről."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 20139253,
+   "pos": "50% 50%",
+   "nap": "1–2. nap",
+   "nev": "ATHÉN",
+   "jelmondat": "A sziklán a Parthenón, alatta egy élő, zajos város",
+   "honnan": "Budapestről, közvetlen járattal",
+   "ido": "~2 óra",
+   "meret": 250
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 6924327,
+   "pos": "50% 50%",
+   "cim": "Athén",
+   "bevezeto": "Két nap pont elég Athénra, ha korán kelsz: a hőség és a tömeg is délelőtt 10 után érkezik.",
+   "sorok": [
+    [
+     "Akropolisz",
+     "Menj nyitáskor: a Parthenón és az Erechtheion még szinte üres."
+    ],
+    [
+     "Akropolisz Múzeum",
+     "Üvegpadlón sétálsz az ókori utca felett, a felső szintről látod a Parthenónt."
+    ],
+    [
+     "Plaka",
+     "Szűk sikátorok, tavernák, este a háztetőkről nézed a kivilágított sziklát."
+    ]
+   ],
+   "extra_cim": "Esti kilátás",
+   "extra": "Naplementekor a <b>Philopappou-domb</b> vagy a <b>Lükabettosz</b>: innen látod egyben az Akropoliszt és a várost."
+  },
+  {
+   "tipus": "duo",
+   "cim": "Még két kedvenc Athénban",
+   "elemek": [
+    {
+     "kep": 13356941,
+     "pos": "50% 50%",
+     "cimke": "~1,5 óra autóval",
+     "nev": "SOUNION",
+     "szoveg": "Poszeidón temploma a fok szélén. Naplementére érj oda, ez Attika legszebb látványa."
+    },
+    {
+     "kep": 3224229,
+     "pos": "50% 50%",
+     "cimke": "Délután",
+     "nev": "MONASZTIRAKI",
+     "szoveg": "Bolhapiac, utcai gyrosz, és a téren állva fölötted az Akropolisz."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 37089818,
+   "pos": "50% 50%",
+   "nap": "3–4. nap",
+   "nev": "NAXOSZ",
+   "jelmondat": "Nagy, zöld és családias: a Kükládok rejtett kedvence",
+   "honnan": "Athénból komppal",
+   "ido": "~4 óra",
+   "meret": 250
+  },
+  {
+   "tipus": "duo",
+   "cim": "Naxosz két arca",
+   "elemek": [
+    {
+     "kep": 2412693,
+     "pos": "50% 50%",
+     "cimke": "Naplementekor",
+     "nev": "PORTARA",
+     "szoveg": "Egy befejezetlen Apollón-templom kapuja a kikötő mellett. Itt nézi az egész sziget a naplementét."
+    },
+    {
+     "kep": 27852623,
+     "pos": "50% 50%",
+     "cimke": "Délután",
+     "nev": "PLAKA STRAND",
+     "szoveg": "Kilométernyi homok és kristálytiszta víz. A görög szigetek közül itt a legkönnyebb strandot találni."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 12766013,
+   "pos": "50% 50%",
+   "nap": "5–7. nap",
+   "nev": "SZANTORINI",
+   "jelmondat": "Fehér házak egy vulkán peremén",
+   "honnan": "Naxoszról gyorskomppal",
+   "ido": "~2 óra",
+   "meret": 250
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 221532,
+   "pos": "50% 50%",
+   "cim": "Szantorini",
+   "bevezeto": "Szantorinin a kaldera a főszereplő: szállj meg a peremen, és minden este a teraszodról nézd a naplementét.",
+   "sorok": [
+    [
+     "Fira–Oia ösvény",
+     "Kb. 10 km a kaldera szélén, falvakon és kápolnákon át. Reggel indulj."
+    ],
+    [
+     "Hajótúra",
+     "A vulkáni szigeten sétálsz, aztán meleg forrásban fürdesz."
+    ],
+    [
+     "Borkóstoló",
+     "A vulkáni talajon kosárformára tekert szőlőből készül az assyrtiko."
+    ]
+   ],
+   "extra_cim": "Tipp a naplementéhez",
+   "extra": "Oiában a naplemente előtt egy órával már nincs hely. Nézd inkább <b>Imerovigliből</b>, ugyanolyan szép, fele annyi emberrel."
+  },
+  {
+   "tipus": "duo",
+   "cim": "Még két kedvenc Szantorinin",
+   "elemek": [
+    {
+     "kep": 1010657,
+     "pos": "50% 50%",
+     "cimke": "Kora reggel",
+     "nev": "OIA",
+     "szoveg": "A kék kupolás templomok, amiket minden képen látsz. Reggel 8 előtt szinte csak a tiéd."
+    },
+    {
+     "kep": 3772284,
+     "pos": "50% 50%",
+     "cimke": "Gyalog",
+     "nev": "KALDERAPEREM",
+     "szoveg": "A falvak a sziklafal tetejére épültek, a lépcsők a tengerig vezetnek."
+    }
+   ]
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Kompjegy előre",
+     "Nyáron a népszerű járatok betelnek. Mi időben lefoglaljuk neked."
+    ],
+    [
+     "Mikor menj?",
+     "Május–június vagy szeptember–október: meleg tenger, kevesebb ember, jobb árak."
+    ],
+    [
+     "Akropolisz-belépő",
+     "Időpontra szól: válaszd a nyitást, és vedd meg előre online."
+    ],
+    [
+     "Szállás Szantorinin",
+     "A kalderára néző szálláson érdemes spórolni máshol: ez az út fénypontja."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 17919743,
+   "pos": "50% 50%",
+   "benne": [
+    "Budapest–Athén retúr repülőjegy, feladott poggyásszal (a végén vissza Athénba, ez is benne van)",
+    "6 éjszaka szállás reggelivel, Szantorinin kalderára néző szállással",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

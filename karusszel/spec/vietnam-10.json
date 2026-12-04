@@ -1,0 +1,272 @@
+{
+ "slug": "vietnam-10",
+ "orszag": "Vietnam",
+ "orszag_nagy": "VIETNAM",
+ "napok": 10,
+ "ut": "Vietnam ízelítő",
+ "ut_link": "https://wayziotravel.hu/utak/vietnam/vietnam-izelito",
+ "orszag_link": "https://wayziotravel.hu/utak/vietnam",
+ "ig_szoveg": "10 nap Vietnamban: óváros, karsztok, egy éjszaka a Ha Long-öbölben és Hoi An lámpásai 🇻🇳\n\nHanoi utcai konyhája, csónakkal Ninh Binh rizsföldjei között, egy éjszaka hajón a mészkőszigetek között, végül öt nap Hoi An lámpás óvárosában. 420 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #vietnam #vietnamutazás #utazás #útiterv",
+ "fb_szoveg": "10 nap Vietnamban: óváros, karsztok, egy éjszaka a Ha Long-öbölben és Hoi An lámpásai 🇻🇳\n\nHanoi, Ninh Binh, egy éjszaka a Ha Long-öbölben és Hoi An lámpásai. 420 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/vietnam\nEz a 10 napos út: https://wayziotravel.hu/utak/vietnam/vietnam-izelito",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🍜 Hanoi: https://www.getyourguide.com/s/?q=Hanoi&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🛶 Ninh Binh: https://www.getyourguide.com/s/?q=Ninh Binh&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n⛵ Ha Long-öböl: https://www.getyourguide.com/s/?q=Ha Long Bay&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🏮 Hoi An: https://www.getyourguide.com/s/?q=Hoi An&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "420 000 Ft",
+ "terkep": {
+  "iso": "VNM",
+  "sorrend": [
+   "Hanoi",
+   "Ninh Binh",
+   "Ha Long",
+   "Hoi An"
+  ],
+  "kor": false,
+  "varosok": {
+   "Hanoi": [
+    21.03,
+    105.85,
+    -24,
+    -14,
+    "end"
+   ],
+   "Ninh Binh": [
+    20.25,
+    105.97,
+    -24,
+    24,
+    "end"
+   ],
+   "Ha Long": [
+    20.95,
+    107.08,
+    24,
+    -12,
+    "start"
+   ],
+   "Hoi An": [
+    15.88,
+    108.33,
+    24,
+    10,
+    "start"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 6531912,
+   "pos": "50% 50%",
+   "alcim": "Hanoi · Ninh Binh · Ha Long · Hoi An"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "10 nap · 4 állomás",
+   "szoveg": "Északon karsztok és egy éjszaka hajón, középen Hoi An lámpásai és a tengerpart. Egy belföldi járattal.",
+   "w": 640,
+   "h": 850
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 10 nap",
+   "napok": [
+    [
+     "1",
+     "Érkezés Hanoiba",
+     "Este séta az óvárosban és a Hoan Kiem-tónál."
+    ],
+    [
+     "2",
+     "Hanoi",
+     "Irodalom temploma, vasúti utca, gasztrotúra robogóval."
+    ],
+    [
+     "3",
+     "Szabad nap",
+     "Vízibábszínház, kávézók: a tojáskávé kötelező."
+    ],
+    [
+     "4",
+     "Ninh Binh",
+     "Csónakkal Tam Cocban, kilátás a Hang Muáról."
+    ],
+    [
+     "5",
+     "Ha Long-öböl",
+     "Hajózás és kajak, éjszaka a hajón."
+    ],
+    [
+     "6–9",
+     "Hoi An",
+     "Lámpásos óváros, szabóság, bicikli, Mỹ Sơn, strand."
+    ],
+    [
+     "10",
+     "Hazautazás",
+     "Repülés Danangból."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 40479437,
+   "pos": "50% 50%",
+   "nap": "1–3. nap",
+   "nev": "HANOI",
+   "jelmondat": "Robogók, utcai konyha és ezeréves óváros",
+   "honnan": "Budapestről, egy átszállással",
+   "ido": "~15 óra",
+   "meret": 250
+  },
+  {
+   "tipus": "kartya",
+   "kep": 19578152,
+   "pos": "50% 40%",
+   "nap": "4. nap",
+   "nev": "NINH BINH",
+   "jelmondat": "A „szárazföldi Ha Long”: karsztok rizsföldekből",
+   "honnan": "Hanoiból autóval",
+   "ido": "~2 óra",
+   "meret": 220
+  },
+  {
+   "tipus": "duo",
+   "cim": "Ninh Binh kedvencei",
+   "elemek": [
+    {
+     "kep": 34739724,
+     "pos": "50% 50%",
+     "cimke": "Csónakkal ~2 óra",
+     "nev": "TAM COC",
+     "szoveg": "Evezős csónak a rizsföldek és barlangok között. Az evezős gyakran a lábával hajtja."
+    },
+    {
+     "kep": 38093102,
+     "pos": "50% 50%",
+     "cimke": "Délután",
+     "nev": "TRANG AN",
+     "szoveg": "Pagodák a víz közepén, szűk barlangok a sziklák alatt."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 30280835,
+   "pos": "50% 50%",
+   "nap": "5. nap",
+   "nev": "HA LONG",
+   "jelmondat": "Közel kétezer mészkősziget a smaragdzöld vízben",
+   "honnan": "Ninh Binhből autóval",
+   "ido": "~3 óra",
+   "meret": 250
+  },
+  {
+   "tipus": "duo",
+   "cim": "Egy éjszaka a hajón",
+   "elemek": [
+    {
+     "kep": 6871184,
+     "pos": "50% 50%",
+     "cimke": "Délután",
+     "nev": "KAJAK",
+     "szoveg": "Evezz be a sziklaívek alá a rejtett lagúnákba."
+    },
+    {
+     "kep": 5531537,
+     "pos": "50% 50%",
+     "cimke": "Este",
+     "nev": "A HAJÓ",
+     "szoveg": "Vacsora a fedélzeten, reggel tai chi a napfelkeltében."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 13222573,
+   "pos": "50% 50%",
+   "nap": "6–10. nap",
+   "nev": "HOI AN",
+   "jelmondat": "Sárga házak, selyemlámpások és lassú napok",
+   "honnan": "Hanoiból repülővel Danangba",
+   "ido": "~1,5 óra",
+   "meret": 250
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 33501215,
+   "pos": "50% 50%",
+   "cim": "Hoi An",
+   "bevezeto": "Hoi Anban öt nap sem sok: az óvárost este, a környéket biciklivel, a strandot délután járd be.",
+   "sorok": [
+    [
+     "Óváros",
+     "Este meggyulladnak a lámpások, és papírmécseseket engedsz a folyóra."
+    ],
+    [
+     "Szabóság",
+     "Egy nap alatt méretre varrnak neked öltönyt vagy ruhát."
+    ],
+    [
+     "Bicikli",
+     "Rizsföldek, bivalyok és falvak az óvárostól tíz percre."
+    ]
+   ],
+   "extra_cim": "Kirándulás",
+   "extra": "<b>Mỹ Sơn</b> dzsungelbe rejtett hindu templomai reggel, délután pihenés az <b>An Bang</b> strandon."
+  },
+  {
+   "tipus": "duo",
+   "cim": "Hoi An kedvencei",
+   "elemek": [
+    {
+     "kep": 14021776,
+     "pos": "50% 50%",
+     "cimke": "Az óvárosban",
+     "nev": "JAPÁN HÍD",
+     "szoveg": "Egy 400 éves fedett híd, Hoi An jelképe."
+    },
+    {
+     "kep": 2796643,
+     "pos": "50% 50%",
+     "cimke": "Naplementekor",
+     "nev": "THU BON FOLYÓ",
+     "szoveg": "Ladikkal a folyón, a sárga házak tükörképe között."
+    }
+   ]
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Grab",
+     "Taxi és robogó fix áron, alkudozás nélkül. Hanoiban így a legegyszerűbb."
+    ],
+    [
+     "Mikor menj?",
+     "Északon tavasszal és ősszel kellemes, Hoi Anban februártól májusig a legjobb."
+    ],
+    [
+     "Utcai kaja",
+     "Ott egyél, ahol helyiek ülnek a kis műanyag székeken: ott a legjobb a pho."
+    ],
+    [
+     "Készpénz",
+     "Vigyél dongot a piacokra és az utcai bódékhoz, a kártyát nem mindenhol fogadják el."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 38116447,
+   "pos": "50% 50%",
+   "benne": [
+    "Budapest–Hanoi retúr repülőjegy, feladott poggyásszal",
+    "9 éjszaka szállás reggelivel, 1 éjszaka hajón teljes ellátással",
+    "Transzferek Ninh Binhbe és a Ha Long-öbölbe, belföldi járat Hanoi–Da Nang",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

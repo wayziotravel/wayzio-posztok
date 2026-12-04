@@ -1,0 +1,319 @@
+{
+ "slug": "thai-10",
+ "orszag": "Thaiföld",
+ "orszag_nagy": "THAIFÖLD",
+ "napok": 10,
+ "ut": "Thaiföld ízelítő",
+ "ut_link": "https://wayziotravel.hu/utak/thaifold/thaifold-izelito",
+ "orszag_link": "https://wayziotravel.hu/utak/thaifold",
+ "ig_szoveg": "10 nap Thaiföldön: templomok, hegyek és a végén mészkősziklás tengerpart 🇹🇭\n\nBangkok templomai és utcai konyhája, Csiangmaj hegyei egy etikus elefántmenhellyel és főzőkurzussal, végül négy nap Krabi a Railay sziklái között. 380 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #thaiföld #thaiföldutazás #utazás #útiterv",
+ "fb_szoveg": "10 nap Thaiföldön: templomok, hegyek és a végén mészkősziklás tengerpart 🇹🇭\n\nBangkok templomai, Csiangmaj hegyei és négy nap Krabi a sziklák között. 380 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/thaifold\nEz a 10 napos út: https://wayziotravel.hu/utak/thaifold/thaifold-izelito",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🛕 Bangkok: https://www.getyourguide.com/s/?q=Bangkok&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🏯 Ayutthaya: https://www.getyourguide.com/s/?q=Ayutthaya&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🐘 Csiangmaj: https://www.getyourguide.com/s/?q=Chiang Mai&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🍜 Főzőkurzus: https://www.getyourguide.com/s/?q=Chiang Mai cooking class&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🏝️ Krabi: https://www.getyourguide.com/s/?q=Krabi&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "380 000 Ft",
+ "terkep": {
+  "iso": "THA",
+  "sorrend": [
+   "Bangkok",
+   "Csiangmaj",
+   "Krabi"
+  ],
+  "kor": false,
+  "varosok": {
+   "Bangkok": [
+    13.75,
+    100.5,
+    26,
+    10,
+    "start"
+   ],
+   "Csiangmaj": [
+    18.79,
+    98.98,
+    -24,
+    -20,
+    "end"
+   ],
+   "Krabi": [
+    8.08,
+    98.91,
+    -24,
+    12,
+    "end"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 4070511,
+   "pos": "55% 50%",
+   "alcim": "Bangkok · Csiangmaj · Krabi"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "10 nap · 3 állomás",
+   "szoveg": "A legtöbb ajánlás szerint ez az ideális első thai út: aktív városi napok északon, utána négy nap tengerpart. Két belföldi járattal.",
+   "w": 700,
+   "h": 850
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 10 nap",
+   "napok": [
+    [
+     "1",
+     "Érkezés Bangkokba",
+     "Pihenés, este Chinatown utcai konyhája."
+    ],
+    [
+     "2",
+     "Bangkok templomai",
+     "Nagy Palota, Wat Pho, hajóval át a Wat Arunhoz."
+    ],
+    [
+     "3",
+     "Ayutthaya",
+     "Kirándulás a régi főváros romjaihoz."
+    ],
+    [
+     "4",
+     "Csiangmaj",
+     "Óvárosi templomok, este a Doi Suthep."
+    ],
+    [
+     "5–6",
+     "Elefántok és főzés",
+     "Etikus elefántmenhely, másnap piac és főzőkurzus."
+    ],
+    [
+     "7–9",
+     "Krabi",
+     "Railay, Ao Nang és hajós szigettúra."
+    ],
+    [
+     "10",
+     "Hazautazás",
+     "Repülés Bangkokon át."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 1031659,
+   "pos": "50% 50%",
+   "nap": "1–3. nap",
+   "nev": "BANGKOK",
+   "jelmondat": "Aranyló templomok és a világ legjobb utcai kajája",
+   "honnan": "Budapestről",
+   "ido": "~11 óra",
+   "meret": 250
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 28969271,
+   "pos": "50% 50%",
+   "cim": "Bangkok",
+   "bevezeto": "Bangkokban a folyó a legjobb közlekedési eszköz: a hajóval dugó nélkül jutsz el a nagy templomokig.",
+   "sorok": [
+    [
+     "Nagy Palota",
+     "A Smaragd Buddha temploma. Reggel menj, és takard el a vállad és a térded."
+    ],
+    [
+     "Wat Pho",
+     "A 46 méteres fekvő Buddha, utána egy thai masszázs a templom iskolájában."
+    ],
+    [
+     "Chinatown",
+     "Este a Yaowarat úton: tésztaleves, grillezett tenger gyümölcsei, mangós ragacsos rizs."
+    ]
+   ],
+   "extra_cim": "Este",
+   "extra": "Egy koktél egy <b>tetőbárban</b>, alattad a város fényei: Bangkokban ez kötelező program."
+  },
+  {
+   "tipus": "duo",
+   "cim": "Még két kedvenc Bangkokban",
+   "elemek": [
+    {
+     "kep": 7192321,
+     "pos": "50% 50%",
+     "cimke": "Hajóval",
+     "nev": "WAT ARUN",
+     "szoveg": "A Hajnal temploma porcelándarabokkal kirakott tornyokkal. Naplementekor a túlpartról a legszebb."
+    },
+    {
+     "kep": 11392617,
+     "pos": "50% 50%",
+     "cimke": "Este",
+     "nev": "CHAO PHRAYA",
+     "szoveg": "Egy esti hajóút a folyón: a kivilágított templomok mellett úszol el."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 889931,
+   "pos": "50% 50%",
+   "nap": "4–6. nap",
+   "nev": "CSIANGMAJ",
+   "jelmondat": "Hegyek, 300 templom és egy lassabb ritmus",
+   "honnan": "Bangkokból repülővel",
+   "ido": "~1 ó 15 p",
+   "meret": 230
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 2956618,
+   "pos": "50% 50%",
+   "cim": "Csiangmaj",
+   "bevezeto": "Csiangmajban lelassulsz: a falakkal körbevett óvárosban gyalog is mindent bejársz.",
+   "sorok": [
+    [
+     "Wat Chedi Luang",
+     "A félig romos óriás sztúpa az óváros közepén. Délután beszélgethetsz a szerzetesekkel."
+    ],
+    [
+     "Elefántmenhely",
+     "Etetés és fürdetés olyan helyen, ahol nincs lovaglás és nincs show."
+    ],
+    [
+     "Esti piac",
+     "Vasárnap a Walking Street, hétköznap a Night Bazaar: kézműves áruk és utcai kaja."
+    ]
+   ],
+   "extra_cim": "Főzőkurzus",
+   "extra": "Reggel piacon vásárolsz, utána megfőzöd a <b>pad thait</b>, a <b>khao soit</b> és a zöld curryt. A recepteket hazaviszed."
+  },
+  {
+   "tipus": "duo",
+   "cim": "Csiangmaj kedvencei",
+   "elemek": [
+    {
+     "kep": 32258975,
+     "pos": "50% 50%",
+     "cimke": "~30 perc autóval",
+     "nev": "DOI SUTHEP",
+     "szoveg": "Aranyozott templom a hegyen, 306 lépcsőfok a sárkányos korláton, alattad a város."
+    },
+    {
+     "kep": 10548021,
+     "pos": "50% 50%",
+     "cimke": "Az óvárosban",
+     "nev": "WAT CHEDI LUANG",
+     "szoveg": "Egy 600 éves sztúpa, amit egy földrengés félbetört. Így is lenyűgöző."
+    }
+   ]
+  },
+  {
+   "tipus": "duo",
+   "cim": "Ha marad egy napod",
+   "elemek": [
+    {
+     "kep": 37250801,
+     "pos": "50% 50%",
+     "cimke": "November",
+     "nev": "LÁMPÁSÜNNEP",
+     "szoveg": "A Yi Peng idején több ezer lámpás ragyog a templomokban és az égen."
+    },
+    {
+     "kep": 13099592,
+     "pos": "50% 50%",
+     "cimke": "Egynapos kirándulás",
+     "nev": "CSIANGRAJ",
+     "szoveg": "Teaültetvények a hegyekben és a hófehér templom, a Wat Rong Khun."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 4024726,
+   "pos": "50% 50%",
+   "nap": "7–10. nap",
+   "nev": "KRABI",
+   "jelmondat": "Mészkősziklák a türkiz tengerből",
+   "honnan": "Csiangmajból repülővel",
+   "ido": "~2 óra",
+   "meret": 250
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 37292541,
+   "pos": "50% 50%",
+   "cim": "Krabi",
+   "bevezeto": "Négy nap pihenés: Ao Nangban szállsz meg, ahonnan hosszúfarkú hajóval minden strand pár perc.",
+   "sorok": [
+    [
+     "Railay",
+     "Csak hajóval érhető el. Sziklamászók, homok és a Phra Nang-barlang strandja."
+    ],
+    [
+     "Szigettúra",
+     "Hong-szigetek vagy Phi Phi: kajak a lagúnában és sznorkelezés."
+    ],
+    [
+     "Naplemente",
+     "Ao Nangban a parton, egy friss kókusszal a kezedben."
+    ]
+   ],
+   "extra_cim": "Mikor menj?",
+   "extra": "Az Andamán-tenger partján <b>novembertől áprilisig</b> nyugodt a tenger és süt a nap."
+  },
+  {
+   "tipus": "duo",
+   "cim": "Krabi kedvencei",
+   "elemek": [
+    {
+     "kep": 19595543,
+     "pos": "50% 50%",
+     "cimke": "Hajóval ~15 perc",
+     "nev": "RAILAY",
+     "szoveg": "Fehér homok, függőleges sziklafalak, és autó egy sincs."
+    },
+    {
+     "kep": 31200072,
+     "pos": "50% 50%",
+     "cimke": "Egész napos túra",
+     "nev": "SZIGETTÚRA",
+     "szoveg": "Mészkőszigetek a tengerben, kajakkal a rejtett lagúnákba."
+    }
+   ]
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Öltözet a templomokban",
+     "Takard a vállad és a térded. Egy könnyű kendő a táskában mindig jól jön."
+    ],
+    [
+     "Grab",
+     "A thai Uber: fix áron, alkudozás nélkül visz el, és robogó is hívható vele."
+    ],
+    [
+     "Elefántok",
+     "Csak lovaglás nélküli, etikus menhelyre menj. Mi ajánlunk megbízhatót."
+    ],
+    [
+     "Mikor menj?",
+     "Novembertől februárig a legkellemesebb: száraz idő északon és a tengerparton is."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 7695084,
+   "pos": "50% 50%",
+   "benne": [
+    "Budapest–Bangkok retúr repülőjegy, feladott poggyásszal",
+    "9 éjszaka szállás reggelivel, Krabiban tengerparti resortban",
+    "Belföldi járatok Bangkok–Csiangmaj–Krabi és reptéri transzferek",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

@@ -57,6 +57,7 @@ def terkep_svg(t, W, H):
         if big:
             m += f'<text x="{x+dx:.1f}" y="{y+dy-40:.1f}" text-anchor="{an}" font-family="Mont" font-weight="700" font-size="22" letter-spacing="2" fill="#7a6650" {st}>START</text>'
     return (f'<svg viewBox="0 0 {W} {H}" width="{W}" height="{H}"><path d="{land}" fill="#efe2cb"/>{hatar}'
+            f'<path d="{d}" fill="none" stroke="#efe2cb" stroke-width="11" stroke-dasharray="0.1 13" stroke-linecap="round"/>'
             f'<path d="{d}" fill="none" stroke="#14100d" stroke-width="5" stroke-dasharray="0.1 13" stroke-linecap="round"/>{m}</svg>')
 
 # ---------------- dia-típusok ----------------
