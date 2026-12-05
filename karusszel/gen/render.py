@@ -131,12 +131,18 @@ def ar(s, sp):
  <p style="font-size:28px;line-height:1.4;margin-top:44px;color:#cbb99d">Mindent a saját nevedre foglalsz, valós áron. A tervezési díjunk az utazás értékének 10%-a.</p></div></section>"""
 
 def cta(s, sp):
+    lbl = s.get("lbl", "Neked is így kéne?")
+    fel = s.get("felso", "Kommenteld, hogy")
+    nagy = s.get("nagy", "ORSZÁG")
+    also = s.get("also", "és DM-ben elküldjük az összes útvonalunkat, országonként válogatva.")
+    lab = s.get("lab", "Mentsd el, hogy meglegyen, amikor tervezel.")
+    nm = s.get("nagy_meret", 250)
     return f"""<section class="s"><div style="position:absolute;top:84px;left:0;right:0;text-align:center"><img class="logo" src="wayzio-logo.png" style="height:54px"></div>
-<div style="position:absolute;left:80px;right:80px;top:330px;text-align:center"><div class="lbl">Neked is így kéne?</div>
- <div style="font-size:52px;font-weight:600;line-height:1.25;margin-top:34px">Kommenteld, hogy</div>
- <div class="bb cu" style="font-size:250px;margin-top:6px">ORSZÁG</div>
- <div style="font-size:40px;font-weight:500;line-height:1.35;margin-top:22px">és DM-ben elküldjük az összes útvonalunkat, országonként válogatva.</div></div>
-<div style="position:absolute;left:0;right:0;bottom:200px;text-align:center;font-size:30px;font-weight:600;color:#cbb99d">Mentsd el, hogy meglegyen, amikor tervezel.</div>
+<div style="position:absolute;left:80px;right:80px;top:330px;text-align:center"><div class="lbl">{lbl}</div>
+ <div style="font-size:52px;font-weight:600;line-height:1.25;margin-top:34px">{fel}</div>
+ <div class="bb cu" style="font-size:{nm}px;margin-top:6px">{nagy}</div>
+ <div style="font-size:40px;font-weight:500;line-height:1.35;margin-top:22px">{also}</div></div>
+<div style="position:absolute;left:0;right:0;bottom:200px;text-align:center;font-size:30px;font-weight:600;color:#cbb99d">{lab}</div>
 <div style="position:absolute;left:0;right:0;bottom:84px;text-align:center">{ICONS}</div></section>"""
 
 TIPUS = dict(borito=borito, terkep=terkep, kartya=kartya, reszlet=reszlet, duo=duo, napok=napok, tippek=tippek, ar=ar, cta=cta)
