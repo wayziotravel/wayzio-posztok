@@ -17,13 +17,38 @@ on:
         type: choice
         options: [proba, eles]
         default: proba
+# A pontos indítást a Make végzi (12:00 és 19:00, workflow_dispatch: cel=auto, mod=eles).
+# A fenti ütemezés csak tartalék, mert a GitHub ütemezője ebben a tárolóban erősen késik.
 permissions:
-  contents: read
+  contents: write
+  issues: write
 concurrency:
   group: karusszel-poszt
   cancel-in-progress: false
 jobs:
+  ellenoriz:
+    runs-on: ubuntu-latest
+    outputs:
+      kell: ${{ steps.k.outputs.kell }}
+    steps:
+      - id: k
+        name: Megvannak-e a mai és a holnapi képek?
+        run: |
+          RAW=https://raw.githubusercontent.com/wayziotravel/wayzio-posztok/karusszel-kepek
+          MA=$(TZ=Europe/Budapest date +%F); HOLNAP=$(TZ=Europe/Budapest date -d tomorrow +%F)
+          KELL=0
+          for p in $MA/1 $MA/2 $HOLNAP/1 $HOLNAP/2; do
+            c=$(curl -s -o /dev/null -w "%{http_code}" "$RAW/$p/poszt.json?t=$(date +%s)")
+            echo "$p: $c"; [ "$c" = "200" ] || KELL=1
+          done
+          echo "kell=$KELL" >> "$GITHUB_OUTPUT"
+  kepek:
+    needs: ellenoriz
+    if: needs.ellenoriz.outputs.kell == '1'
+    uses: ./.github/workflows/karusszel.yml
   posztol:
+    needs: [ellenoriz, kepek]
+    if: always() && (needs.kepek.result == 'success' || needs.kepek.result == 'skipped')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
