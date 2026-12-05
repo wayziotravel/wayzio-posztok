@@ -3,6 +3,7 @@ on:
   schedule:
     - cron: "30 3 * * *"   # minden nap 04:30 (téli magyar idő)
   workflow_dispatch: {}
+  workflow_call: {}   # a posztoló workflow hívja, ha a mai vagy holnapi képek hiányoznak
 permissions:
   contents: write
   issues: write
