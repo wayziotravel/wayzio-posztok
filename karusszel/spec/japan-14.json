@@ -1,0 +1,301 @@
+{
+ "slug": "japan-14",
+ "orszag": "Japán",
+ "orszag_nagy": "JAPÁN",
+ "napok": 14,
+ "ut": "Japán körutazás – 14 nap",
+ "ut_link": "https://wayziotravel.hu/utak/japan",
+ "orszag_link": "https://wayziotravel.hu/utak/japan",
+ "ig_szoveg": "14 nap Japánban, 9 állomással: Tokiótól Oszakáig, a Japán Alpokon és Hirosimán át 🇯🇵\n\nEzt az útitervet egy követőnk kérte DM-ben, úgyhogy megcsináltuk mindenkinek. Tokió neonjai, Fuji-kilátás Hakonéban, nádtetős falvak a hegyekben, három nap Kiotó, Mijadzsima vízben álló toriija és egy utolsó este Oszakában. Végig vonattal, 740 000 Ft-tól / fő.\n\nKüldd el annak, akivel mennél, és mentsd el, hogy meglegyen ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #japán #japánutazás #utazás #útiterv",
+ "fb_szoveg": "14 nap Japánban, 9 állomással 🇯🇵\n\nTokió, Hakone, a Japán Alpok, Kiotó, Hirosima és Oszaka, végig vonattal. 740 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes japán útvonalunk: https://wayziotravel.hu/utak/japan",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🏯 Tokió: https://www.getyourguide.com/s/?q=Tokyo&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🏘️ Takajama és Sirakava-go: https://www.getyourguide.com/s/?q=Takayama Shirakawa-go&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n⛩️ Kiotó: https://www.getyourguide.com/s/?q=Kyoto&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🕊️ Hirosima és Mijadzsima: https://www.getyourguide.com/s/?q=Hiroshima Miyajima&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🍜 Oszaka: https://www.getyourguide.com/s/?q=Osaka&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "740 000 Ft",
+ "terkep": {
+  "iso": "JPN",
+  "sorrend": [
+   "Tokió",
+   "Hakone",
+   "Takajama",
+   "Sirakava-go",
+   "Kanazava",
+   "Kiotó",
+   "Hirosima",
+   "Oszaka"
+  ],
+  "kor": false,
+  "varosok": {
+   "Tokió": [
+    35.68,
+    139.69,
+    22,
+    46,
+    "start"
+   ],
+   "Hakone": [
+    35.23,
+    139.02,
+    0,
+    50,
+    "middle"
+   ],
+   "Takajama": [
+    36.14,
+    137.25,
+    6,
+    -2,
+    "start"
+   ],
+   "Sirakava-go": [
+    36.26,
+    136.91,
+    6,
+    -30,
+    "start"
+   ],
+   "Kanazava": [
+    36.56,
+    136.66,
+    -18,
+    -8,
+    "end"
+   ],
+   "Kiotó": [
+    35.01,
+    135.77,
+    -18,
+    10,
+    "end"
+   ],
+   "Hirosima": [
+    34.39,
+    132.46,
+    -12,
+    -20,
+    "end"
+   ],
+   "Mijadzsima": [
+    34.3,
+    132.32,
+    -16,
+    38,
+    "end"
+   ],
+   "Oszaka": [
+    34.69,
+    135.5,
+    14,
+    42,
+    "start"
+   ]
+  },
+  "betumeret": 27
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 6547831,
+   "pos": "50% 70%",
+   "alcim": "9 állomás · Tokiótól Oszakáig"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "14 nap · 9 állomás",
+   "szoveg": "A klasszikus japán kör két hétbe sűrítve: Tokió, Fuji-kilátás, a Japán Alpok nádtetős falvai, Kanazava, Kiotó, Hirosima és Oszaka. Vonattal jársz végig.",
+   "w": 1000,
+   "h": 800
+  },
+  {
+   "tipus": "kartya",
+   "kep": 2816904,
+   "pos": "45% 50%",
+   "nap": "1–3. nap",
+   "nev": "TOKIÓ",
+   "jelmondat": "Neonfények és csendes szentélyek egyetlen városban",
+   "honnan": "Budapestről, egy átszállással",
+   "ido": "~14 óra",
+   "meret": 250
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 33110380,
+   "pos": "50% 40%",
+   "cim": "Tokió",
+   "bevezeto": "Tokió egyszerre pörgős és meglepően nyugodt. Az első este csak sétálj Shinjukuban, és hagyd, hogy elvarázsoljanak a fények.",
+   "sorok": [
+    [
+     "Asakusa",
+     "Tokió legrégebbi temploma, a Szenszódzsi, előtte a Nakamise utca. Kora reggel még szinte üres."
+    ],
+    [
+     "Shibuya és Harajuku",
+     "A híres kereszteződés, pár perc sétára pedig a Meiji-szentély csendes erdeje."
+    ],
+    [
+     "Ueno és Yanaka",
+     "A régi Tokió: kis utcák, fatemplomok, macskák, és alig néhány turista."
+    ]
+   ],
+   "extra_cim": "Ha marad egy fél napod",
+   "extra": "Menj fel egy kilátóba, például a <b>Shibuya Sky</b> tetejére naplementekor: alattad az egész város."
+  },
+  {
+   "tipus": "kartya",
+   "kep": 1571746,
+   "pos": "40% 50%",
+   "nap": "4. nap",
+   "nev": "HAKONE",
+   "jelmondat": "Kilátás a Fujira, este onszen a szálláson",
+   "honnan": "Tokióból vonattal",
+   "ido": "~1,5 óra",
+   "meret": 250
+  },
+  {
+   "tipus": "kartya",
+   "kep": 36958106,
+   "pos": "50% 60%",
+   "nap": "5–6. nap",
+   "nev": "JAPÁN ALPOK",
+   "jelmondat": "Takajama óvárosa és Sirakava-go nádtetős házai",
+   "honnan": "Hakonéból vonattal, Nagojánál átszállva",
+   "ido": "~4,5 óra",
+   "meret": 210
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 36958105,
+   "pos": "40% 50%",
+   "cim": "Japán Alpok",
+   "bevezeto": "Itt lelassul az út. Fazsindelyes házak, szakefőzdék, reggel piac a folyóparton, este vacsora a ryokanban.",
+   "sorok": [
+    [
+     "Takajama óvárosa",
+     "Edo-kori kereskedőházak és szakefőzdék, ahol kóstolhatsz is."
+    ],
+    [
+     "Reggeli piac",
+     "A Mijagava partján minden reggel: helyi zöldség, savanyúság, hidai marhanyárs."
+    ],
+    [
+     "Sirakava-go",
+     "Nádtetős házak egy hegyi völgyben, az UNESCO világörökség része."
+    ]
+   ],
+   "extra_cim": "7. nap, úton Kiotó felé",
+   "extra": "<b>Kanazava</b>: a Kenroku-en, Japán egyik legszebb kertje, a gésák régi negyede és a szamurájok utcái."
+  },
+  {
+   "tipus": "kartya",
+   "kep": 31193853,
+   "pos": "50% 55%",
+   "nap": "8–10. nap",
+   "nev": "KIOTÓ",
+   "jelmondat": "Ezer évig volt Japán fővárosa, és ma is érződik",
+   "honnan": "Kanazavából vonattal",
+   "ido": "~2–2,5 óra",
+   "meret": 250
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 6547836,
+   "pos": "50% 50%",
+   "cim": "Kiotó",
+   "bevezeto": "Három nap Kiotóban pont elég, ha korán kelsz. A nagy látnivalókat reggel nézd meg, délután vessz el a kis utcákban.",
+   "sorok": [
+    [
+     "Fusimi Inari",
+     "Több ezer narancssárga torii kapu fut fel a hegyre. Reggel 7 előtt szinte egyedül leszel."
+    ],
+    [
+     "Arasijama",
+     "Bambuszerdő, majmok a hegyoldalban és csónakázás a folyón."
+    ],
+    [
+     "Aranypavilon és Gion",
+     "A tóban tükröződő arany templom, este séta a gésák régi negyedében."
+    ]
+   ],
+   "extra_cim": "Ha marad egy délután",
+   "extra": "Teaszertartás vagy főzőkurzus: így nemcsak fotókat viszel haza Japánból."
+  },
+  {
+   "tipus": "duo",
+   "cim": "Még két kedvenc",
+   "elemek": [
+    {
+     "kep": 6547839,
+     "pos": "50% 45%",
+     "cimke": "Kiotóból ~45 perc",
+     "nev": "NARA",
+     "szoveg": "Szelíd szarvasok a parkban és a Tódaidzsi hatalmas bronz Buddhája. Vegyél szarvaskekszet, de vigyázz, követelőznek."
+    },
+    {
+     "kep": 18848790,
+     "pos": "50% 40%",
+     "cimke": "Kiotóban",
+     "nev": "KIJOMIZU-DERA",
+     "szoveg": "Faterasz a hegyoldalban, alatta az egész város. Naplementekor a legszebb."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 4026905,
+   "pos": "50% 50%",
+   "nap": "11–12. nap",
+   "nev": "HIROSIMA",
+   "jelmondat": "A Béke Emlékpark csendje és Mijadzsima vízben álló toriija",
+   "honnan": "Kiotóból sinkanszennel",
+   "ido": "~1 ó 45 p",
+   "meret": 250
+  },
+  {
+   "tipus": "kartya",
+   "kep": 4058530,
+   "pos": "50% 50%",
+   "nap": "13–14. nap",
+   "nev": "OSZAKA",
+   "jelmondat": "Japán konyhája, egy utolsó este a neonok alatt",
+   "honnan": "Hirosimából sinkanszennel",
+   "ido": "~1,5 óra",
+   "meret": 250
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 1440476,
+   "pos": "65% 50%",
+   "cim": "Oszaka",
+   "bevezeto": "Oszakában az evés a fő program. Az utolsó estét töltsd itt, és ne spórolj a kóstolással.",
+   "sorok": [
+    [
+     "Dotonbori",
+     "Neonok a csatorna mentén, takojaki és okonomijaki minden sarkon."
+    ],
+    [
+     "Oszakai vár",
+     "A park tavasszal cseresznyevirágban úszik, a toronyból körbelátod a várost."
+    ],
+    [
+     "Kuromon piac",
+     "Friss tengeri herkentyűk, grillezett fésűkagyló és wagyu-nyárs."
+    ]
+   ],
+   "extra_cim": "Utolsó este",
+   "extra": "Menj fel az <b>Umeda Sky Building</b> tetőteraszára: 360 fokos kilátás a város fényeire."
+  },
+  {
+   "tipus": "ar",
+   "kep": 36958103,
+   "pos": "50% 30%",
+   "benne": [
+    "Budapest–Tokió és Oszaka–Budapest repülőjegy, feladott poggyásszal",
+    "13 éjszaka szállás reggelivel, Takajamában ryokan vacsorával",
+    "Vonat- és buszjegyek a helyszínek között (sinkanszen is)",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}
