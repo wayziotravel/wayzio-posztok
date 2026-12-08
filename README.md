@@ -7,8 +7,16 @@ A Wayzio Facebook- és Instagram-ajánlatposztjainak anyaga. A **Make** innen t�
 posztok/ÉÉÉÉ-HH-NN/<sorszám>/
   poszt.json     – szövegek, kommentek, képlinkek
   fb-1…4.jpg     – négyzetes képek (Facebook, 1080×1080)
-  ig-1…4.jpg     – álló képek (Instagram-karusszel, 1080×1350; az 1. címmel)
+  ig-1…6.jpg     – álló képek (Instagram-karusszel, 1080×1350) – 6 dia, lásd lent
 ```
+
+### Instagram: 6 diás ajánlat-karusszel (2026-12-08-tól)
+Minden dián van szöveg, mert az Instagram a 2. képpel is újra feldobja a posztot annak, aki az elsőt átgörgette.
+1. borító (ígéret + „Mentsd el” + ár) · 2–4. napok, mindegyik önállóan is érthető · 5. „Mit kapsz tőlünk?” · 6. „Kommenteld: UTAZÁS”.
+A poszt.json `ig_diak` mezőjéből rajzolja a `karusszel/gen/ajanlat.py`:
+`python karusszel/gen/ajanlat.py posztok/ÉÉÉÉ-HH-NN/1` → ig-1…6.jpg, és frissíti az `ig_kepek` / `ig_kep1…6` linkeket.
+A mező leírása a szkript elején van. A napok szövege csak a weboldal útitervéből (ut.ts „g”) jöhet.
+A Facebook-képek (fb-1…4) változatlanok.
 Sorszám: `1` = délelőtti, `2` = esti poszt. Ha egy napra nincs mappa, a Make aznap nem posztol.
 
 ## Szabályok
