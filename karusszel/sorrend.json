@@ -1,19 +1,24 @@
 {
- "_leiras": "A karusszelek sorrendje. A 'kezdes' napjától naponta két poszt megy ki (1 = 12:00, 2 = 19:00), a 'sor' sorrendjében. Új utat a sor végére írj; a már kiment posztok helyét ne cseréld.",
- "kezdes": "2026-12-04",
- "naponta": 2,
- "sor": [
-  "japan-16",
-  "izland-14",
-  "japan-7",
-  "japan-10",
-  "gorog-7",
-  "thai-10",
-  "olasz-7",
-  "vietnam-10"
- ],
- "proba": [
-  "japan-7"
- ],
- "_proba": "A 'proba' utak a karusszel-kepek ág proba/<n>/ mappájába kerülnek, nem a napi sorba. Teszthez való."
+  "_leiras": "A karusszelek sorrendje. A 'kezdes' napjától naponta két poszt megy ki (1 = 12:00, 2 = 19:00), a 'sor' sorrendjében. Új utat a sor végére írj; a már kiment posztok helyét ne cseréld.",
+  "kezdes": "2026-12-04",
+  "naponta": 2,
+  "sor": [
+    "japan-16",
+    "izland-14",
+    "japan-7",
+    "japan-10",
+    "gorog-7",
+    "thai-10",
+    "olasz-7",
+    "vietnam-10",
+    "gorog-7",
+    "dubaj-5",
+    "egyiptom-7",
+    "marokko-7"
+  ],
+  "proba": [
+    "japan-7"
+  ],
+  "_proba": "A 'proba' utak a karusszel-kepek ág proba/<n>/ mappájába kerülnek, nem a napi sorba. Teszthez való.",
+  "_kihagyva": "2026-12-08/1: a sor kifogyott, ez a hely üres maradt (a gorog-7 csak kitöltő, nem ment ki)."
 }
