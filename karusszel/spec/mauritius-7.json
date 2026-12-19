@@ -1,0 +1,186 @@
+{
+ "slug": "mauritius-7",
+ "orszag": "Mauritius",
+ "orszag_nagy": "MAURITIUS",
+ "napok": 7,
+ "ut": "Mauritius",
+ "ut_link": "https://wayziotravel.hu/utak/mauritius/mauritius",
+ "orszag_link": "https://wayziotravel.hu/utak/mauritius",
+ "ig_szoveg": "7 nap Mauritius: Grand Baie, Chamarel és Le Morne 🇲🇺\n\nKatamaránnal az északi szigetekhez Grand Baie-ből, Chamarel hétszínű földje és a Black River-szurdok, végül strand, hajnali delfinek és kitesurf Le Morne-ban. 630 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #mauritius #lemorne #indiaióceán #útiterv",
+ "fb_szoveg": "7 nap Mauritius: Grand Baie, Chamarel és Le Morne 🇲🇺\n\nGrand Baie, Chamarel és Le Morne, resortban félpanzióval. 630 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/mauritius\nEz a 7 napos út: https://wayziotravel.hu/utak/mauritius/mauritius",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n⛵ Katamarán: https://www.getyourguide.com/s/?q=Mauritius catamaran cruise&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🌈 Chamarel: https://www.getyourguide.com/s/?q=Chamarel seven coloured earth&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🐬 Delfinek: https://www.getyourguide.com/s/?q=Mauritius swim with dolphins&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "630 000 Ft",
+ "terkep": {
+  "iso": "MUS",
+  "sorrend": [
+   "Grand Baie",
+   "Chamarel",
+   "Le Morne"
+  ],
+  "kor": false,
+  "varosok": {
+   "Grand Baie": [
+    -20.01,
+    57.58,
+    22,
+    10,
+    "start"
+   ],
+   "Chamarel": [
+    -20.43,
+    57.38,
+    24,
+    -6,
+    "start"
+   ],
+   "Le Morne": [
+    -20.45,
+    57.31,
+    4,
+    50,
+    "start"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 33839578,
+   "pos": "50% 50%",
+   "alcim": "Grand Baie · Chamarel · Le Morne"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "7 nap · 3 állomás",
+   "szoveg": "Az északi Grand Baie-ben kezdesz, onnan a délnyugati Chamarelbe, végül Le Morne-ba, a sziget legszebb strandjára.",
+   "w": 800,
+   "h": 800
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 7 nap",
+   "napok": [
+    [
+     "1–2",
+     "Észak",
+     "Grand Baie, katamarántúra az északi szigetekhez."
+    ],
+    [
+     "3",
+     "Délnyugat",
+     "Chamarel hétszínű földje, Black River-szurdok."
+    ],
+    [
+     "4–6",
+     "Le Morne",
+     "Strand, delfinek hajnalban, kitesurf."
+    ],
+    [
+     "7",
+     "Hazautazás",
+     "Repülés haza."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 38639350,
+   "pos": "50% 50%",
+   "nap": "1–2. nap",
+   "nev": "GRAND BAIE",
+   "jelmondat": "Katamarántúra az északi szigetekhez",
+   "honnan": "Bécsből repülővel",
+   "ido": "~12 óra",
+   "meret": 210
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 36267908,
+   "pos": "50% 50%",
+   "cim": "Grand Baie",
+   "bevezeto": "Az első két nap északon: kikötő, strandok és egy egész napos katamarántúra.",
+   "sorok": [
+    [
+     "Katamarán",
+     "Hajóval az északi kis szigetekhez."
+    ],
+    [
+     "Strandok",
+     "Nyugodt, lagúnás öblök."
+    ],
+    [
+     "Kikötő",
+     "Esti séta és vacsora a vízparton."
+    ]
+   ],
+   "extra_cim": "Jó tudni",
+   "extra": "Az északi part öblei <b>nyugodtak és sekélyek</b>, jók az első napokra."
+  },
+  {
+   "tipus": "duo",
+   "cim": "Délnyugat",
+   "elemek": [
+    {
+     "kep": 34732418,
+     "pos": "50% 50%",
+     "cimke": "3. nap",
+     "nev": "CHAMAREL",
+     "szoveg": "A hétszínű föld."
+    },
+    {
+     "kep": 36731902,
+     "pos": "50% 50%",
+     "cimke": "4–6. nap",
+     "nev": "LE MORNE",
+     "szoveg": "Strand a hegy lábánál."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 34870507,
+   "pos": "50% 50%",
+   "nap": "4–6. nap",
+   "nev": "LE MORNE",
+   "jelmondat": "Strand, delfinek és kitesurf",
+   "honnan": "Grand Baie-ből autóval",
+   "ido": "~1,5 óra",
+   "meret": 240
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Mikor menj?",
+     "Májustól decemberig a legszárazabb és legkellemesebb."
+    ],
+    [
+     "Közlekedés",
+     "Bérautóval vagy sofőrrel. Bal oldali közlekedés van."
+    ],
+    [
+     "Ellátás",
+     "A resortszállás félpanziós."
+    ],
+    [
+     "Repülés",
+     "Kb. 12 óra egy átszállással, Bécsből indulva."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 32866431,
+   "pos": "50% 50%",
+   "benne": [
+    "Bécs–Mauritius retúr repülőjegy, feladott poggyásszal",
+    "6 éjszaka szállás resortban félpanzióval",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

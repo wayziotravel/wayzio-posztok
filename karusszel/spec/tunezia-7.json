@@ -1,0 +1,192 @@
+{
+ "slug": "tunezia-7",
+ "orszag": "Tunézia",
+ "orszag_nagy": "TUNÉZIA",
+ "napok": 7,
+ "ut": "Tunézia ízelítő",
+ "ut_link": "https://wayziotravel.hu/utak/tunezia/tunezia-izelito",
+ "orszag_link": "https://wayziotravel.hu/utak/tunezia",
+ "ig_szoveg": "7 nap Tunézia: Tunisz, Sidi Bou Said, El Dzsem és Hammamet 🇹🇳\n\nTunisz medinája és a Bardo Múzeum, Karthágó romjai, a kék-fehér Sidi Bou Said, a római amfiteátrum El Dzsemben, végül strand Hammametben. 250 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #tunézia #sidibousaid #hammamet #útiterv",
+ "fb_szoveg": "7 nap Tunézia: Tunisz, Sidi Bou Said, El Dzsem és Hammamet 🇹🇳\n\nTunisz, Karthágó, Sidi Bou Said, El Dzsem és Hammamet. 250 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/tunezia\nEz a 7 napos út: https://wayziotravel.hu/utak/tunezia/tunezia-izelito",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🏛️ Karthágó: https://www.getyourguide.com/s/?q=Carthage Sidi Bou Said tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🏟️ El Dzsem: https://www.getyourguide.com/s/?q=El Jem amphitheatre&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🏖️ Hammamet: https://www.getyourguide.com/s/?q=Hammamet&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "250 000 Ft",
+ "terkep": {
+  "iso": "TUN",
+  "sorrend": [
+   "Tunisz",
+   "El Dzsem",
+   "Hammamet"
+  ],
+  "kor": false,
+  "varosok": {
+   "Tunisz": [
+    36.8,
+    10.18,
+    -22,
+    10,
+    "end"
+   ],
+   "El Dzsem": [
+    35.3,
+    10.71,
+    22,
+    10,
+    "start"
+   ],
+   "Hammamet": [
+    36.4,
+    10.62,
+    22,
+    10,
+    "start"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 35689229,
+   "pos": "50% 50%",
+   "alcim": "Tunisz · Sidi Bou Said · El Dzsem · Hammamet"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "7 nap · 3 állomás",
+   "szoveg": "Tuniszban kezdesz, innen mész Karthágóba és Sidi Bou Saidba. Utána El Dzsem, végül négy nap Hammametben.",
+   "w": 800,
+   "h": 800
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 7 nap",
+   "napok": [
+    [
+     "1–2",
+     "Tunisz",
+     "Medina, Bardo Múzeum, Karthágó, Sidi Bou Said."
+    ],
+    [
+     "3",
+     "El Dzsem",
+     "A római amfiteátrum."
+    ],
+    [
+     "4–7",
+     "Hammamet, hazautazás",
+     "Strand, medina, majd hazautazás."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 31020142,
+   "pos": "50% 50%",
+   "nap": "1–2. nap",
+   "nev": "TUNISZ",
+   "jelmondat": "Medina, Bardo Múzeum és Karthágó",
+   "honnan": "Budapestről repülővel",
+   "ido": "~2,5 óra",
+   "meret": 240
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 35689268,
+   "pos": "50% 50%",
+   "cim": "Sidi Bou Said",
+   "bevezeto": "A kék-fehér falu a tenger fölött Tunisz mellett van, Karthágóval egy napon bejárható.",
+   "sorok": [
+    [
+     "Sidi Bou Said",
+     "Kék ajtók, fehér házak, kilátás az öbölre."
+    ],
+    [
+     "Karthágó",
+     "Az ókori város romjai a tengerparton."
+    ],
+    [
+     "Bardo Múzeum",
+     "A világ egyik legnagyobb római mozaikgyűjteménye."
+    ]
+   ],
+   "extra_cim": "Jó tudni",
+   "extra": "A medinában <b>alkudni szokás</b>, a fix áras boltok ritkák."
+  },
+  {
+   "tipus": "duo",
+   "cim": "Tunisz",
+   "elemek": [
+    {
+     "kep": 35689242,
+     "pos": "50% 50%",
+     "cimke": "1–2. nap",
+     "nev": "KILÁTÁS",
+     "szoveg": "Kék erkélyek a tenger fölött."
+    },
+    {
+     "kep": 37515271,
+     "pos": "50% 50%",
+     "cimke": "1–2. nap",
+     "nev": "MEDINA",
+     "szoveg": "A sikátorok és a bazár."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 16360332,
+   "pos": "50% 50%",
+   "nap": "3. nap",
+   "nev": "EL DZSEM",
+   "jelmondat": "Római amfiteátrum az ókorból",
+   "honnan": "Tuniszból autóval",
+   "ido": "~2,5 óra",
+   "meret": 230
+  },
+  {
+   "tipus": "kartya",
+   "kep": 37426387,
+   "pos": "50% 50%",
+   "nap": "4–7. nap",
+   "nev": "HAMMAMET",
+   "jelmondat": "Strand és medina a tengerparton",
+   "honnan": "El Dzsemből autóval",
+   "ido": "~2 óra",
+   "meret": 220
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Mikor menj?",
+     "Tavasszal és ősszel ideális, nyáron strandolni jó."
+    ],
+    [
+     "Pénz",
+     "A dinárt nem viheted ki az országból: a maradékot váltsd vissza indulás előtt."
+    ],
+    [
+     "Közlekedés",
+     "Sofőrrel vagy bérautóval, a sivatagba 4x4-gyel."
+    ],
+    [
+     "Repülés",
+     "Kb. 2,5 óra közvetlen járattal."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 37022055,
+   "pos": "50% 50%",
+   "benne": [
+    "Budapest–Tunisz retúr repülőjegy, feladott poggyásszal",
+    "6 éjszaka szállás reggelivel",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

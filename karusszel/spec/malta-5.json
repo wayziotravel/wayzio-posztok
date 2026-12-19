@@ -1,0 +1,194 @@
+{
+ "slug": "malta-5",
+ "orszag": "Málta",
+ "orszag_nagy": "MÁLTA",
+ "napok": 5,
+ "ut": "Málta",
+ "ut_link": "https://wayziotravel.hu/utak/malta/malta",
+ "orszag_link": "https://wayziotravel.hu/utak/malta",
+ "ig_szoveg": "5 nap Málta: Valletta, Mdina, Gozo és a Kék Lagúna 🇲🇹\n\nValletta és a Három Város, a csendes Mdina, egy nap Gozo szigetén, végül a Kék Lagúna Cominón. Rövid távok, sok látnivaló. 180 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #málta #valletta #gozo #útiterv",
+ "fb_szoveg": "5 nap Málta: Valletta, Mdina, Gozo és a Kék Lagúna 🇲🇹\n\nValletta, Mdina, Gozo és Comino. 180 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/malta\nEz a 5 napos út: https://wayziotravel.hu/utak/malta/malta",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🏛️ Valletta: https://www.getyourguide.com/s/?q=Valletta walking tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🏰 Mdina: https://www.getyourguide.com/s/?q=Mdina Rabat&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n⛴️ Gozo: https://www.getyourguide.com/s/?q=Gozo day trip&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n💙 Kék Lagúna: https://www.getyourguide.com/s/?q=Comino Blue Lagoon&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "180 000 Ft",
+ "terkep": {
+  "iso": "MLT",
+  "sorrend": [
+   "Valletta",
+   "Mdina",
+   "Gozo",
+   "Comino"
+  ],
+  "kor": false,
+  "varosok": {
+   "Valletta": [
+    35.898,
+    14.514,
+    0,
+    46,
+    "middle"
+   ],
+   "Mdina": [
+    35.886,
+    14.403,
+    0,
+    44,
+    "middle"
+   ],
+   "Gozo": [
+    36.044,
+    14.24,
+    0,
+    -28,
+    "middle"
+   ],
+   "Comino": [
+    36.012,
+    14.336,
+    22,
+    10,
+    "start"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 41310065,
+   "pos": "50% 50%",
+   "alcim": "Valletta · Mdina · Gozo · Comino"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "5 nap · 4 állomás",
+   "szoveg": "Vallettában laksz, innen mész Mdinába, komppal Gozóra és hajóval a Kék Lagúnához.",
+   "w": 800,
+   "h": 800
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 5 nap",
+   "napok": [
+    [
+     "1–2",
+     "Valletta",
+     "Szent János társkatedrális, Felső Barrakka kert, Három Város."
+    ],
+    [
+     "3",
+     "Mdina",
+     "Néma város, Rabat katakombák."
+    ],
+    [
+     "4",
+     "Gozo",
+     "Citadella, Ramla strand."
+    ],
+    [
+     "5",
+     "Comino, hazautazás",
+     "Kék Lagúna, majd hazautazás."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 17667771,
+   "pos": "50% 50%",
+   "nap": "1–2. nap",
+   "nev": "VALLETTA",
+   "jelmondat": "Erődváros a tenger felett",
+   "honnan": "Budapestről repülővel",
+   "ido": "~2,5 óra",
+   "meret": 230
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 33362891,
+   "pos": "50% 50%",
+   "cim": "Valletta",
+   "bevezeto": "Valletta kicsi, gyalog bejárható, és minden kirándulás innen indul.",
+   "sorok": [
+    [
+     "Szent János társkatedrális",
+     "Barokk belső tér Caravaggio-festménnyel."
+    ],
+    [
+     "Felső Barrakka kert",
+     "Kilátás a Grand Harbourre."
+    ],
+    [
+     "Három Város",
+     "Kis hajóval a kikötő túloldalára."
+    ]
+   ],
+   "extra_cim": "Jó tudni",
+   "extra": "A Felső Barrakka kertből <b>lift visz le a kikötőbe</b>, onnan indulnak a hajók a Három Városba."
+  },
+  {
+   "tipus": "duo",
+   "cim": "Mdina és Comino",
+   "elemek": [
+    {
+     "kep": 16729318,
+     "pos": "50% 50%",
+     "cimke": "3. nap",
+     "nev": "MDINA",
+     "szoveg": "A néma város szűk utcái."
+    },
+    {
+     "kep": 33680129,
+     "pos": "50% 50%",
+     "cimke": "5. nap",
+     "nev": "KÉK LAGÚNA",
+     "szoveg": "Türkiz víz Comino szigetén."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 38745897,
+   "pos": "50% 50%",
+   "nap": "4. nap",
+   "nev": "GOZO",
+   "jelmondat": "Citadella és a Ramla strand",
+   "honnan": "Máltáról komppal",
+   "ido": "~25 perc",
+   "meret": 260
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Mikor menj?",
+     "Tavasszal és ősszel ideális. Télen is 15 fok körül van."
+    ],
+    [
+     "Közlekedés",
+     "Busszal és komppal mindenhova eljutsz, de a bérautó is jó."
+    ],
+    [
+     "Kék Lagúna",
+     "Nyáron korán reggel menj, délre megtelik."
+    ],
+    [
+     "Bal oldali közlekedés",
+     "Ha autót bérelsz, figyelj: Máltán balra hajtanak."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 32018967,
+   "pos": "50% 50%",
+   "benne": [
+    "Budapest–Málta retúr repülőjegy, feladott poggyásszal",
+    "4 éjszaka szállás reggelivel",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

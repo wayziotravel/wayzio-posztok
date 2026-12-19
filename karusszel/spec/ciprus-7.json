@@ -1,0 +1,209 @@
+{
+ "slug": "ciprus-7",
+ "orszag": "Ciprus",
+ "orszag_nagy": "CIPRUS",
+ "napok": 7,
+ "ut": "Ciprus ízelítő",
+ "ut_link": "https://wayziotravel.hu/utak/ciprus/ciprus-izelito",
+ "orszag_link": "https://wayziotravel.hu/utak/ciprus",
+ "ig_szoveg": "7 nap Ciprus: Páfosz, Tróodosz, Limassol és Nicosia 🇨🇾\n\nKirálysírok és római mozaikok Páfoszban, a Kék Lagúna hajóval, Aphrodité sziklája naplementekor, festett templomok a Tróodoszban, végül Limassol és a kettéosztott Nicosia. 230 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #ciprus #páfosz #limassol #útiterv",
+ "fb_szoveg": "7 nap Ciprus: Páfosz, Tróodosz, Limassol és Nicosia 🇨🇾\n\nPáfosz, Tróodosz, Limassol és Nicosia. 230 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/ciprus\nEz a 7 napos út: https://wayziotravel.hu/utak/ciprus/ciprus-izelito",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🏛️ Páfosz: https://www.getyourguide.com/s/?q=Paphos archaeological park&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n💙 Kék Lagúna: https://www.getyourguide.com/s/?q=Paphos Blue Lagoon cruise&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n⛰️ Tróodosz: https://www.getyourguide.com/s/?q=Troodos villages tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "230 000 Ft",
+ "terkep": {
+  "iso": "CYP",
+  "sorrend": [
+   "Páfosz",
+   "Tróodosz",
+   "Limassol",
+   "Nicosia"
+  ],
+  "kor": false,
+  "varosok": {
+   "Páfosz": [
+    34.77,
+    32.42,
+    -14,
+    -26,
+    "start"
+   ],
+   "Tróodosz": [
+    34.93,
+    32.86,
+    20,
+    10,
+    "start"
+   ],
+   "Limassol": [
+    34.68,
+    33.04,
+    0,
+    44,
+    "middle"
+   ],
+   "Nicosia": [
+    35.17,
+    33.36,
+    22,
+    10,
+    "start"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 9476494,
+   "pos": "50% 50%",
+   "alcim": "Páfosz · Tróodosz · Limassol · Nicosia"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "7 nap · 1 bázis",
+   "szoveg": "Páfoszban laksz, innen indulnak a kirándulások a hegyekbe, Limassolba és a végén Nicosiába. Larnakáról repülsz haza.",
+   "w": 800,
+   "h": 800
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 7 nap",
+   "napok": [
+    [
+     "1",
+     "Érkezés",
+     "Transzfer Páfoszba, kikötői séta."
+    ],
+    [
+     "2",
+     "Páfosz",
+     "Királysírok, római mozaikok."
+    ],
+    [
+     "3",
+     "Akamasz-félsziget",
+     "Kék Lagúna hajóval, Aphrodité fürdője."
+    ],
+    [
+     "4",
+     "Aphrodité sziklája",
+     "Petra tou Romiou naplementekor, strand."
+    ],
+    [
+     "5",
+     "Tróodosz",
+     "Festett templomok, hegyi falvak, borászat."
+    ],
+    [
+     "6",
+     "Limassol és Kourion",
+     "Ókori színház a tenger felett, Limassol óvárosa."
+    ],
+    [
+     "7",
+     "Nicosia, hazautazás",
+     "A kettéosztott főváros, majd hazautazás."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 34972092,
+   "pos": "50% 50%",
+   "nap": "1–4. nap",
+   "nev": "PÁFOSZ",
+   "jelmondat": "Királysírok, mozaikok és kikötő",
+   "honnan": "Budapestről repülővel",
+   "ido": "~3 óra",
+   "meret": 250
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 25587814,
+   "pos": "50% 50%",
+   "cim": "Páfosz",
+   "bevezeto": "Páfosz a bázisod: a kikötő, az ókori romok és a nyugati part strandjai.",
+   "sorok": [
+    [
+     "Királysírok",
+     "Sziklába vájt sírok a tengerparton."
+    ],
+    [
+     "Római mozaikok",
+     "A régészeti park villáinak padlómozaikjai."
+    ],
+    [
+     "Kikötő",
+     "Az erőd és esti séta a parton."
+    ]
+   ],
+   "extra_cim": "Jó tudni",
+   "extra": "Páfosz régészeti parkja a királysírokkal együtt <b>UNESCO-világörökség</b>."
+  },
+  {
+   "tipus": "duo",
+   "cim": "A part",
+   "elemek": [
+    {
+     "kep": 6190823,
+     "pos": "50% 50%",
+     "cimke": "3. nap",
+     "nev": "AKAMASZ",
+     "szoveg": "Hajóval a Kék Lagúnához."
+    },
+    {
+     "kep": 16538827,
+     "pos": "50% 50%",
+     "cimke": "4. nap",
+     "nev": "PETRA TOU ROMIOU",
+     "szoveg": "Aphrodité sziklája naplementekor."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 13799165,
+   "pos": "50% 50%",
+   "nap": "5. nap",
+   "nev": "TRÓODOSZ",
+   "jelmondat": "Festett templomok és hegyi falvak",
+   "honnan": "Páfoszból autóval",
+   "ido": "~1,5 óra",
+   "meret": 240
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Mikor menj?",
+     "Áprilistól októberig strandidő, de télen is sok a napsütés."
+    ],
+    [
+     "Bérautó",
+     "Kell, és bal oldali közlekedés van."
+    ],
+    [
+     "Nicosia",
+     "Az átkelőnél útlevél vagy személyi kell az északi részre."
+    ],
+    [
+     "Repülés",
+     "Páfoszba érkezel, Larnakáról repülsz haza."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 30563689,
+   "pos": "50% 50%",
+   "benne": [
+    "Budapest–Páfosz és Larnaka–Budapest repülőjegy, feladott poggyásszal",
+    "6 éjszaka szállás reggelivel",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

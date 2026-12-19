@@ -1,0 +1,201 @@
+{
+ "slug": "maldiv-8",
+ "orszag": "Maldív-szigetek",
+ "orszag_nagy": "MALDÍV",
+ "napok": 8,
+ "ut": "Helyi szigetek",
+ "ut_link": "https://wayziotravel.hu/utak/maldiv-szigetek/helyi-szigetek",
+ "orszag_link": "https://wayziotravel.hu/utak/maldiv-szigetek",
+ "ig_szoveg": "8 nap Maldív-szigetek kedvezőbb áron: helyi szigetek, homokpad és sznorkel 🇲🇻\n\nMaafushi és Thoddoo helyi szigetein laksz, közben sznorkelezel teknősökkel, piknikezel egy homokpadon, és egy napra egy luxusresortba is bejutsz. 480 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #maldívszigetek #maldív #maafushi #útiterv",
+ "fb_szoveg": "8 nap Maldív-szigetek kedvezőbb áron: helyi szigetek, homokpad és sznorkel 🇲🇻\n\nHelyi szigetek, sznorkel, homokpad és egy resortnap. 480 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/maldiv-szigetek\nEz a 8 napos út: https://wayziotravel.hu/utak/maldiv-szigetek/helyi-szigetek",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🐢 Sznorkel: https://www.getyourguide.com/s/?q=Maafushi snorkeling&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🏝️ Homokpad: https://www.getyourguide.com/s/?q=Maafushi sandbank&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🌴 Resortnap: https://www.getyourguide.com/s/?q=Maldives resort day pass&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "480 000 Ft",
+ "terkep": {
+  "iso": "MDV_K",
+  "sorrend": [
+   "Malé",
+   "Maafushi",
+   "Thoddoo"
+  ],
+  "kor": true,
+  "varosok": {
+   "Malé": [
+    4.175,
+    73.509,
+    26,
+    10,
+    "start"
+   ],
+   "Maafushi": [
+    3.942,
+    73.49,
+    0,
+    44,
+    "middle"
+   ],
+   "Thoddoo": [
+    4.437,
+    72.96,
+    0,
+    -26,
+    "middle"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 17329323,
+   "pos": "50% 50%",
+   "alcim": "Malé · Maafushi · Homokpad · Thoddoo"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "8 nap · 3 sziget",
+   "szoveg": "Maléból gyorshajóval mész Maafushira, innen indulnak a hajós programok. Utána Thoddoo következik, végül vissza Maléba.",
+   "w": 800,
+   "h": 800
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 8 nap",
+   "napok": [
+    [
+     "1",
+     "Érkezés",
+     "Gyorshajó Maafushira."
+    ],
+    [
+     "2",
+     "Sznorkel",
+     "Teknősök és dajkacápák."
+    ],
+    [
+     "3",
+     "Homokpad",
+     "Piknik egy lakatlan homokpadon."
+    ],
+    [
+     "4",
+     "Resortnap",
+     "Napijegy egy luxusresortba."
+    ],
+    [
+     "5",
+     "Thoddoo",
+     "Görögdinnye-ültetvények, fehér strand."
+    ],
+    [
+     "6–7",
+     "Pihenés",
+     "Delfines naplemente."
+    ],
+    [
+     "8",
+     "Hazautazás",
+     "Gyorshajó Maléba."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 39554659,
+   "pos": "50% 50%",
+   "nap": "1–4. nap",
+   "nev": "MAAFUSHI",
+   "jelmondat": "Helyi sziget fehér stranddal",
+   "honnan": "Maléból gyorshajóval",
+   "ido": "~45 perc",
+   "meret": 220
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 36633713,
+   "pos": "50% 50%",
+   "cim": "Maafushi",
+   "bevezeto": "Maafushi az egyik legismertebb helyi sziget: vendégházak, strand és rengeteg hajós kirándulás.",
+   "sorok": [
+    [
+     "Sznorkel",
+     "Teknősök és dajkacápák a korallok között."
+    ],
+    [
+     "Homokpad",
+     "Piknik egy lakatlan homokpadon."
+    ],
+    [
+     "Resortnap",
+     "Napijegy egy luxusresortba."
+    ]
+   ],
+   "extra_cim": "Jó tudni",
+   "extra": "A helyi szigeteken <b>nincs alkohol</b>, és a falvakban illik vállat, térdet takarni. A turistastrandokon ez nem gond."
+  },
+  {
+   "tipus": "duo",
+   "cim": "A tenger",
+   "elemek": [
+    {
+     "kep": 19896439,
+     "pos": "50% 50%",
+     "cimke": "2. nap",
+     "nev": "SZNORKEL",
+     "szoveg": "Teknősök és dajkacápák."
+    },
+    {
+     "kep": 40635835,
+     "pos": "50% 50%",
+     "cimke": "3. nap",
+     "nev": "HOMOKPAD",
+     "szoveg": "Piknik a semmi közepén."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 2769361,
+   "pos": "50% 50%",
+   "nap": "5–7. nap",
+   "nev": "THODDOO",
+   "jelmondat": "Görögdinnye-ültetvények és fehér strand",
+   "honnan": "Maléból gyorshajóval",
+   "ido": "~1,5 óra",
+   "meret": 230
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Mikor menj?",
+     "Novembertől áprilisig, ekkor van a száraz évszak."
+    ],
+    [
+     "Miért helyi sziget?",
+     "Ugyanaz a tenger, mint a resortoknál, sokkal kedvezőbb szállással."
+    ],
+    [
+     "Repülés",
+     "Kb. 12 óra egy átszállással, Bécsből, mert onnan olcsóbb."
+    ],
+    [
+     "Hajók",
+     "A gyorshajók menetrend szerint járnak, ezt előre beosztjuk."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 20739075,
+   "pos": "50% 50%",
+   "benne": [
+    "Bécs–Malé retúr repülőjegy, feladott poggyásszal",
+    "7 éjszaka szállás reggelivel",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

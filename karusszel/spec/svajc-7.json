@@ -1,0 +1,199 @@
+{
+ "slug": "svajc-7",
+ "orszag": "Svájc",
+ "orszag_nagy": "SVÁJC",
+ "napok": 7,
+ "ut": "Svájc klasszikus",
+ "ut_link": "https://wayziotravel.hu/utak/svajc/svajc-klasszikus",
+ "orszag_link": "https://wayziotravel.hu/utak/svajc",
+ "ig_szoveg": "7 nap Svájc: Zürich, Luzern, Interlaken és Zermatt 🇨🇭\n\nZürich óvárosa, a Kápolnahíd és a Pilatus Luzernben, Lauterbrunnen völgye és a Jungfraujoch Interlakenből, végül a Matterhorn Zermattban. 360 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #svájc #luzern #zermatt #útiterv",
+ "fb_szoveg": "7 nap Svájc: Zürich, Luzern, Interlaken és Zermatt 🇨🇭\n\nZürich, Luzern, Interlaken és Zermatt panorámavonatokkal. 360 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/svajc\nEz a 7 napos út: https://wayziotravel.hu/utak/svajc/svajc-klasszikus",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🌉 Luzern: https://www.getyourguide.com/s/?q=Lucerne Pilatus&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🏔️ Jungfraujoch: https://www.getyourguide.com/s/?q=Jungfraujoch&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n⛰️ Gornergrat: https://www.getyourguide.com/s/?q=Gornergrat Zermatt&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "360 000 Ft",
+ "terkep": {
+  "iso": "CHE",
+  "sorrend": [
+   "Zürich",
+   "Luzern",
+   "Interlaken",
+   "Zermatt"
+  ],
+  "kor": false,
+  "varosok": {
+   "Zürich": [
+    47.38,
+    8.54,
+    22,
+    10,
+    "start"
+   ],
+   "Luzern": [
+    47.05,
+    8.31,
+    22,
+    10,
+    "start"
+   ],
+   "Interlaken": [
+    46.69,
+    7.86,
+    -22,
+    10,
+    "end"
+   ],
+   "Zermatt": [
+    46.02,
+    7.75,
+    22,
+    10,
+    "start"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 38558928,
+   "pos": "50% 50%",
+   "alcim": "Zürich · Luzern · Interlaken · Zermatt"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "7 nap · 4 állomás",
+   "szoveg": "Zürichbe repülsz, vonattal mész Luzernbe, Interlakenbe és Zermattba, a végén vissza Zürichbe.",
+   "w": 800,
+   "h": 800
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 7 nap",
+   "napok": [
+    [
+     "1",
+     "Zürich",
+     "Óváros, tópart."
+    ],
+    [
+     "2–3",
+     "Luzern",
+     "Kápolnahíd, Pilatus vagy Rigi."
+    ],
+    [
+     "4–5",
+     "Interlaken",
+     "Lauterbrunnen völgye, Grindelwald First, Jungfraujoch."
+    ],
+    [
+     "6",
+     "Zermatt",
+     "Matterhorn, Gornergrat."
+    ],
+    [
+     "7",
+     "Hazautazás",
+     "Vonattal a reptérre."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 18429614,
+   "pos": "50% 50%",
+   "nap": "2–3. nap",
+   "nev": "LUZERN",
+   "jelmondat": "A Kápolnahíd és a tó",
+   "honnan": "Zürichből vonattal",
+   "ido": "~1 óra",
+   "meret": 250
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 41177946,
+   "pos": "50% 50%",
+   "cim": "Luzern",
+   "bevezeto": "Két nap Luzernben: az óváros a tóparton és egy hegy a város fölött.",
+   "sorok": [
+    [
+     "Kápolnahíd",
+     "Fedett fahíd a Reuss folyón, a víztoronnyal."
+    ],
+    [
+     "Pilatus vagy Rigi",
+     "Fogaskerekűvel fel a kilátóhegyre."
+    ],
+    [
+     "Tóparti óváros",
+     "Festett homlokzatok és terek."
+    ]
+   ],
+   "extra_cim": "Jó tudni",
+   "extra": "A hegyi vasutak egy része <b>a Swiss Travel Passszal csak kedvezményes</b>, nem ingyenes."
+  },
+  {
+   "tipus": "duo",
+   "cim": "Interlaken",
+   "elemek": [
+    {
+     "kep": 14529749,
+     "pos": "50% 50%",
+     "cimke": "4–5. nap",
+     "nev": "LAUTERBRUNNEN",
+     "szoveg": "A vízesések völgye."
+    },
+    {
+     "kep": 18498336,
+     "pos": "50% 50%",
+     "cimke": "4–5. nap",
+     "nev": "VÍZESÉSEK",
+     "szoveg": "Sziklafalakról zúduló patakok."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 29383067,
+   "pos": "50% 50%",
+   "nap": "6. nap",
+   "nev": "ZERMATT",
+   "jelmondat": "A Matterhorn és a Gornergrat",
+   "honnan": "Interlakenből vonattal",
+   "ido": "~2,5 óra",
+   "meret": 260
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Swiss Travel Pass",
+     "Vonatra, buszra, hajóra és sok hegyi vasútra jó: nálunk ez a közlekedés alapja."
+    ],
+    [
+     "Pénz",
+     "Svájc drága, az étkezés nincs benne az árban: ezzel számolj."
+    ],
+    [
+     "Időjárás",
+     "A hegyre csak tiszta időben menj, nézd meg reggel a webkamerákat."
+    ],
+    [
+     "Repülés",
+     "Kb. 1,5 óra közvetlen járattal."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 39876045,
+   "pos": "50% 50%",
+   "benne": [
+    "Budapest–Zürich retúr repülőjegy, feladott poggyásszal",
+    "6 éjszaka szállás reggelivel",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "slug": "korea-10",
+ "orszag": "Dél-Korea",
+ "orszag_nagy": "DÉL-KOREA",
+ "napok": 10,
+ "ut": "Korea klasszikus",
+ "ut_link": "https://wayziotravel.hu/utak/del-korea/korea-klasszikus",
+ "orszag_link": "https://wayziotravel.hu/utak/del-korea",
+ "ig_szoveg": "10 nap Dél-Korea: Szöul, Kjongdzsu és Puszan 🇰🇷\n\nPaloták hanbokban és teaházak Szöulban, a Namsan torony naplementekor, királysírok és hanok-szállás Kjongdzsuban, végül Puszan színes faluja és halpiaca. 530 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #délkorea #szöul #puszan #útiterv",
+ "fb_szoveg": "10 nap Dél-Korea: Szöul, Kjongdzsu és Puszan 🇰🇷\n\nSzöul, Kjongdzsu és Puszan KTX gyorsvasúttal. 530 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/del-korea\nEz a 10 napos út: https://wayziotravel.hu/utak/del-korea/korea-klasszikus",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🏯 Gyeongbokgung: https://www.getyourguide.com/s/?q=Gyeongbokgung palace hanbok&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🪖 DMZ: https://www.getyourguide.com/s/?q=DMZ tour from Seoul&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🎨 Gamcheon: https://www.getyourguide.com/s/?q=Busan Gamcheon culture village&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "530 000 Ft",
+ "terkep": {
+  "iso": "KOR",
+  "sorrend": [
+   "Szöul",
+   "Kjongdzsu",
+   "Puszan"
+  ],
+  "kor": false,
+  "varosok": {
+   "Szöul": [
+    37.57,
+    126.98,
+    24,
+    10,
+    "start"
+   ],
+   "Kjongdzsu": [
+    35.84,
+    129.21,
+    -24,
+    0,
+    "end"
+   ],
+   "Puszan": [
+    35.18,
+    129.08,
+    -24,
+    20,
+    "end"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 37821273,
+   "pos": "50% 50%",
+   "alcim": "Szöul · Kjongdzsu · Puszan"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "10 nap · 3 állomás",
+   "szoveg": "Szöulban négy napot töltesz, KTX-szel mész Kjongdzsuba, aztán Puszanba, a végén vonattal vissza Szöulba.",
+   "w": 800,
+   "h": 800
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 10 nap",
+   "napok": [
+    [
+     "1",
+     "Érkezés Szöulba",
+     "Este Myeongdong utcai étkei."
+    ],
+    [
+     "2",
+     "Paloták",
+     "Gyeongbokgung hanbokban, Bukchon hanokfalu, Insadong teaházai."
+    ],
+    [
+     "3",
+     "Modern Szöul",
+     "Gangnam, Hongdae, Namsan torony naplementekor."
+    ],
+    [
+     "4",
+     "DMZ vagy Bukhansan",
+     "Kirándulás a demilitarizált övezethez vagy túra a város fölötti hegyen."
+    ],
+    [
+     "5–6",
+     "Kjongdzsu",
+     "Királysírok, Bulguksa templom, éjszakai tó, hanok-szállás."
+    ],
+    [
+     "7–9",
+     "Puszan",
+     "Gamcheon kulturális falu, Haeundae strand, Jagalchi halpiac, tengerparti templom."
+    ],
+    [
+     "10",
+     "Hazautazás",
+     "Repülés Szöulon át."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 14264282,
+   "pos": "50% 50%",
+   "nap": "1–4. nap",
+   "nev": "SZÖUL",
+   "jelmondat": "Paloták, hanokfalu és modern negyedek",
+   "honnan": "Bécsből repülővel",
+   "ido": "~13 óra",
+   "meret": 260
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 36700007,
+   "pos": "50% 50%",
+   "cim": "Szöul",
+   "bevezeto": "Négy nap Szöulban: a régi paloták, a modern negyedek és egy kirándulás a városon kívülre.",
+   "sorok": [
+    [
+     "Gyeongbokgung",
+     "A legnagyobb királyi palota, hanbokban ingyen a belépés."
+    ],
+    [
+     "Bukchon",
+     "Hagyományos hanokházak a belváros közepén."
+    ],
+    [
+     "Namsan torony",
+     "Kilátás az egész városra naplementekor."
+    ]
+   ],
+   "extra_cim": "Jó tudni",
+   "extra": "A metró gyors és olcsó, <b>T-money kártyával</b> mindenhova eljutsz."
+  },
+  {
+   "tipus": "duo",
+   "cim": "A régi Szöul",
+   "elemek": [
+    {
+     "kep": 31743254,
+     "pos": "50% 50%",
+     "cimke": "2. nap",
+     "nev": "HANBOK",
+     "szoveg": "Hagyományos viselet a palotában."
+    },
+    {
+     "kep": 33148957,
+     "pos": "50% 50%",
+     "cimke": "2. nap",
+     "nev": "BUKCHON",
+     "szoveg": "Hanokfalu a belvárosban."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 19270867,
+   "pos": "50% 50%",
+   "nap": "5–6. nap",
+   "nev": "KJONGDZSU",
+   "jelmondat": "Királysírok és a Bulguksa templom",
+   "honnan": "Szöulból KTX-szel",
+   "ido": "~2 óra",
+   "meret": 220
+  },
+  {
+   "tipus": "kartya",
+   "kep": 37841923,
+   "pos": "50% 50%",
+   "nap": "7–9. nap",
+   "nev": "PUSZAN",
+   "jelmondat": "Színes falu, strand és halpiac",
+   "honnan": "Kjongdzsuból KTX-szel",
+   "ido": "~30 perc",
+   "meret": 260
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "T-money kártya",
+     "Ezzel fizetsz metrón, buszon és sok boltban: rögtön az elején vedd meg."
+    ],
+    [
+     "Mikor menj?",
+     "Tavasszal (cseresznyevirágzás) és ősszel a legszebb."
+    ],
+    [
+     "Hanbok",
+     "Ha hanbokban mész, a nagy palotákba ingyen jutsz be."
+    ],
+    [
+     "Repülés",
+     "Kb. 13 óra egy átszállással, Bécsből indulva."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 21576248,
+   "pos": "50% 50%",
+   "benne": [
+    "Bécs–Szöul retúr repülőjegy, feladott poggyásszal",
+    "9 éjszaka szállás reggelivel",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

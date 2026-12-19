@@ -1,0 +1,186 @@
+{
+ "slug": "krakko-5",
+ "orszag": "Lengyelország",
+ "orszag_nagy": "KRAKKÓ",
+ "napok": 5,
+ "ut": "Krakkó",
+ "ut_link": "https://wayziotravel.hu/utak/lengyelorszag/krakko",
+ "orszag_link": "https://wayziotravel.hu/utak/lengyelorszag",
+ "ig_szoveg": "5 nap Krakkó: óváros, Wieliczka, Auschwitz és Zakopane 🇵🇱\n\nFő tér, Wawel és a Kazimierz negyed, a wieliczkai sóbánya, vezetett látogatás Auschwitz-Birkenauban, végül Zakopane és a Tátra. 140 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #lengyelország #krakkó #zakopane #útiterv",
+ "fb_szoveg": "5 nap Krakkó: óváros, Wieliczka, Auschwitz és Zakopane 🇵🇱\n\nKrakkó, Wieliczka, Auschwitz és Zakopane. 140 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/lengyelorszag\nEz a 5 napos út: https://wayziotravel.hu/utak/lengyelorszag/krakko",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🧂 Wieliczka: https://www.getyourguide.com/s/?q=Wieliczka salt mine tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🕯️ Auschwitz-Birkenau: https://www.getyourguide.com/s/?q=Auschwitz Birkenau guided tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🏔️ Zakopane: https://www.getyourguide.com/s/?q=Zakopane day trip&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "140 000 Ft",
+ "terkep": {
+  "iso": "POL",
+  "sorrend": [
+   "Krakkó",
+   "Auschwitz",
+   "Zakopane"
+  ],
+  "kor": true,
+  "varosok": {
+   "Krakkó": [
+    50.06,
+    19.94,
+    24,
+    10,
+    "start"
+   ],
+   "Auschwitz": [
+    50.03,
+    19.2,
+    -20,
+    -16,
+    "end"
+   ],
+   "Zakopane": [
+    49.3,
+    19.95,
+    24,
+    10,
+    "start"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 18455116,
+   "pos": "50% 50%",
+   "alcim": "Krakkó · Wieliczka · Auschwitz · Zakopane"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "5 nap · 4 állomás",
+   "szoveg": "Krakkóban laksz, innen mész a sóbányába, Auschwitzba és az utolsó napon Zakopanéba.",
+   "w": 800,
+   "h": 800
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 5 nap",
+   "napok": [
+    [
+     "1–2",
+     "Krakkó",
+     "Fő tér, Wawel, Kazimierz zsidó negyed."
+    ],
+    [
+     "3",
+     "Wieliczka",
+     "Sóbánya és kápolnák a föld alatt."
+    ],
+    [
+     "4",
+     "Auschwitz-Birkenau",
+     "Emlékhely vezetett látogatással."
+    ],
+    [
+     "5",
+     "Zakopane, hazautazás",
+     "Gubałówka, Tátra, majd hazautazás."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 35804673,
+   "pos": "50% 50%",
+   "nap": "1–2. nap",
+   "nev": "KRAKKÓ",
+   "jelmondat": "Fő tér, Wawel és Kazimierz",
+   "honnan": "Budapestről repülővel",
+   "ido": "~1 óra",
+   "meret": 240
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 32031420,
+   "pos": "50% 50%",
+   "cim": "Krakkó",
+   "bevezeto": "Két nap az óvárosban: a Fő tér, a Wawel és a zsidó negyed.",
+   "sorok": [
+    [
+     "Fő tér",
+     "Európa egyik legnagyobb középkori tere a Mária-templommal."
+    ],
+    [
+     "Wawel",
+     "A királyi vár és a katedrális a Visztula partján."
+    ],
+    [
+     "Kazimierz",
+     "A régi zsidó negyed kávézókkal és zsinagógákkal."
+    ]
+   ],
+   "extra_cim": "Este",
+   "extra": "A Kazimierz negyed <b>esténként a város legélénkebb része</b>."
+  },
+  {
+   "tipus": "duo",
+   "cim": "Kirándulások",
+   "elemek": [
+    {
+     "kep": 37614850,
+     "pos": "50% 50%",
+     "cimke": "3. nap",
+     "nev": "WIELICZKA",
+     "szoveg": "Kápolnák sóból a föld alatt."
+    },
+    {
+     "kep": 38368287,
+     "pos": "50% 50%",
+     "cimke": "1–2. nap",
+     "nev": "WAWEL",
+     "szoveg": "A királyi vár télen."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 11029910,
+   "pos": "50% 50%",
+   "nap": "5. nap",
+   "nev": "ZAKOPANE",
+   "jelmondat": "Gubałówka és a Tátra",
+   "honnan": "Krakkóból busszal",
+   "ido": "~2 óra",
+   "meret": 240
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Auschwitz",
+     "Csak vezetett látogatással, előre foglalt időpontra mehetsz: hetekkel előtte foglald."
+    ],
+    [
+     "Wieliczka",
+     "A túra 2–3 órás, sok lépcsővel: kényelmes cipő kell."
+    ],
+    [
+     "Mikor menj?",
+     "Egész évben jó. Decemberben karácsonyi vásár van a Fő téren."
+    ],
+    [
+     "Repülés",
+     "Kb. 1 óra közvetlen járattal."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 37535983,
+   "pos": "50% 50%",
+   "benne": [
+    "Budapest–Krakkó retúr repülőjegy, feladott poggyásszal",
+    "4 éjszaka szállás reggelivel",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

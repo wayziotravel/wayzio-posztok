@@ -1,0 +1,178 @@
+{
+ "slug": "lappfold-5",
+ "orszag": "Finnország",
+ "orszag_nagy": "LAPPFÖLD",
+ "napok": 5,
+ "ut": "Lappföld",
+ "ut_link": "https://wayziotravel.hu/utak/finnorszag/lappfold",
+ "orszag_link": "https://wayziotravel.hu/utak/finnorszag",
+ "ig_szoveg": "5 nap Lappföld: Mikulásfalu, husky-szán és üvegiglu a sarkkörön 🇫🇮\n\nRovaniemi és a Mikulásfalu a sarkkörön, rénszarvasszán, husky-túra, esténként északifény-keresés, a végén egy éjszaka üvegigluban Leviben. 270 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #finnország #lappföld #rovaniemi #útiterv",
+ "fb_szoveg": "5 nap Lappföld: Mikulásfalu, husky-szán és üvegiglu a sarkkörön 🇫🇮\n\nMikulásfalu, rénszarvas- és kutyaszán, sarki fény és üvegiglu. 270 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/finnorszag\nEz a 5 napos út: https://wayziotravel.hu/utak/finnorszag/lappfold",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🎅 Mikulásfalu: https://www.getyourguide.com/s/?q=Santa Claus Village Rovaniemi&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🐕 Husky-túra: https://www.getyourguide.com/s/?q=Rovaniemi husky safari&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🌌 Sarki fény: https://www.getyourguide.com/s/?q=Rovaniemi northern lights&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🏂 Levi: https://www.getyourguide.com/s/?q=Levi Lapland&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "270 000 Ft",
+ "terkep": {
+  "iso": "FIN",
+  "sorrend": [
+   "Rovaniemi",
+   "Levi"
+  ],
+  "kor": false,
+  "varosok": {
+   "Rovaniemi": [
+    66.5,
+    25.73,
+    24,
+    10,
+    "start"
+   ],
+   "Levi": [
+    67.8,
+    24.81,
+    -24,
+    10,
+    "end"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 36211684,
+   "pos": "50% 50%",
+   "alcim": "Rovaniemi · Mikulásfalu · Husky · Levi"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "5 nap · 2 állomás",
+   "szoveg": "Rovaniemibe repülsz, innen indul a Mikulásfalu és a husky-túra. Utána Levibe mész, és Kittiläből repülsz haza.",
+   "w": 800,
+   "h": 800
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 5 nap",
+   "napok": [
+    [
+     "1",
+     "Érkezés",
+     "Rovaniemi, Arktikum."
+    ],
+    [
+     "2",
+     "Mikulásfalu",
+     "A sarkkör, rénszarvasszán."
+    ],
+    [
+     "3",
+     "Husky-túra",
+     "Kutyaszán, este északifény-keresés."
+    ],
+    [
+     "4–5",
+     "Levi, hazautazás",
+     "Üvegiglu, motoros szán, majd hazautazás."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 26926869,
+   "pos": "50% 50%",
+   "nap": "1–3. nap",
+   "nev": "ROVANIEMI",
+   "jelmondat": "Lappföld fővárosa a sarkkörön",
+   "honnan": "Budapestről repülővel",
+   "ido": "~2,5 óra",
+   "meret": 200
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 26926872,
+   "pos": "50% 50%",
+   "cim": "Rovaniemi",
+   "bevezeto": "Rovaniemi a bázisod az első napokra: innen minden program fél órán belül elérhető.",
+   "sorok": [
+    [
+     "Arktikum",
+     "Múzeum a sarkvidékről és a lappföldi életről."
+    ],
+    [
+     "Mikulásfalu",
+     "Itt húzódik a sarkkör, és itt találkozhatsz a Mikulással."
+    ],
+    [
+     "Rénszarvasszán",
+     "Szánkózás a havas erdőben."
+    ]
+   ],
+   "extra_cim": "Télen",
+   "extra": "Decemberben csak néhány óra a nappali fény, de <b>a hó és a sötét együtt adja a hangulatot</b>."
+  },
+  {
+   "tipus": "duo",
+   "cim": "Husky és sarki fény",
+   "elemek": [
+    {
+     "kep": 1755078,
+     "pos": "50% 50%",
+     "cimke": "3. nap",
+     "nev": "HUSKY-TÚRA",
+     "szoveg": "Kutyaszánnal a havas tájon."
+    },
+    {
+     "kep": 28763384,
+     "pos": "50% 50%",
+     "cimke": "Esténként",
+     "nev": "SARKI FÉNY",
+     "szoveg": "Északifény-keresés a sötét ég alatt."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 19142430,
+   "pos": "50% 50%",
+   "nap": "4–5. nap",
+   "nev": "LEVI",
+   "jelmondat": "Sípályák, motoros szán és üvegiglu",
+   "honnan": "Rovaniemiből",
+   "ido": "~2,5 óra",
+   "meret": 300
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Mikor menj?",
+     "Decembertől márciusig van biztosan hó, és ilyenkor elég sötét az éjszaka a sarki fényhez."
+    ],
+    [
+     "Öltözet",
+     "Réteges ruha, gyapjú alsó, vastag kesztyű: a túrák többsége ad meleg overallt."
+    ],
+    [
+     "Sarki fény",
+     "Nem garantált, ezért van több esténk is rá."
+    ],
+    [
+     "Repülés",
+     "Rovaniemibe érkezel, Kittiläből repülsz haza, így nem kell visszautazni."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 36072603,
+   "pos": "50% 50%",
+   "benne": [
+    "Budapest–Rovaniemi és Kittilä–Budapest repülőjegy, feladott poggyásszal",
+    "4 éjszaka szállás reggelivel",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

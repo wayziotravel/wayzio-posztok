@@ -1,0 +1,196 @@
+{
+ "slug": "lisszabon-7",
+ "orszag": "Portugália",
+ "orszag_nagy": "PORTUGÁLIA",
+ "napok": 7,
+ "ut": "Lisszabon és Porto",
+ "ut_link": "https://wayziotravel.hu/utak/portugalia/lisszabon-es-porto",
+ "orszag_link": "https://wayziotravel.hu/utak/portugalia",
+ "ig_szoveg": "7 nap Portugália: Lisszabon, Sintra és Porto 🇵🇹\n\nAlfama és fado este, a 28-as villamos, Belém és a pastel de nata, a Pena-palota Sintrában, végül Porto, borpincék és hajózás a Dourón. 240 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #portugália #lisszabon #porto #útiterv",
+ "fb_szoveg": "7 nap Portugália: Lisszabon, Sintra és Porto 🇵🇹\n\nLisszabon, Sintra és Porto vonattal. 240 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/portugalia\nEz a 7 napos út: https://wayziotravel.hu/utak/portugalia/lisszabon-es-porto",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🚋 Lisszabon: https://www.getyourguide.com/s/?q=Lisbon tram 28 tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🏰 Sintra: https://www.getyourguide.com/s/?q=Sintra Pena Palace&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🍷 Porto: https://www.getyourguide.com/s/?q=Porto wine cellar tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n⛵ Douro: https://www.getyourguide.com/s/?q=Douro valley cruise&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "240 000 Ft",
+ "terkep": {
+  "iso": "PRT_SZ",
+  "sorrend": [
+   "Lisszabon",
+   "Sintra",
+   "Porto"
+  ],
+  "kor": false,
+  "varosok": {
+   "Lisszabon": [
+    38.72,
+    -9.14,
+    22,
+    22,
+    "start"
+   ],
+   "Sintra": [
+    38.8,
+    -9.39,
+    -22,
+    0,
+    "end"
+   ],
+   "Porto": [
+    41.15,
+    -8.61,
+    22,
+    10,
+    "start"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 20197709,
+   "pos": "50% 50%",
+   "alcim": "Lisszabon · Sintra · Porto"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "7 nap · 3 állomás",
+   "szoveg": "Lisszabonba repülsz, egy napra Sintrába mész, aztán vonattal Portóba, és onnan repülsz haza.",
+   "w": 800,
+   "h": 800
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 7 nap",
+   "napok": [
+    [
+     "1",
+     "Érkezés Lisszabonba",
+     "Alfama, fado este."
+    ],
+    [
+     "2",
+     "Lisszabon",
+     "28-as villamos, Belém tornya, Jerónimos-kolostor, pastel de nata."
+    ],
+    [
+     "3",
+     "Lisszabon szabadon",
+     "LX Factory, Time Out piac, naplemente egy miradouróról."
+    ],
+    [
+     "4",
+     "Sintra",
+     "Pena-palota, Quinta da Regaleira, Cabo da Roca."
+    ],
+    [
+     "5–6",
+     "Porto",
+     "Ribeira, Livraria Lello, borpincék, hajózás a Douro völgyében."
+    ],
+    [
+     "7",
+     "Hazautazás",
+     "Repülés Portóból."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 16338751,
+   "pos": "50% 50%",
+   "nap": "1–3. nap",
+   "nev": "LISSZABON",
+   "jelmondat": "Villamosok, miradourók és fado",
+   "honnan": "Budapestről repülővel",
+   "ido": "~3,5 óra",
+   "meret": 210
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 18908575,
+   "pos": "50% 50%",
+   "cim": "Lisszabon",
+   "bevezeto": "Három nap Lisszabonban: az óváros, Belém és egy szabad nap a kedvenc negyedeidben.",
+   "sorok": [
+    [
+     "28-as villamos",
+     "A régi sárga villamos az óváros dombjain."
+    ],
+    [
+     "Belém",
+     "A torony, a Jerónimos-kolostor és a pastel de nata."
+    ],
+    [
+     "Alfama",
+     "A legrégebbi negyed, este fado."
+    ]
+   ],
+   "extra_cim": "Kóstold meg",
+   "extra": "A <b>pastel de nata</b> Belémben a leghíresebb, de minden pékségben kapsz."
+  },
+  {
+   "tipus": "duo",
+   "cim": "Belém és Sintra",
+   "elemek": [
+    {
+     "kep": 17165117,
+     "pos": "50% 50%",
+     "cimke": "2. nap",
+     "nev": "BELÉM",
+     "szoveg": "A torony a Tejo partján."
+    },
+    {
+     "kep": 5511316,
+     "pos": "50% 50%",
+     "cimke": "4. nap",
+     "nev": "PENA-PALOTA",
+     "szoveg": "A színes palota Sintra fölött."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 9138127,
+   "pos": "50% 50%",
+   "nap": "5–6. nap",
+   "nev": "PORTO",
+   "jelmondat": "Ribeira, borpincék és a Douro",
+   "honnan": "Lisszabonból vonattal",
+   "ido": "~3 óra",
+   "meret": 270
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Mikor menj?",
+     "Tavasszal és ősszel a legkellemesebb, de télen is enyhe."
+    ],
+    [
+     "Sintra",
+     "Korán indulj: délelőttre megtelnek a paloták."
+    ],
+    [
+     "Cipő",
+     "Lisszabon és Porto is dombos és macskaköves: kényelmes cipő kell."
+    ],
+    [
+     "Repülés",
+     "Lisszabonba érkezel, Portóból repülsz haza."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 35350369,
+   "pos": "50% 50%",
+   "benne": [
+    "Budapest–Lisszabon és Porto–Budapest repülőjegy, feladott poggyásszal",
+    "6 éjszaka szállás reggelivel",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}
