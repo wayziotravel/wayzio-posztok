@@ -13,7 +13,8 @@ def tetelek(nap):
     k = dt.date.fromisoformat(s["kezdes"]); n = s["naponta"]
     if nap < k: return []
     i0 = (nap - k).days * n
-    return [(j + 1, s["sor"][i0 + j]) for j in range(n) if i0 + j < len(s["sor"])]
+    # null = kihagyott hely (pl. amikor a sor kifogyott), azon a napon nincs poszt
+    return [(j + 1, s["sor"][i0 + j]) for j in range(n) if i0 + j < len(s["sor"]) and s["sor"][i0 + j]]
 
 if __name__ == "__main__":
     ki = pathlib.Path(sys.argv[1]); ma = dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).date()

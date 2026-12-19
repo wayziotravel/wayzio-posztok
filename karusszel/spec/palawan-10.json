@@ -1,0 +1,191 @@
+{
+ "slug": "palawan-10",
+ "orszag": "Fülöp-szigetek",
+ "orszag_nagy": "PALAWAN",
+ "napok": 10,
+ "ut": "Palawan",
+ "ut_link": "https://wayziotravel.hu/utak/fulop-szigetek/palawan",
+ "orszag_link": "https://wayziotravel.hu/utak/fulop-szigetek",
+ "ig_szoveg": "10 nap Palawan: El Nido lagúnái és Coron 🇵🇭\n\nHajós túrák El Nido lagúnáihoz, kajak, Nacpan strand, egész napos expedíciós hajóút Coronba, ott a Kayangan-tó és sznorkel a háborús roncsoknál. 510 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #fülöpszigetek #palawan #elnido #útiterv",
+ "fb_szoveg": "10 nap Palawan: El Nido lagúnái és Coron 🇵🇭\n\nEl Nido lagúnái, expedíciós hajóút és Coron. 510 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/fulop-szigetek\nEz a 10 napos út: https://wayziotravel.hu/utak/fulop-szigetek/palawan",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🛶 El Nido hajós túra: https://www.getyourguide.com/s/?q=El Nido island hopping&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n⛴️ El Nido–Coron: https://www.getyourguide.com/s/?q=El Nido to Coron expedition&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🤿 Coron: https://www.getyourguide.com/s/?q=Coron island hopping&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "510 000 Ft",
+ "terkep": {
+  "iso": "PHL",
+  "sorrend": [
+   "Manila",
+   "El Nido",
+   "Coron"
+  ],
+  "kor": false,
+  "varosok": {
+   "Manila": [
+    14.6,
+    120.98,
+    24,
+    10,
+    "start"
+   ],
+   "El Nido": [
+    11.18,
+    119.39,
+    -22,
+    10,
+    "end"
+   ],
+   "Coron": [
+    12.0,
+    120.2,
+    22,
+    10,
+    "start"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 35647704,
+   "pos": "50% 50%",
+   "alcim": "Manila · El Nido · Coron"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "10 nap · 3 állomás",
+   "szoveg": "Maniláról El Nidóba repülsz, öt napig a lagúnákat járod. Utána hajóval szigetről szigetre Coronba, végül Manilán át haza.",
+   "w": 800,
+   "h": 800
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 10 nap",
+   "napok": [
+    [
+     "1",
+     "Érkezés Manilába",
+     "Átszállás, éjszaka Manilában."
+    ],
+    [
+     "2–6",
+     "El Nido",
+     "Hajós túrák a lagúnákhoz, kajak, Nacpan strand, egy pihenőnap."
+    ],
+    [
+     "7",
+     "Hajóval Coronba",
+     "Egész napos expedíciós hajóút szigetek között."
+    ],
+    [
+     "8–9",
+     "Coron",
+     "Kayangan-tó, Barracuda-tó, sznorkel a háborús roncsoknál."
+    ],
+    [
+     "10",
+     "Hazautazás",
+     "Repülés Manilán át."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 35565212,
+   "pos": "50% 50%",
+   "nap": "2–6. nap",
+   "nev": "EL NIDO",
+   "jelmondat": "Lagúnák, mészkőszirtek és kajak",
+   "honnan": "Manilából repülővel",
+   "ido": "~1,5 óra",
+   "meret": 230
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 35652155,
+   "pos": "50% 50%",
+   "cim": "El Nido",
+   "bevezeto": "Öt nap El Nidóban: hajós túrák a lagúnákhoz, kajak, strandnap és egy teljes pihenőnap.",
+   "sorok": [
+    [
+     "Hajós túrák",
+     "Lagúnák és rejtett öblök a mészkőszirtek között."
+    ],
+    [
+     "Kajak",
+     "Evezés a kristálytiszta vízben."
+    ],
+    [
+     "Nacpan strand",
+     "Hosszú, fehér homokos strand."
+    ]
+   ],
+   "extra_cim": "Jó tudni",
+   "extra": "Az El Nidó-i hajós túrák <b>útvonalak szerint vannak elnevezve</b>, többet is kombinálhatsz."
+  },
+  {
+   "tipus": "duo",
+   "cim": "Hajóval Coronba",
+   "elemek": [
+    {
+     "kep": 37984728,
+     "pos": "50% 50%",
+     "cimke": "7. nap",
+     "nev": "EXPEDÍCIÓ",
+     "szoveg": "Egész napos hajóút szigetek között."
+    },
+    {
+     "kep": 15881765,
+     "pos": "50% 50%",
+     "cimke": "8–9. nap",
+     "nev": "KAYANGAN-TÓ",
+     "szoveg": "Türkiz tó a mészkőszirtek között."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 25533688,
+   "pos": "50% 50%",
+   "nap": "8–9. nap",
+   "nev": "CORON",
+   "jelmondat": "Tavak és sznorkel a háborús roncsoknál",
+   "honnan": "El Nidóból hajóval",
+   "ido": "egész nap",
+   "meret": 240
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Mikor menj?",
+     "Decembertől májusig a legszárazabb."
+    ],
+    [
+     "Hajós túrák",
+     "El Nidóban több útvonal közül választhatsz, ezeket előre foglaljuk."
+    ],
+    [
+     "Repülés",
+     "Kb. 17 óra egy-két átszállással, Bécsből indulva."
+    ],
+    [
+     "Pihenés",
+     "A hajós napok fárasztóak: az útban ezért van egy pihenőnap is."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 13256466,
+   "pos": "50% 50%",
+   "benne": [
+    "Bécs–Manila retúr repülőjegy, feladott poggyásszal",
+    "9 éjszaka szállás reggelivel",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

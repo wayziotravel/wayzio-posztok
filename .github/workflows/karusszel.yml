@@ -38,7 +38,13 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           CIM="Karusszel-sor: kevesebb mint egy hétre elég"
-          if [ -z "$(gh issue list --repo ${{ github.repository }} --state open --search "$CIM in:title" --json number --jq '.[].number')" ]; then
-            gh issue create --repo ${{ github.repository }} --title "$CIM" \
-              --body "A karusszel-sorban már csak kb. ${{ steps.keszlet.outputs.maradt_nap }} napnyi poszt van (utolsó nap: ${{ steps.keszlet.outputs.utolso }}). Új utakat kell a karusszel/sorrend.json végére tenni. Ha pótoltad, zárd le ezt az issue-t."
+          NAP="${{ steps.keszlet.outputs.maradt_nap }}"; UTOLSO="${{ steps.keszlet.outputs.utolso }}"
+          if [ "$NAP" = "0" ]; then UZENET="⚠️ A karusszel-sor ELFOGYOTT: ma már nem megy ki útvonal-karusszel. Új utakat kell a karusszel/sorrend.json végére tenni."
+          else UZENET="A karusszel-sorban már csak kb. $NAP napnyi poszt van (utolsó nap: $UTOLSO). Új utakat kell a karusszel/sorrend.json végére tenni."; fi
+          SZAM=$(gh issue list --repo ${{ github.repository }} --state open --search "$CIM in:title" --json number --jq '.[0].number // empty')
+          if [ -z "$SZAM" ]; then
+            gh issue create --repo ${{ github.repository }} --title "$CIM" --body "$UZENET Ha pótoltad, zárd le ezt az issue-t."
+          else
+            # minden nap új hozzászólás, hogy minden nap menjen e-mail-értesítés (nem csak az első napon)
+            gh issue comment "$SZAM" --repo ${{ github.repository }} --body "$UZENET"
           fi

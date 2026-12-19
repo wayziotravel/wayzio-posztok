@@ -1,0 +1,181 @@
+{
+ "slug": "zanzibar-7",
+ "orszag": "Zanzibár",
+ "orszag_nagy": "ZANZIBÁR",
+ "napok": 7,
+ "ut": "Zanzibár",
+ "ut_link": "https://wayziotravel.hu/utak/zanzibar/zanzibar",
+ "orszag_link": "https://wayziotravel.hu/utak/zanzibar",
+ "ig_szoveg": "7 nap Zanzibár: Stone Town, Nungwi és Paje 🇹🇿\n\nStone Town óvárosa és fűszerfarmja, strand és hajós kirándulás Nungwiból Mnembához, végül Paje, a The Rock étterem és a Jozani-erdő. 480 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #zanzibár #tanzánia #nungwi #útiterv",
+ "fb_szoveg": "7 nap Zanzibár: Stone Town, Nungwi és Paje 🇹🇿\n\nStone Town, Nungwi és Paje, félpanzióval. 480 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/zanzibar\nEz a 7 napos út: https://wayziotravel.hu/utak/zanzibar/zanzibar",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🌶️ Fűszerfarm: https://www.getyourguide.com/s/?q=Zanzibar spice tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🐬 Mnemba: https://www.getyourguide.com/s/?q=Mnemba island snorkeling&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🌳 Jozani-erdő: https://www.getyourguide.com/s/?q=Jozani forest&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "480 000 Ft",
+ "terkep": {
+  "iso": "ZANZ",
+  "sorrend": [
+   "Stone Town",
+   "Nungwi",
+   "Paje"
+  ],
+  "kor": false,
+  "varosok": {
+   "Stone Town": [
+    -6.162,
+    39.19,
+    22,
+    10,
+    "start"
+   ],
+   "Nungwi": [
+    -5.726,
+    39.298,
+    22,
+    10,
+    "start"
+   ],
+   "Paje": [
+    -6.268,
+    39.535,
+    0,
+    46,
+    "middle"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 9122382,
+   "pos": "50% 50%",
+   "alcim": "Stone Town · Nungwi · Paje"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "7 nap · 3 állomás",
+   "szoveg": "Stone Townba érkezel, onnan az északi Nungwiba mész, végül a keleti parton, Pajéban pihensz.",
+   "w": 800,
+   "h": 800
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 7 nap",
+   "napok": [
+    [
+     "1–2",
+     "Stone Town",
+     "Óváros, fűszerfarm, esti piac."
+    ],
+    [
+     "3–5",
+     "Nungwi",
+     "Strand, hajós kirándulás Mnembához, delfinek."
+    ],
+    [
+     "6–7",
+     "Paje, hazautazás",
+     "Kitesurf, The Rock étterem, Jozani-erdő."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 17931812,
+   "pos": "50% 50%",
+   "nap": "1–2. nap",
+   "nev": "STONE TOWN",
+   "jelmondat": "Óváros szűk utcákkal és fűszerpiaccal",
+   "honnan": "Budapestről repülővel",
+   "ido": "~11 óra",
+   "meret": 200
+  },
+  {
+   "tipus": "reszlet",
+   "kep": 37087447,
+   "pos": "50% 50%",
+   "cim": "Stone Town",
+   "bevezeto": "Az első két nap Stone Townban: az óváros, egy fűszerfarm és az esti piac.",
+   "sorok": [
+    [
+     "Óváros",
+     "Szűk utcák, faragott ajtók, régi kereskedőházak."
+    ],
+    [
+     "Fűszerfarm",
+     "Szegfűszeg, fahéj és vanília testközelből."
+    ],
+    [
+     "Esti piac",
+     "Utcai kaja a Forodhani-kertben."
+    ]
+   ],
+   "extra_cim": "Jó tudni",
+   "extra": "Zanzibár muszlim többségű: az óvárosban <b>illik vállat és térdet takarni</b>."
+  },
+  {
+   "tipus": "duo",
+   "cim": "Tenger és dhow",
+   "elemek": [
+    {
+     "kep": 37087422,
+     "pos": "50% 50%",
+     "cimke": "3–5. nap",
+     "nev": "HAJÓS NAP",
+     "szoveg": "Hajóval Mnembához, delfinekkel."
+    },
+    {
+     "kep": 10294334,
+     "pos": "50% 50%",
+     "cimke": "6–7. nap",
+     "nev": "THE ROCK",
+     "szoveg": "Étterem egy sziklán a tengerben."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 37087430,
+   "pos": "50% 50%",
+   "nap": "3–5. nap",
+   "nev": "NUNGWI",
+   "jelmondat": "Strand és naplemente az északi csúcson",
+   "honnan": "Stone Townból autóval",
+   "ido": "~1 óra",
+   "meret": 240
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Mikor menj?",
+     "Júniustól októberig és decembertől februárig a legszárazabb."
+    ],
+    [
+     "Ellátás",
+     "A szállás félpanziós, így a vacsorával sem kell törődnöd."
+    ],
+    [
+     "Paje",
+     "Apálykor messzire visszahúzódik a tenger: ez a kitesurf paradicsoma."
+    ],
+    [
+     "Repülés",
+     "Kb. 11 óra egy átszállással."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 5993374,
+   "pos": "50% 50%",
+   "benne": [
+    "Budapest–Zanzibár retúr repülőjegy, feladott poggyásszal",
+    "6 éjszaka szállás hotelekben félpanzióval",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}
