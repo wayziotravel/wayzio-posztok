@@ -1,0 +1,197 @@
+{
+ "slug": "malajzia-8",
+ "orszag": "Malajzia",
+ "orszag_nagy": "MALAJZIA",
+ "napok": 8,
+ "ut": "Langkawi és Perhentian",
+ "ut_link": "https://wayziotravel.hu/utak/malajzia/langkawi-es-perhentian",
+ "orszag_link": "https://wayziotravel.hu/utak/malajzia",
+ "ig_szoveg": "8 nap Malajzia: Langkawi és a Perhentian-szigetek 🇲🇾\n\nLangkawi függőhídja és mangroveerdeje, majd a Perhentian-szigetek kristálytiszta vize. 450 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #malajzia #langkawi #perhentian #útiterv",
+ "fb_szoveg": "8 nap Malajzia: Langkawi és a Perhentian-szigetek 🇲🇾\n\nLangkawi függőhídja és mangroveerdeje, majd a Perhentian-szigetek kristálytiszta vize. 450 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/malajzia\nEz a 8 napos út: https://wayziotravel.hu/utak/malajzia/langkawi-es-perhentian",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🚡 Langkawi: https://www.getyourguide.com/s/?q=Langkawi sky bridge&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🌿 Mangrove: https://www.getyourguide.com/s/?q=Langkawi mangrove tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "450 000 Ft",
+ "jarat": {
+  "honnan": [
+   "VIE",
+   "Bécs"
+  ],
+  "hova": [
+   "KUL",
+   "Kuala Lumpur"
+  ]
+ },
+ "terkep": {
+  "iso": "MYS_FELSZ",
+  "sorrend": [
+   "Kuala Lumpur",
+   "Langkawi",
+   "Perhentian"
+  ],
+  "kor": false,
+  "varosok": {
+   "Kuala Lumpur": [
+    3.14,
+    101.69,
+    -24,
+    12,
+    "end"
+   ],
+   "Langkawi": [
+    6.35,
+    99.8,
+    24,
+    10,
+    "start"
+   ],
+   "Perhentian": [
+    5.91,
+    102.74,
+    -24,
+    -20,
+    "end"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 38207224,
+   "pos": "50% 50%",
+   "alcim": "Kuala Lumpur · Langkawi · Perhentian"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "8 nap · 2 sziget",
+   "szoveg": "Egy nap Kuala Lumpurban, aztán Langkawi a nyugati parton, végül a Perhentian-szigetek keleten. Belföldi járattal és hajóval.",
+   "w": 800,
+   "h": 800
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 8 nap",
+   "napok": [
+    [
+     "1",
+     "Kuala Lumpur",
+     "Petronas-tornyok."
+    ],
+    [
+     "2",
+     "Langkawi",
+     "Felvonó és függőhíd."
+    ],
+    [
+     "3",
+     "Mangrove",
+     "Hajóval a mangroveerdőben."
+    ],
+    [
+     "4",
+     "Pihenés",
+     "Strand."
+    ],
+    [
+     "5",
+     "Perhentian",
+     "Átkelés a keleti partra."
+    ],
+    [
+     "6–7",
+     "Sznorkel",
+     "Kristálytiszta víz, zátonyok."
+    ],
+    [
+     "8",
+     "Hazautazás",
+     "Repülés Kuala Lumpurból."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 30575600,
+   "pos": "50% 50%",
+   "nap": "1. nap",
+   "nev": "KUALA LUMPUR",
+   "jelmondat": "A Petronas-tornyok városa",
+   "honnan": "Érkezés repülővel",
+   "ido": "~14 óra",
+   "meret": 190
+  },
+  {
+   "tipus": "kartya",
+   "kep": 33685658,
+   "pos": "50% 50%",
+   "nap": "2–4. nap",
+   "nev": "LANGKAWI",
+   "jelmondat": "Felvonó, függőhíd, mangrove",
+   "honnan": "Kuala Lumpurból repülővel",
+   "ido": "~1 óra",
+   "meret": 220
+  },
+  {
+   "tipus": "duo",
+   "cim": "Langkawi",
+   "elemek": [
+    {
+     "kep": 13066388,
+     "pos": "50% 50%",
+     "cimke": "2. nap",
+     "nev": "FELVONÓ",
+     "szoveg": "A hegyre a dzsungel fölött."
+    },
+    {
+     "kep": 32399927,
+     "pos": "50% 50%",
+     "cimke": "3–4. nap",
+     "nev": "PARTVIDÉK",
+     "szoveg": "Zöld szigetek és öblök."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 5444487,
+   "pos": "50% 50%",
+   "nap": "5–8. nap",
+   "nev": "PERHENTIAN",
+   "jelmondat": "Kristálytiszta víz a keleti parton",
+   "honnan": "Hajóval a partról",
+   "ido": "~30 perc",
+   "meret": 220
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Mikor menj?",
+     "Januártól májusig; novembertől februárig a keleti part esős."
+    ],
+    [
+     "Vízum",
+     "Nem kell, 90 napig vízummentes; előtte MDAC-regisztráció."
+    ],
+    [
+     "Perhentian",
+     "Egyszerű szigetek, kevés autó: a hajó a fő közlekedés."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 5444614,
+   "pos": "50% 50%",
+   "benne": [
+    "Bécs–Kuala Lumpur retúr repülőjegy, feladott poggyásszal",
+    "7 éjszaka szállás reggelivel",
+    "Belföldi járatok",
+    "Hajótranszfer",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

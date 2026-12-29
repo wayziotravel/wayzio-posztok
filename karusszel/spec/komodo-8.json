@@ -1,0 +1,205 @@
+{
+ "slug": "komodo-8",
+ "orszag": "Indonézia",
+ "orszag_nagy": "KOMODO",
+ "napok": 8,
+ "ut": "Komodo és Flores",
+ "ut_link": "https://wayziotravel.hu/utak/indonezia/komodo-es-flores",
+ "orszag_link": "https://wayziotravel.hu/utak/indonezia",
+ "ig_szoveg": "8 nap Indonézia: hajóval a komodói varánuszokhoz 🇮🇩\n\nPadar kilátója, a komodói varánuszok, rózsaszín strand és sznorkel a nemzeti parkban, Baliról indulva. 610 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #komodo #indonézia #labuanbajo #útiterv",
+ "fb_szoveg": "8 nap Indonézia: hajóval a komodói varánuszokhoz 🇮🇩\n\nPadar kilátója, a komodói varánuszok, rózsaszín strand és sznorkel a nemzeti parkban, Baliról indulva. 610 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/indonezia\nEz a 8 napos út: https://wayziotravel.hu/utak/indonezia/komodo-es-flores",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🦎 Komodo: https://www.getyourguide.com/s/?q=Komodo boat tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🏝️ Padar: https://www.getyourguide.com/s/?q=Padar island tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "610 000 Ft",
+ "jarat": {
+  "honnan": [
+   "VIE",
+   "Bécs"
+  ],
+  "hova": [
+   "LBJ",
+   "Labuan Bajo"
+  ]
+ },
+ "terkep": {
+  "iso": "IDN_FLORES",
+  "sorrend": [
+   "Bali",
+   "Labuan Bajo",
+   "Padar",
+   "Komodo"
+  ],
+  "kor": false,
+  "varosok": {
+   "Bali": [
+    -8.65,
+    115.22,
+    0,
+    40,
+    "middle"
+   ],
+   "Labuan Bajo": [
+    -8.49,
+    119.89,
+    0,
+    -26,
+    "middle"
+   ],
+   "Padar": [
+    -8.65,
+    119.57,
+    0,
+    46,
+    "middle"
+   ],
+   "Komodo": [
+    -8.55,
+    119.45,
+    -24,
+    -10,
+    "end"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 37680404,
+   "pos": "50% 50%",
+   "alcim": "Bali · Labuan Bajo · Padar · Komodo"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "8 nap · hajóval",
+   "szoveg": "Baliról belföldi járattal Labuan Bajóba, onnan két napos hajótúra teljes ellátással Padarra és Komodóra, a végén vissza Balira.",
+   "w": 800,
+   "h": 800
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 8 nap",
+   "napok": [
+    [
+     "1",
+     "Bali",
+     "Érkezés, pihenés."
+    ],
+    [
+     "2",
+     "Labuan Bajo",
+     "Repülés Flores szigetére."
+    ],
+    [
+     "3",
+     "Padar",
+     "Napfelkelte a kilátópontnál."
+    ],
+    [
+     "4",
+     "Komodo",
+     "A komodói varánuszok."
+    ],
+    [
+     "5",
+     "Kanawa",
+     "Sznorkel a zátonyon."
+    ],
+    [
+     "6–7",
+     "Bali",
+     "Pihenés hazautazás előtt."
+    ],
+    [
+     "8",
+     "Hazautazás",
+     "Repülés Baliról."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 37875517,
+   "pos": "50% 50%",
+   "nap": "2. nap",
+   "nev": "LABUAN BAJO",
+   "jelmondat": "Kapu a Komodo Nemzeti Parkhoz",
+   "honnan": "Baliról repülővel",
+   "ido": "~1,5 óra",
+   "meret": 200
+  },
+  {
+   "tipus": "kartya",
+   "kep": 38647754,
+   "pos": "50% 50%",
+   "nap": "3. nap",
+   "nev": "PADAR",
+   "jelmondat": "Három öböl egyetlen kilátóból",
+   "honnan": "Hajóval",
+   "ido": "2 napos túra",
+   "meret": 220
+  },
+  {
+   "tipus": "duo",
+   "cim": "A hajóút",
+   "elemek": [
+    {
+     "kep": 33265887,
+     "pos": "50% 50%",
+     "cimke": "3. nap",
+     "nev": "PADAR ÖBLEI",
+     "szoveg": "A kilátóig vezető ösvényről látod a három öblöt."
+    },
+    {
+     "kep": 18340431,
+     "pos": "50% 50%",
+     "cimke": "5. nap",
+     "nev": "SZIGETEK",
+     "szoveg": "Apró szigetek és zátonyok a nemzeti parkban."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 40197845,
+   "pos": "50% 50%",
+   "nap": "4. nap",
+   "nev": "KOMODO",
+   "jelmondat": "A világ legnagyobb gyíkjai",
+   "honnan": "Hajóval Padarról",
+   "ido": "~1 óra",
+   "meret": 220
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Mikor menj?",
+     "Májustól októberig a legjobb, novembertől márciusig esős évszak."
+    ],
+    [
+     "Vízum",
+     "Kell, érkezéskor vagy online (e-VOA); Balin turistaadó."
+    ],
+    [
+     "Hajótúra",
+     "2 nap a fedélzeten, teljes ellátással."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 38330311,
+   "pos": "50% 50%",
+   "benne": [
+    "Bécs–Bali retúr repülőjegy, feladott poggyásszal",
+    "7 éjszaka szállás reggelivel",
+    "Belföldi járat Bali–Labuan Bajo",
+    "2 napos hajótúra teljes ellátással",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

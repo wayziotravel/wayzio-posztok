@@ -1,0 +1,185 @@
+{
+ "slug": "siargao-10",
+ "orszag": "Fülöp-szigetek",
+ "orszag_nagy": "FÜLÖP-SZIGETEK",
+ "napok": 10,
+ "ut": "Siargao és Bohol",
+ "ut_link": "https://wayziotravel.hu/utak/fulop-szigetek/siargao-es-bohol",
+ "orszag_link": "https://wayziotravel.hu/utak/fulop-szigetek",
+ "ig_szoveg": "10 nap Fülöp-szigetek: Bohol és Siargao 🇵🇭\n\nCsokoládé-dombok, koboldmakik, majd Siargao szörfös lagúnái és szigetei. 500 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #fülöpszigetek #siargao #bohol #útiterv",
+ "fb_szoveg": "10 nap Fülöp-szigetek: Bohol és Siargao 🇵🇭\n\nCsokoládé-dombok, koboldmakik, majd Siargao szörfös lagúnái és szigetei. 500 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/fulop-szigetek\nEz a 10 napos út: https://wayziotravel.hu/utak/fulop-szigetek/siargao-es-bohol",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🐒 Bohol: https://www.getyourguide.com/s/?q=Bohol countryside tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🏄 Siargao: https://www.getyourguide.com/s/?q=Siargao island hopping&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "500 000 Ft",
+ "jarat": {
+  "honnan": [
+   "VIE",
+   "Bécs"
+  ],
+  "hova": [
+   "MNL",
+   "Manila"
+  ]
+ },
+ "terkep": {
+  "iso": "PHL",
+  "sorrend": [
+   "Manila",
+   "Bohol",
+   "Siargao"
+  ],
+  "kor": false,
+  "varosok": {
+   "Manila": [
+    14.6,
+    120.98,
+    -24,
+    10,
+    "end"
+   ],
+   "Bohol": [
+    9.85,
+    124.14,
+    -24,
+    14,
+    "end"
+   ],
+   "Siargao": [
+    9.85,
+    126.05,
+    24,
+    -6,
+    "start"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 32156798,
+   "pos": "50% 50%",
+   "alcim": "Manila · Bohol · Siargao"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "10 nap · 2 sziget",
+   "szoveg": "Manila után Bohol csokoládé-dombjai és koboldmakijai, végül Siargao szörfös lagúnái. Belföldi járatokkal.",
+   "w": 700,
+   "h": 850
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 10 nap",
+   "napok": [
+    [
+     "1",
+     "Manila",
+     "Érkezés, Intramuros."
+    ],
+    [
+     "2–3",
+     "Bohol",
+     "Csokoládé-dombok, koboldmakik."
+    ],
+    [
+     "4–5",
+     "Panglao",
+     "Strand és sznorkel."
+    ],
+    [
+     "6–7",
+     "Siargao",
+     "Szörf és pálmás utak."
+    ],
+    [
+     "8",
+     "Szigettúra",
+     "Hajóval a környező szigetekre."
+    ],
+    [
+     "9",
+     "Sugba-lagúna",
+     "Kajak a türkiz lagúnán."
+    ],
+    [
+     "10",
+     "Hazautazás",
+     "Repülés Manilán át."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 36551247,
+   "pos": "50% 50%",
+   "nap": "2–5. nap",
+   "nev": "BOHOL",
+   "jelmondat": "Csokoládé-dombok és koboldmakik",
+   "honnan": "Manilából repülővel",
+   "ido": "~1,5 óra",
+   "meret": 220
+  },
+  {
+   "tipus": "kartya",
+   "kep": 38265496,
+   "pos": "50% 50%",
+   "nap": "6–9. nap",
+   "nev": "SIARGAO",
+   "jelmondat": "Szörfös sziget lagúnákkal",
+   "honnan": "Boholból repülővel",
+   "ido": "átszállással",
+   "meret": 220
+  },
+  {
+   "tipus": "duo",
+   "cim": "Bohol",
+   "elemek": [
+    {
+     "kep": 36023757,
+     "pos": "50% 50%",
+     "cimke": "2–3. nap",
+     "nev": "KOBOLDMAKI",
+     "szoveg": "A világ egyik legkisebb főemlőse."
+    },
+    {
+     "kep": 32156797,
+     "pos": "50% 50%",
+     "cimke": "2. nap",
+     "nev": "DOMBOK",
+     "szoveg": "Több mint ezer kúp alakú domb."
+    }
+   ]
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Mikor menj?",
+     "Decembertől májusig; júliustól októberig tájfunszezon."
+    ],
+    [
+     "Vízum",
+     "Nem kell, 30 napig; előtte eTravel-regisztráció."
+    ],
+    [
+     "Repülés",
+     "Kb. 17 óra egy-két átszállással."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 32156799,
+   "pos": "50% 50%",
+   "benne": [
+    "Bécs–Manila retúr repülőjegy, feladott poggyásszal",
+    "9 éjszaka szállás reggelivel",
+    "Belföldi járatok",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

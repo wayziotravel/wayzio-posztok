@@ -1,0 +1,175 @@
+{
+ "slug": "seychelle-7",
+ "orszag": "Seychelle-szigetek",
+ "orszag_nagy": "SEYCHELLE",
+ "napok": 7,
+ "ut": "Seychelle-ízelítő",
+ "ut_link": "https://wayziotravel.hu/utak/seychelle-szigetek/seychelle-izelito",
+ "orszag_link": "https://wayziotravel.hu/utak/seychelle-szigetek",
+ "ig_szoveg": "7 nap a Seychelle-szigeteken: Mahé, Praslin és La Digue 🇸🇨\n\nHárom sziget egy héten: Mahé öblei, a Vallée de Mai Praslinon és La Digue gránitsziklás Anse Source d'Argent strandja. 450 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #seychelleszigetek #ladigue #trópusinyaralás #útiterv",
+ "fb_szoveg": "7 nap a Seychelle-szigeteken: Mahé, Praslin és La Digue 🇸🇨\n\nHárom sziget egy héten: Mahé öblei, a Vallée de Mai Praslinon és La Digue gránitsziklás Anse Source d'Argent strandja. 450 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/seychelle-szigetek\nEz a 7 napos út: https://wayziotravel.hu/utak/seychelle-szigetek/seychelle-izelito",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🌴 Praslin: https://www.getyourguide.com/s/?q=Vallee de Mai Praslin&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n⛵ La Digue: https://www.getyourguide.com/s/?q=La Digue tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "450 000 Ft",
+ "jarat": {
+  "honnan": [
+   "VIE",
+   "Bécs"
+  ],
+  "hova": [
+   "SEZ",
+   "Mahé"
+  ]
+ },
+ "terkep": {
+  "iso": "SYC_BELSO",
+  "sorrend": [
+   "Mahé",
+   "Praslin",
+   "La Digue"
+  ],
+  "kor": false,
+  "varosok": {
+   "Mahé": [
+    -4.62,
+    55.45,
+    -26,
+    12,
+    "end"
+   ],
+   "Praslin": [
+    -4.33,
+    55.73,
+    0,
+    -30,
+    "middle"
+   ],
+   "La Digue": [
+    -4.36,
+    55.84,
+    26,
+    12,
+    "start"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 37541494,
+   "pos": "50% 50%",
+   "alcim": "Mahé · Praslin · La Digue"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "7 nap · 3 sziget",
+   "szoveg": "Mahén kezdesz, aztán komppal Praslinra, onnan tovább La Digue-re. Kényelmes tempó: két kompút az egész héten.",
+   "w": 800,
+   "h": 800
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 7 nap",
+   "napok": [
+    [
+     "1–2",
+     "Mahé",
+     "Victoria piaca, Beau Vallon strandja."
+    ],
+    [
+     "3–5",
+     "Praslin",
+     "A Vallée de Mai pálmaerdeje és a szigetek strandjai."
+    ],
+    [
+     "6–7",
+     "La Digue",
+     "Anse Source d'Argent gránitsziklái, utána hazautazás."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 19730288,
+   "pos": "50% 50%",
+   "nap": "1–2. nap",
+   "nev": "MAHÉ",
+   "jelmondat": "A legnagyobb sziget, hegyekkel és a Beau Vallon öblével",
+   "honnan": "Érkezés repülővel",
+   "ido": "~12 óra",
+   "meret": 220
+  },
+  {
+   "tipus": "kartya",
+   "kep": 36643064,
+   "pos": "50% 50%",
+   "nap": "3–5. nap",
+   "nev": "PRASLIN",
+   "jelmondat": "Pálmaerdő és fehér homokos öblök",
+   "honnan": "Mahéról komppal",
+   "ido": "~1 óra",
+   "meret": 220
+  },
+  {
+   "tipus": "duo",
+   "cim": "A szigetek ikonjai",
+   "elemek": [
+    {
+     "kep": 13407922,
+     "pos": "50% 50%",
+     "cimke": "Mahé",
+     "nev": "BEAU VALLON",
+     "szoveg": "Hosszú, nyugodt öböl Mahé északi partján."
+    },
+    {
+     "kep": 31421280,
+     "pos": "50% 50%",
+     "cimke": "La Digue",
+     "nev": "GRÁNITSZIKLÁK",
+     "szoveg": "A Seychelle-szigetek legtöbbet fotózott partja."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 32544178,
+   "pos": "50% 50%",
+   "nap": "6–7. nap",
+   "nev": "LA DIGUE",
+   "jelmondat": "A híres gránitsziklás strand",
+   "honnan": "Praslinról komppal",
+   "ido": "~15 perc",
+   "meret": 200
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Mikor menj?",
+     "Április–május és október–november a legnyugodtabb, május–szeptember szelesebb."
+    ],
+    [
+     "Vízum",
+     "Nem kell, de indulás előtt online utazási engedélyt kérsz."
+    ],
+    [
+     "Repülés",
+     "Kb. 12 óra egy átszállással, Bécsből olcsóbb."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 30358266,
+   "pos": "50% 50%",
+   "benne": [
+    "Bécs–Mahé retúr repülőjegy, feladott poggyásszal",
+    "6 éjszaka szállás reggelivel",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

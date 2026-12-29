@@ -1,0 +1,218 @@
+{
+ "slug": "costarica-12",
+ "orszag": "Costa Rica",
+ "orszag_nagy": "COSTA RICA",
+ "napok": 12,
+ "ut": "Costa Rica klasszikus",
+ "ut_link": "https://wayziotravel.hu/utak/costa-rica/costa-rica-klasszikus",
+ "orszag_link": "https://wayziotravel.hu/utak/costa-rica",
+ "ig_szoveg": "12 nap Costa Rica: vulkán, felhőerdő, lajhárok 🇨🇷\n\nTortuguero csatornái, az Arenal vulkán, függőhidak Monteverdében és lajhárok Manuel Antonio strandja fölött. 800 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #costarica #arenal #lajhár #útiterv",
+ "fb_szoveg": "12 nap Costa Rica: vulkán, felhőerdő, lajhárok 🇨🇷\n\nTortuguero csatornái, az Arenal vulkán, függőhidak Monteverdében és lajhárok Manuel Antonio strandja fölött. 800 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/costa-rica\nEz a 12 napos út: https://wayziotravel.hu/utak/costa-rica/costa-rica-klasszikus",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🌋 Arenal: https://www.getyourguide.com/s/?q=Arenal volcano tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🦥 Manuel Antonio: https://www.getyourguide.com/s/?q=Manuel Antonio national park tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "800 000 Ft",
+ "jarat": {
+  "honnan": [
+   "VIE",
+   "Bécs"
+  ],
+  "hova": [
+   "SJO",
+   "San José"
+  ]
+ },
+ "terkep": {
+  "iso": "CRI",
+  "sorrend": [
+   "San José",
+   "Tortuguero",
+   "Arenal",
+   "Monteverde",
+   "Manuel Antonio"
+  ],
+  "kor": false,
+  "varosok": {
+   "San José": [
+    9.93,
+    -84.08,
+    24,
+    10,
+    "start"
+   ],
+   "Tortuguero": [
+    10.54,
+    -83.5,
+    0,
+    -26,
+    "middle"
+   ],
+   "Arenal": [
+    10.46,
+    -84.7,
+    0,
+    -26,
+    "middle"
+   ],
+   "Monteverde": [
+    10.3,
+    -84.82,
+    -24,
+    12,
+    "end"
+   ],
+   "Manuel Antonio": [
+    9.39,
+    -84.14,
+    -24,
+    14,
+    "end"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 13068955,
+   "pos": "50% 50%",
+   "alcim": "Tortuguero · Arenal · Monteverde · Manuel Antonio"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "12 nap · 4 régió",
+   "szoveg": "San José után a karibi oldalon Tortuguero csatornái, majd az Arenal vulkán, Monteverde felhőerdeje és Manuel Antonio strandja.",
+   "w": 800,
+   "h": 760
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 12 nap",
+   "napok": [
+    [
+     "1",
+     "San José",
+     "Érkezés."
+    ],
+    [
+     "2–3",
+     "Tortuguero",
+     "Csatornák hajóval, teknősök."
+    ],
+    [
+     "4–6",
+     "Arenal",
+     "A vulkán és a hőforrások."
+    ],
+    [
+     "7–8",
+     "Monteverde",
+     "Függőhidak a felhőerdőben."
+    ],
+    [
+     "9–11",
+     "Manuel Antonio",
+     "Lajhárok a strand fölött."
+    ],
+    [
+     "12",
+     "Hazautazás",
+     "Repülés San Joséból."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 39359344,
+   "pos": "50% 50%",
+   "nap": "2–3. nap",
+   "nev": "TORTUGUERO",
+   "jelmondat": "Csatornák a dzsungelben",
+   "honnan": "San Joséból transzferrel",
+   "ido": "fél nap",
+   "meret": 190
+  },
+  {
+   "tipus": "kartya",
+   "kep": 19344663,
+   "pos": "50% 50%",
+   "nap": "4–6. nap",
+   "nev": "ARENAL",
+   "jelmondat": "A vulkán lábánál",
+   "honnan": "Tortugueróból",
+   "ido": "egész nap",
+   "meret": 220
+  },
+  {
+   "tipus": "duo",
+   "cim": "Az állatok",
+   "elemek": [
+    {
+     "kep": 34524314,
+     "pos": "50% 50%",
+     "cimke": "9–11. nap",
+     "nev": "LAJHÁR",
+     "szoveg": "A fák lombjában alszanak a strand fölött."
+    },
+    {
+     "kep": 14371564,
+     "pos": "50% 50%",
+     "cimke": "7–8. nap",
+     "nev": "KOLIBRI",
+     "szoveg": "A felhőerdő apró lakói."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 16806198,
+   "pos": "50% 50%",
+   "nap": "7–8. nap",
+   "nev": "MONTEVERDE",
+   "jelmondat": "Függőhidak a felhőerdőben",
+   "honnan": "Arenalból",
+   "ido": "~3 óra",
+   "meret": 190
+  },
+  {
+   "tipus": "kartya",
+   "kep": 11181983,
+   "pos": "50% 50%",
+   "nap": "9–11. nap",
+   "nev": "MANUEL ANTONIO",
+   "jelmondat": "Strand a nemzeti parkban",
+   "honnan": "Monteverdéből",
+   "ido": "~4 óra",
+   "meret": 170
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Mikor menj?",
+     "Decembertől áprilisig száraz évszak; májustól novemberig zöldebb és olcsóbb."
+    ],
+    [
+     "Vízum",
+     "Nem kell, 90 napig vízummentes."
+    ],
+    [
+     "Közlekedés",
+     "Bérautó vagy transzferek az egész úton."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 37567180,
+   "pos": "50% 50%",
+   "benne": [
+    "Bécs–San José retúr repülőjegy, feladott poggyásszal",
+    "11 éjszaka szállás reggelivel",
+    "Bérautó vagy transzferek",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

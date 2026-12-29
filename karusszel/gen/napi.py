@@ -8,6 +8,13 @@ from render import render, ROOT
 
 REPO_RAW = "https://raw.githubusercontent.com/wayziotravel/wayzio-posztok/karusszel-kepek"
 
+def stilus_napra(nap):
+    """A sorrend.json 'stilusok' listája: [{"tol": "ÉÉÉÉ-HH-NN", "stilus": "utinaplo"}, …] – az utolsó, már elkezdődött érvényes."""
+    st = None
+    for x in json.load(open(ROOT / "sorrend.json")).get("stilusok", []):
+        if dt.date.fromisoformat(x["tol"]) <= nap: st = x["stilus"]
+    return st
+
 def tetelek(nap):
     s = json.load(open(ROOT / "sorrend.json"))
     k = dt.date.fromisoformat(s["kezdes"]); n = s["naponta"]
@@ -21,7 +28,7 @@ if __name__ == "__main__":
     for nap in (ma, ma + dt.timedelta(days=1)):
         for sorszam, slug in tetelek(nap):
             d = nap.isoformat(); out = ki / d / str(sorszam)
-            render(slug, out, d, sorszam, f"{REPO_RAW}/{d}/{sorszam}")
+            render(slug, out, d, sorszam, f"{REPO_RAW}/{d}/{sorszam}", stilus_napra(nap))
             print("kész:", d, sorszam, slug)
     for i, slug in enumerate(json.load(open(ROOT / "sorrend.json")).get("proba", []), 1):
         render(slug, ki / "proba" / str(i), "proba", i, f"{REPO_RAW}/proba/{i}")
