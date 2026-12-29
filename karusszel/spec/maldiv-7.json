@@ -1,0 +1,172 @@
+{
+ "slug": "maldiv-7",
+ "orszag": "Maldív-szigetek",
+ "orszag_nagy": "MALDÍV",
+ "napok": 7,
+ "ut": "Maldív pihenés",
+ "ut_link": "https://wayziotravel.hu/utak/maldiv-szigetek/maldiv-pihenes",
+ "orszag_link": "https://wayziotravel.hu/utak/maldiv-szigetek",
+ "ig_szoveg": "7 nap a Maldív-szigeteken: egy jól kiválasztott resort 🇲🇻\n\nVízi villa vagy tengerparti bungaló, sznorkel a ház zátonyán, delfines naplemente és egy homokpad. 670 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #maldívszigetek #vízivilla #trópusinyaralás #útiterv",
+ "fb_szoveg": "7 nap a Maldív-szigeteken: egy jól kiválasztott resort 🇲🇻\n\nVízi villa vagy tengerparti bungaló, sznorkel a ház zátonyán, delfines naplemente és egy homokpad. 670 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/maldiv-szigetek\nEz a 7 napos út: https://wayziotravel.hu/utak/maldiv-szigetek/maldiv-pihenes",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🐬 Delfinek: https://www.getyourguide.com/s/?q=Maldives dolphin cruise&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🤿 Sznorkel: https://www.getyourguide.com/s/?q=Maldives snorkeling&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "670 000 Ft",
+ "jarat": {
+  "honnan": [
+   "VIE",
+   "Bécs"
+  ],
+  "hova": [
+   "MLE",
+   "Malé"
+  ]
+ },
+ "terkep": {
+  "iso": "MDV_K",
+  "sorrend": [
+   "Malé",
+   "Resortsziget"
+  ],
+  "kor": false,
+  "varosok": {
+   "Malé": [
+    4.175,
+    73.509,
+    26,
+    10,
+    "start"
+   ],
+   "Resortsziget": [
+    4.4,
+    73.44,
+    0,
+    -28,
+    "middle"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 30037393,
+   "pos": "50% 50%",
+   "alcim": "Malé · Resortsziget"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "7 nap · 1 sziget",
+   "szoveg": "Malé reptere után hidroplán vagy gyorshajó a resortba. A maldív út lényege a szigetválasztás: ebben segítünk.",
+   "w": 700,
+   "h": 800
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 7 nap",
+   "napok": [
+    [
+     "1",
+     "Érkezés",
+     "Hidroplán vagy gyorshajó a resortba."
+    ],
+    [
+     "2–3",
+     "A ház zátonya",
+     "Sznorkel közvetlenül a szállásnál."
+    ],
+    [
+     "4",
+     "Delfines naplemente",
+     "Hajóút alkonyatkor."
+    ],
+    [
+     "5",
+     "Búvárkodás vagy spa",
+     "Ahogy kedved tartja."
+    ],
+    [
+     "6",
+     "Homokpad",
+     "Kirándulás egy homokpadra."
+    ],
+    [
+     "7",
+     "Hazautazás",
+     "Vissza Maléba."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 35746937,
+   "pos": "50% 50%",
+   "nap": "1–7. nap",
+   "nev": "VÍZI VILLA",
+   "jelmondat": "A lagúna fölé épített szállás",
+   "honnan": "Malé repteréről",
+   "ido": "gyorshajó vagy hidroplán",
+   "meret": 170
+  },
+  {
+   "tipus": "kartya",
+   "kep": 40635833,
+   "pos": "50% 50%",
+   "nap": "6. nap",
+   "nev": "HOMOKPAD",
+   "jelmondat": "Egy kis fehér sziget az óceán közepén",
+   "honnan": "A resortból hajóval",
+   "ido": "rövid út",
+   "meret": 220
+  },
+  {
+   "tipus": "duo",
+   "cim": "A szigeten",
+   "elemek": [
+    {
+     "kep": 29594597,
+     "pos": "50% 50%",
+     "cimke": "2–3. nap",
+     "nev": "SZNORKEL",
+     "szoveg": "A ház zátonya pár lépésre a szállástól."
+    },
+    {
+     "kep": 31417393,
+     "pos": "50% 50%",
+     "cimke": "6. nap",
+     "nev": "LAGÚNA",
+     "szoveg": "Türkiz víz, ameddig a szem ellát."
+    }
+   ]
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Mikor menj?",
+     "Decembertől áprilisig a legjobb; májustól októberig esősebb, de olcsóbb."
+    ],
+    [
+     "Vízum",
+     "Nem kell, érkezéskor 30 napra ingyenes; előtte IMUGA-űrlap."
+    ],
+    [
+     "Ellátás",
+     "Félpanzió vagy all inclusive, a szigeten kevés a más étterem."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 9149408,
+   "pos": "50% 50%",
+   "benne": [
+    "Bécs–Malé retúr repülőjegy, feladott poggyásszal",
+    "6 éjszaka resortban félpanzióval vagy all inclusive",
+    "Motorcsónak-transzfer a resortba és vissza",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

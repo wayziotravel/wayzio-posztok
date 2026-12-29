@@ -1,0 +1,199 @@
+{
+ "slug": "srilanka-8",
+ "orszag": "Srí Lanka",
+ "orszag_nagy": "SRÍ LANKA",
+ "napok": 8,
+ "ut": "Déli part",
+ "ut_link": "https://wayziotravel.hu/utak/sri-lanka/deli-part",
+ "orszag_link": "https://wayziotravel.hu/utak/sri-lanka",
+ "ig_szoveg": "8 nap Srí Lanka déli partján: Galle, Mirissa, Tangalle 🇱🇰\n\nHolland erőd Galle-ban, bálnalesés Mirissánál, gólyalábas halászok és pálmás öblök. 390 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #srílanka #mirissa #galle #útiterv",
+ "fb_szoveg": "8 nap Srí Lanka déli partján: Galle, Mirissa, Tangalle 🇱🇰\n\nHolland erőd Galle-ban, bálnalesés Mirissánál, gólyalábas halászok és pálmás öblök. 390 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/sri-lanka\nEz a 8 napos út: https://wayziotravel.hu/utak/sri-lanka/deli-part",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🐋 Mirissa: https://www.getyourguide.com/s/?q=Mirissa whale watching&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🏰 Galle: https://www.getyourguide.com/s/?q=Galle Fort tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "390 000 Ft",
+ "jarat": {
+  "honnan": [
+   "VIE",
+   "Bécs"
+  ],
+  "hova": [
+   "CMB",
+   "Colombo"
+  ]
+ },
+ "terkep": {
+  "iso": "LKA",
+  "sorrend": [
+   "Colombo",
+   "Galle",
+   "Mirissa",
+   "Tangalle"
+  ],
+  "kor": false,
+  "varosok": {
+   "Colombo": [
+    6.93,
+    79.86,
+    -24,
+    8,
+    "end"
+   ],
+   "Galle": [
+    6.03,
+    80.22,
+    -24,
+    14,
+    "end"
+   ],
+   "Mirissa": [
+    5.95,
+    80.46,
+    0,
+    46,
+    "middle"
+   ],
+   "Tangalle": [
+    6.02,
+    80.79,
+    24,
+    14,
+    "start"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 16508230,
+   "pos": "50% 50%",
+   "alcim": "Colombo · Galle · Mirissa · Tangalle"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "8 nap · a déli part",
+   "szoveg": "Colombóból privát sofőrrel a part mentén délre: Galle erődje, Mirissa bálnái, végül Tangalle csendes öblei.",
+   "w": 640,
+   "h": 900
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 8 nap",
+   "napok": [
+    [
+     "1",
+     "Érkezés",
+     "Colombo, transzfer délre."
+    ],
+    [
+     "2–3",
+     "Galle",
+     "Holland erőd és világítótorony."
+    ],
+    [
+     "4",
+     "Bálnalesés",
+     "Hajnalban hajóval."
+    ],
+    [
+     "5–6",
+     "Mirissa",
+     "Pálmás öblök."
+    ],
+    [
+     "7",
+     "Tangalle",
+     "Csendes strandok."
+    ],
+    [
+     "8",
+     "Hazautazás",
+     "Vissza Colombóba."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 38143955,
+   "pos": "50% 50%",
+   "nap": "2–3. nap",
+   "nev": "GALLE",
+   "jelmondat": "Erődfalak és világítótorony az óceán partján",
+   "honnan": "Colombóból autóval",
+   "ido": "~2 óra",
+   "meret": 220
+  },
+  {
+   "tipus": "kartya",
+   "kep": 35637889,
+   "pos": "50% 50%",
+   "nap": "4–6. nap",
+   "nev": "MIRISSA",
+   "jelmondat": "Pálmák, bálnák, kókuszdomb",
+   "honnan": "Galléból autóval",
+   "ido": "~45 perc",
+   "meret": 220
+  },
+  {
+   "tipus": "duo",
+   "cim": "A part ikonjai",
+   "elemek": [
+    {
+     "kep": 30076444,
+     "pos": "50% 50%",
+     "cimke": "Út közben",
+     "nev": "GÓLYALÁBAS HALÁSZOK",
+     "szoveg": "Halászat rudakon ülve a hullámok fölött."
+    },
+    {
+     "kep": 31564757,
+     "pos": "50% 50%",
+     "cimke": "5–6. nap",
+     "nev": "PÁLMADOMB",
+     "szoveg": "Mirissa leghíresebb kilátója."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 16508232,
+   "pos": "50% 50%",
+   "nap": "7–8. nap",
+   "nev": "TANGALLE",
+   "jelmondat": "Csendes, hosszú öblök",
+   "honnan": "Mirissából autóval",
+   "ido": "~1 óra",
+   "meret": 220
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Mikor menj?",
+     "Délen októbertől áprilisig; májustól szeptemberig monszun."
+    ],
+    [
+     "Vízum",
+     "ETA kell, online elektronikus beutazási engedély."
+    ],
+    [
+     "Közlekedés",
+     "Privát sofőr az egész úton."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 34861048,
+   "pos": "50% 50%",
+   "benne": [
+    "Bécs–Colombo retúr repülőjegy, feladott poggyásszal",
+    "7 éjszaka szállás reggelivel",
+    "Privát sofőr",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

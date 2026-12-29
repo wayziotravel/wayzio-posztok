@@ -1,0 +1,161 @@
+{
+ "slug": "puntacana-7",
+ "orszag": "Dominikai Köztársaság",
+ "orszag_nagy": "PUNTA CANA",
+ "napok": 7,
+ "ut": "Punta Cana",
+ "ut_link": "https://wayziotravel.hu/utak/dominikai-koztarsasag/punta-cana",
+ "orszag_link": "https://wayziotravel.hu/utak/dominikai-koztarsasag",
+ "ig_szoveg": "7 nap Punta Cana: all inclusive a Karib-tengeren 🇩🇴\n\nAll inclusive pihenés Punta Cana strandján, egy hajós nappal Saona szigetére. 680 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #puntacana #dominikaiköztársaság #allinclusive #útiterv",
+ "fb_szoveg": "7 nap Punta Cana: all inclusive a Karib-tengeren 🇩🇴\n\nAll inclusive pihenés Punta Cana strandján, egy hajós nappal Saona szigetére. 680 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/dominikai-koztarsasag\nEz a 7 napos út: https://wayziotravel.hu/utak/dominikai-koztarsasag/punta-cana",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n⛵ Saona: https://www.getyourguide.com/s/?q=Saona island tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n💧 Hoyo Azul: https://www.getyourguide.com/s/?q=Hoyo Azul Scape Park&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "680 000 Ft",
+ "jarat": {
+  "honnan": [
+   "VIE",
+   "Bécs"
+  ],
+  "hova": [
+   "PUJ",
+   "Punta Cana"
+  ]
+ },
+ "terkep": {
+  "iso": "DOM",
+  "sorrend": [
+   "Punta Cana",
+   "Saona"
+  ],
+  "kor": false,
+  "varosok": {
+   "Punta Cana": [
+    18.58,
+    -68.4,
+    -24,
+    -14,
+    "end"
+   ],
+   "Saona": [
+    18.16,
+    -68.73,
+    0,
+    44,
+    "middle"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 29798969,
+   "pos": "50% 50%",
+   "alcim": "Punta Cana · Saona"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "7 nap · all inclusive",
+   "szoveg": "Egy all inclusive bázis Punta Cana strandján, és egy hajós nap Saona szigetére. A többi a tiéd.",
+   "w": 860,
+   "h": 700
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 7 nap",
+   "napok": [
+    [
+     "1–3",
+     "Punta Cana",
+     "Strand, pihenés."
+    ],
+    [
+     "4",
+     "Saona",
+     "Hajóval a szigetre."
+    ],
+    [
+     "5",
+     "Hoyo Azul",
+     "Türkiz forrás egy sziklafal tövében."
+    ],
+    [
+     "6–7",
+     "Hazautazás",
+     "Utolsó strandnap, repülés."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 11227586,
+   "pos": "50% 50%",
+   "nap": "1–7. nap",
+   "nev": "PUNTA CANA",
+   "jelmondat": "Fehér homok és all inclusive",
+   "honnan": "Érkezés repülővel",
+   "ido": "~12 óra",
+   "meret": 220
+  },
+  {
+   "tipus": "kartya",
+   "kep": 7184629,
+   "pos": "50% 50%",
+   "nap": "4. nap",
+   "nev": "SAONA",
+   "jelmondat": "Pálmás strandok hajóval",
+   "honnan": "Punta Canából",
+   "ido": "hajós nap",
+   "meret": 220
+  },
+  {
+   "tipus": "duo",
+   "cim": "A strandok",
+   "elemek": [
+    {
+     "kep": 2646067,
+     "pos": "50% 50%",
+     "cimke": "1–3. nap",
+     "nev": "PÁLMÁK",
+     "szoveg": "Kókuszpálmák a fehér homokon."
+    },
+    {
+     "kep": 38376802,
+     "pos": "50% 50%",
+     "cimke": "4. nap",
+     "nev": "SAONA",
+     "szoveg": "Nyugodt, sekély víz a szigeten."
+    }
+   ]
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Mikor menj?",
+     "Novembertől májusig; augusztustól októberig hurrikánveszély."
+    ],
+    [
+     "Vízum",
+     "Nem kell, online e-ticketet töltesz ki."
+    ],
+    [
+     "Közlekedés",
+     "Transzfer és sofőr; bérautóval óvatosan."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 17077068,
+   "pos": "50% 50%",
+   "benne": [
+    "Bécs–Punta Cana retúr repülőjegy, feladott poggyásszal",
+    "6 éjszaka all inclusive resortban",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

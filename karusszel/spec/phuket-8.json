@@ -1,0 +1,205 @@
+{
+ "slug": "phuket-8",
+ "orszag": "Thaiföld",
+ "orszag_nagy": "THAIFÖLD",
+ "napok": 8,
+ "ut": "Phuket és Phi Phi",
+ "ut_link": "https://wayziotravel.hu/utak/thaifold/phuket-es-phi-phi",
+ "orszag_link": "https://wayziotravel.hu/utak/thaifold",
+ "ig_szoveg": "8 nap Thaiföld andamáni partján: Phuket, Phi Phi és Krabi 🇹🇭\n\nA James Bond-sziget, Phi Phi lagúnái és Krabi mészkősziklái egy út alatt, komppal szigetről szigetre. 490 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #thaiföld #phiphi #krabi #útiterv",
+ "fb_szoveg": "8 nap Thaiföld andamáni partján: Phuket, Phi Phi és Krabi 🇹🇭\n\nA James Bond-sziget, Phi Phi lagúnái és Krabi mészkősziklái egy út alatt, komppal szigetről szigetre. 490 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/thaifold\nEz a 8 napos út: https://wayziotravel.hu/utak/thaifold/phuket-es-phi-phi",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🚤 Phang Nga: https://www.getyourguide.com/s/?q=James Bond Island tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🏝️ Phi Phi: https://www.getyourguide.com/s/?q=Phi Phi islands tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "490 000 Ft",
+ "jarat": {
+  "honnan": [
+   "VIE",
+   "Bécs"
+  ],
+  "hova": [
+   "HKT",
+   "Phuket"
+  ]
+ },
+ "terkep": {
+  "iso": "THA",
+  "sorrend": [
+   "Phuket",
+   "Phang Nga",
+   "Phi Phi",
+   "Krabi"
+  ],
+  "kor": false,
+  "varosok": {
+   "Phuket": [
+    7.88,
+    98.39,
+    -24,
+    14,
+    "end"
+   ],
+   "Phang Nga": [
+    8.27,
+    98.5,
+    -24,
+    -14,
+    "end"
+   ],
+   "Phi Phi": [
+    7.74,
+    98.77,
+    10,
+    50,
+    "middle"
+   ],
+   "Krabi": [
+    8.06,
+    98.92,
+    24,
+    -4,
+    "start"
+   ]
+  },
+  "betumeret": 26
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 41748065,
+   "pos": "50% 50%",
+   "alcim": "Phuket · Phang Nga · Phi Phi · Krabi"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "8 nap · 4 állomás",
+   "szoveg": "Phuketből hajóval a Phang Nga-öbölbe, utána Phi Phi lagúnái, végül Krabi mészkősziklái. Szigetek között komppal és longtail hajóval.",
+   "w": 800,
+   "h": 800
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 8 nap",
+   "napok": [
+    [
+     "1",
+     "Phuket",
+     "Óváros, Kata strand."
+    ],
+    [
+     "2",
+     "Pihenés",
+     "Strand és masszázs."
+    ],
+    [
+     "3",
+     "Phang Nga-öböl",
+     "Hajóval a James Bond-szigethez."
+    ],
+    [
+     "4–5",
+     "Phi Phi",
+     "Lagúnák és sznorkel."
+    ],
+    [
+     "6",
+     "Bambusz-sziget",
+     "Fehér homok, hajós nap."
+    ],
+    [
+     "7",
+     "Krabi",
+     "Railay és Ao Nang sziklái."
+    ],
+    [
+     "8",
+     "Hazautazás",
+     "Repülés Phuketből."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 39408676,
+   "pos": "50% 50%",
+   "nap": "1–2. nap",
+   "nev": "PHUKET",
+   "jelmondat": "Színes óváros és hosszú strandok",
+   "honnan": "Érkezés repülővel",
+   "ido": "~11 óra",
+   "meret": 220
+  },
+  {
+   "tipus": "kartya",
+   "kep": 33053823,
+   "pos": "50% 50%",
+   "nap": "4–6. nap",
+   "nev": "PHI PHI",
+   "jelmondat": "Lagúnák, mészkősziklák, türkiz víz",
+   "honnan": "Phuketből komppal",
+   "ido": "~2 óra",
+   "meret": 220
+  },
+  {
+   "tipus": "duo",
+   "cim": "A hajós napok",
+   "elemek": [
+    {
+     "kep": 29275856,
+     "pos": "50% 50%",
+     "cimke": "3. nap",
+     "nev": "JAMES BOND-SZIGET",
+     "szoveg": "A Phang Nga-öböl leghíresebb sziklatornya."
+    },
+    {
+     "kep": 28581871,
+     "pos": "50% 50%",
+     "cimke": "4–5. nap",
+     "nev": "MAYA BAY",
+     "szoveg": "Longtail hajóval a Phi Phi Leh öbleibe."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 38066675,
+   "pos": "50% 50%",
+   "nap": "7–8. nap",
+   "nev": "KRABI",
+   "jelmondat": "Longtail hajók a Railay sziklái alatt",
+   "honnan": "Phi Phiről komppal",
+   "ido": "~1,5 óra",
+   "meret": 220
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Mikor menj?",
+     "Decembertől márciusig a legjobb, júniustól októberig esős évszak."
+    ],
+    [
+     "Vízum",
+     "Nem kell, 60 napig vízummentes; előtte digitális érkezési kártya."
+    ],
+    [
+     "Repülés",
+     "Kb. 11 óra, közvetlenül vagy egy átszállással."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 35125817,
+   "pos": "50% 50%",
+   "benne": [
+    "Bécs–Phuket retúr repülőjegy, feladott poggyásszal",
+    "7 éjszaka szállás reggelivel",
+    "Kompjegyek a szigetek között",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

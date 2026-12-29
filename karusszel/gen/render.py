@@ -154,10 +154,16 @@ async def _shots(htmlfile, outdir, n):
             tmp.unlink()
         await b.close()
 
-def render(slug, outdir, datum=None, sorszam=None, url_alap=None):
+def render(slug, outdir, datum=None, sorszam=None, url_alap=None, stilus=None):
     sp = json.load(open(ROOT / "spec" / f"{slug}.json"))
+    stilus = stilus or sp.get("stilus")
     outdir = pathlib.Path(outdir); outdir.mkdir(parents=True, exist_ok=True)
-    slides = [TIPUS[s["tipus"]](s, sp) for s in sp["diak"]]
+    tipus = dict(TIPUS)
+    if stilus:
+        from stilusok import STILUSOK
+        tipus.update(STILUSOK[stilus])
+    slides = [tipus[s["tipus"]](s, sp) for s in sp["diak"]]
+    slides = [x.replace("{{OLDAL}}", f"{i:02d} / {len(slides):02d}") for i, x in enumerate(slides, 1)]
     css = (GEN / "stilus.css").read_text()
     h = GEN / f"_{slug}.html"
     h.write_text(f"<!doctype html><html lang=hu><meta charset=utf-8><style>{css}</style><body>{''.join(slides)}</body></html>", encoding="utf-8")
@@ -168,7 +174,7 @@ def render(slug, outdir, datum=None, sorszam=None, url_alap=None):
           "kulcsszo": "ORSZÁG", "dia_db": n, "ig_szoveg": sp["ig_szoveg"], "fb_szoveg": sp["fb_szoveg"],
           "fb_komment1": sp["fb_komment1"], "fb_komment2": sp.get("fb_komment2", ""),
           "kepek": kepek, "ig_kepek": kepek[:10] if sp.get("ig_max10") else kepek,
-          "kepforras": "Pexels (" + ", ".join(str(x) for x in sp_ids(sp)) + ")"}
+          "stilus": stilus or "alap", "kepforras": "Pexels (" + ", ".join(str(x) for x in sp_ids(sp)) + ")"}
     for i, u in enumerate(kepek, 1): pj[f"kep{i}"] = u
     (outdir / "poszt.json").write_text(json.dumps(pj, ensure_ascii=False, indent=2), encoding="utf-8")
     return pj
@@ -182,5 +188,5 @@ def sp_ids(sp):
 
 if __name__ == "__main__":
     a = argparse.ArgumentParser(); a.add_argument("slug"); a.add_argument("ki")
-    a.add_argument("--datum"); a.add_argument("--sorszam", type=int); a.add_argument("--url-alap")
-    o = a.parse_args(); print(json.dumps(render(o.slug, o.ki, o.datum, o.sorszam, o.url_alap), ensure_ascii=False)[:300])
+    a.add_argument("--datum"); a.add_argument("--stilus"); a.add_argument("--sorszam", type=int); a.add_argument("--url-alap")
+    o = a.parse_args(); print(json.dumps(render(o.slug, o.ki, o.datum, o.sorszam, o.url_alap, o.stilus), ensure_ascii=False)[:300])

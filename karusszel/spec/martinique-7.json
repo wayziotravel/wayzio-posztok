@@ -1,0 +1,164 @@
+{
+ "slug": "martinique-7",
+ "orszag": "Martinique",
+ "orszag_nagy": "MARTINIQUE",
+ "napok": 7,
+ "ut": "Martinique",
+ "ut_link": "https://wayziotravel.hu/utak/martinique/martinique",
+ "orszag_link": "https://wayziotravel.hu/utak/martinique",
+ "ig_szoveg": "7 nap Martinique: francia hangulat a Karib-tengeren 🇲🇶\n\nLes Salines strandja, rumültetvények, a Montagne Pelée és Saint-Pierre, bérautóval körbe a szigeten. 610 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #martinique #karibitenger #trópusinyaralás #útiterv",
+ "fb_szoveg": "7 nap Martinique: francia hangulat a Karib-tengeren 🇲🇶\n\nLes Salines strandja, rumültetvények, a Montagne Pelée és Saint-Pierre, bérautóval körbe a szigeten. 610 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/martinique\nEz a 7 napos út: https://wayziotravel.hu/utak/martinique/martinique",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🐢 Teknősök: https://www.getyourguide.com/s/?q=Martinique snorkeling turtles&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🥃 Rum: https://www.getyourguide.com/s/?q=Martinique rum distillery tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "610 000 Ft",
+ "jarat": {
+  "honnan": [
+   "BUD",
+   "Budapest"
+  ],
+  "hova": [
+   "FDF",
+   "Martinique"
+  ]
+ },
+ "terkep": {
+  "iso": "MTQ",
+  "sorrend": [
+   "Fort-de-France",
+   "Les Trois-Îlets",
+   "Saint-Pierre",
+   "Sainte-Anne"
+  ],
+  "kor": false,
+  "varosok": {
+   "Fort-de-France": [
+    14.61,
+    -61.07,
+    24,
+    -6,
+    "start"
+   ],
+   "Les Trois-Îlets": [
+    14.54,
+    -61.04,
+    24,
+    14,
+    "start"
+   ],
+   "Saint-Pierre": [
+    14.74,
+    -61.18,
+    -24,
+    10,
+    "end"
+   ],
+   "Sainte-Anne": [
+    14.43,
+    -60.88,
+    -24,
+    14,
+    "end"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 33865577,
+   "pos": "50% 50%",
+   "alcim": "Fort-de-France · Les Trois-Îlets · Saint-Pierre · Sainte-Anne"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "7 nap · bérautóval",
+   "szoveg": "Francia elegancia a Karib-tengeren: bérautóval jársz körbe, délen strandok, északon a Montagne Pelée és Saint-Pierre.",
+   "w": 700,
+   "h": 800
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 7 nap",
+   "napok": [
+    [
+     "1–4",
+     "Les Trois-Îlets",
+     "Anse Noire sznorkel, teknősök Grande Anse-ban."
+    ],
+    [
+     "5",
+     "Észak",
+     "Saint-Pierre és a Montagne Pelée."
+    ],
+    [
+     "6–7",
+     "Sainte-Anne",
+     "Les Salines strandja, hazautazás."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 30521874,
+   "pos": "50% 50%",
+   "nap": "1–4. nap",
+   "nev": "TROIS-ÎLETS",
+   "jelmondat": "Öblök és teknősök",
+   "honnan": "Fort-de-France-ból",
+   "ido": "~30 perc",
+   "meret": 200
+  },
+  {
+   "tipus": "kartya",
+   "kep": 30521870,
+   "pos": "50% 50%",
+   "nap": "5. nap",
+   "nev": "SAINT-PIERRE",
+   "jelmondat": "Tengerparti templom a vulkán alatt",
+   "honnan": "Bérautóval",
+   "ido": "~1 óra",
+   "meret": 200
+  },
+  {
+   "tipus": "kartya",
+   "kep": 32692910,
+   "pos": "50% 50%",
+   "nap": "6–7. nap",
+   "nev": "SAINTE-ANNE",
+   "jelmondat": "Pálmás strandok délen",
+   "honnan": "Bérautóval",
+   "ido": "~45 perc",
+   "meret": 200
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Mikor menj?",
+     "Novembertől májusig; júniustól novemberig hurrikánszezon."
+    ],
+    [
+     "Beutazás",
+     "Francia terület, személyivel is mehetsz."
+    ],
+    [
+     "Repülés",
+     "Kb. 10 óra Párizson át."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 37175140,
+   "pos": "50% 50%",
+   "benne": [
+    "Budapest–Fort-de-France retúr repülőjegy, feladott poggyásszal",
+    "6 éjszaka szállás reggelivel",
+    "Bérautó",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

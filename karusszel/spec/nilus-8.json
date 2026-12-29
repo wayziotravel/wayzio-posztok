@@ -1,0 +1,190 @@
+{
+ "slug": "nilus-8",
+ "orszag": "Egyiptom",
+ "orszag_nagy": "EGYIPTOM",
+ "napok": 8,
+ "ut": "Kairó és a Nílus",
+ "ut_link": "https://wayziotravel.hu/utak/egyiptom/kairo-es-a-nilus",
+ "orszag_link": "https://wayziotravel.hu/utak/egyiptom",
+ "ig_szoveg": "8 nap Egyiptom: piramisok és hajóval a Níluson 🇪🇬\n\nGíza piramisai, a Nagy Egyiptomi Múzeum, majd hajóval a Níluson Luxortól Asszuánig. 400 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #egyiptom #nílus #piramisok #útiterv",
+ "fb_szoveg": "8 nap Egyiptom: piramisok és hajóval a Níluson 🇪🇬\n\nGíza piramisai, a Nagy Egyiptomi Múzeum, majd hajóval a Níluson Luxortól Asszuánig. 400 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/egyiptom\nEz a 8 napos út: https://wayziotravel.hu/utak/egyiptom/kairo-es-a-nilus",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🔺 Gíza: https://www.getyourguide.com/s/?q=Giza pyramids tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n⛵ Luxor: https://www.getyourguide.com/s/?q=Luxor Valley of the Kings tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "400 000 Ft",
+ "jarat": {
+  "honnan": [
+   "BUD",
+   "Budapest"
+  ],
+  "hova": [
+   "CAI",
+   "Kairó"
+  ]
+ },
+ "terkep": {
+  "iso": "EGY",
+  "sorrend": [
+   "Kairó",
+   "Luxor",
+   "Edfu",
+   "Asszuán"
+  ],
+  "kor": false,
+  "varosok": {
+   "Kairó": [
+    30.04,
+    31.24,
+    24,
+    6,
+    "start"
+   ],
+   "Luxor": [
+    25.69,
+    32.64,
+    -24,
+    8,
+    "end"
+   ],
+   "Edfu": [
+    24.98,
+    32.87,
+    24,
+    8,
+    "start"
+   ],
+   "Asszuán": [
+    24.09,
+    32.9,
+    -24,
+    10,
+    "end"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 31133003,
+   "pos": "50% 50%",
+   "alcim": "Kairó · Gíza · Luxor · Edfu · Asszuán"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "8 nap · 4 állomás",
+   "szoveg": "Kairóban kezdesz a piramisokkal, belföldi járattal Luxorba, onnan Nílus-hajóval Edfun át Asszuánig.",
+   "w": 800,
+   "h": 800
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 8 nap",
+   "napok": [
+    [
+     "1–3",
+     "Kairó",
+     "Gízai piramisok, Szfinx, Nagy Egyiptomi Múzeum, Khan el-Khalili."
+    ],
+    [
+     "4–5",
+     "Luxor",
+     "Karnak és a Királyok völgye."
+    ],
+    [
+     "6",
+     "Níluson",
+     "Hajóval Edfuig."
+    ],
+    [
+     "7–8",
+     "Asszuán",
+     "Philae temploma, hazautazás."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 36505454,
+   "pos": "50% 50%",
+   "nap": "1–3. nap",
+   "nev": "GÍZA",
+   "jelmondat": "A piramisok és a Szfinx",
+   "honnan": "Kairóból",
+   "ido": "~40 perc",
+   "meret": 200
+  },
+  {
+   "tipus": "kartya",
+   "kep": 41704574,
+   "pos": "50% 50%",
+   "nap": "4–5. nap",
+   "nev": "LUXOR",
+   "jelmondat": "Karnak oszlopcsarnoka",
+   "honnan": "Kairóból repülővel",
+   "ido": "~1 óra",
+   "meret": 220
+  },
+  {
+   "tipus": "duo",
+   "cim": "A Níluson",
+   "elemek": [
+    {
+     "kep": 39534628,
+     "pos": "50% 50%",
+     "cimke": "6. nap",
+     "nev": "FELUKKA",
+     "szoveg": "Hagyományos vitorlás a folyón."
+    },
+    {
+     "kep": 16535879,
+     "pos": "50% 50%",
+     "cimke": "7. nap",
+     "nev": "PHILAE",
+     "szoveg": "Templom egy szigeten Asszuánnál."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 32286115,
+   "pos": "50% 50%",
+   "nap": "7–8. nap",
+   "nev": "ASSZUÁN",
+   "jelmondat": "A Nílus legszebb szakasza",
+   "honnan": "Nílus-hajóval",
+   "ido": "~3 nap",
+   "meret": 220
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Mikor menj?",
+     "Októbertől májusig; nyáron Luxorban és Asszuánban 40 °C felett."
+    ],
+    [
+     "Vízum",
+     "Kell, online e-vízum vagy érkezéskor."
+    ],
+    [
+     "Napirend",
+     "Korán kelsz a hőség miatt, délben pihensz."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 19820463,
+   "pos": "50% 50%",
+   "benne": [
+    "Budapest–Kairó retúr repülőjegy, feladott poggyásszal",
+    "7 éjszaka szállás reggelivel",
+    "Belföldi járatok",
+    "Nílus-hajó teljes ellátással",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

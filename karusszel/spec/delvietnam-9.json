@@ -1,0 +1,186 @@
+{
+ "slug": "delvietnam-9",
+ "orszag": "Vietnam",
+ "orszag_nagy": "VIETNAM",
+ "napok": 9,
+ "ut": "Dél-Vietnam",
+ "ut_link": "https://wayziotravel.hu/utak/vietnam/del-vietnam",
+ "orszag_link": "https://wayziotravel.hu/utak/vietnam",
+ "ig_szoveg": "9 nap Dél-Vietnam: Saigon, Mekong és Phu Quoc 🇻🇳\n\nSaigon nyüzsgése, úszó piacok a Mekongon, majd pihenés Phu Quoc fehér strandjain. 440 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #vietnam #phuquoc #mekong #útiterv",
+ "fb_szoveg": "9 nap Dél-Vietnam: Saigon, Mekong és Phu Quoc 🇻🇳\n\nSaigon nyüzsgése, úszó piacok a Mekongon, majd pihenés Phu Quoc fehér strandjain. 440 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/vietnam\nEz a 9 napos út: https://wayziotravel.hu/utak/vietnam/del-vietnam",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🛶 Mekong: https://www.getyourguide.com/s/?q=Mekong Delta tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🏝️ Phu Quoc: https://www.getyourguide.com/s/?q=Phu Quoc island tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "440 000 Ft",
+ "jarat": {
+  "honnan": [
+   "BUD",
+   "Budapest"
+  ],
+  "hova": [
+   "SGN",
+   "Saigon"
+  ]
+ },
+ "terkep": {
+  "iso": "VNM",
+  "sorrend": [
+   "Ho Si Minh-város",
+   "Can Tho",
+   "Phu Quoc"
+  ],
+  "kor": false,
+  "varosok": {
+   "Ho Si Minh-város": [
+    10.82,
+    106.63,
+    24,
+    4,
+    "start"
+   ],
+   "Can Tho": [
+    10.03,
+    105.78,
+    24,
+    26,
+    "start"
+   ],
+   "Phu Quoc": [
+    10.23,
+    103.96,
+    -24,
+    10,
+    "end"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 35979708,
+   "pos": "50% 50%",
+   "alcim": "Saigon · Mekong-delta · Phu Quoc"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "9 nap · város, folyó, strand",
+   "szoveg": "Saigon nyüzsgése, aztán két nap a Mekong-deltában, végül belföldi járattal Phu Quoc fehér strandjaira.",
+   "w": 560,
+   "h": 900
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 9 nap",
+   "napok": [
+    [
+     "1–2",
+     "Saigon",
+     "Ben Thanh piac, háborús múzeum, Cu Chi alagutak."
+    ],
+    [
+     "3",
+     "Mekong-delta",
+     "Hajóval a csatornákon."
+    ],
+    [
+     "4",
+     "Can Tho",
+     "Úszó piac hajnalban."
+    ],
+    [
+     "5–8",
+     "Phu Quoc",
+     "Strandok és felvonó."
+    ],
+    [
+     "9",
+     "Hazautazás",
+     "Repülés Saigonon át."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 40767227,
+   "pos": "50% 50%",
+   "nap": "1–2. nap",
+   "nev": "SAIGON",
+   "jelmondat": "Robogók, piacok, éjszakai fények",
+   "honnan": "Érkezés repülővel",
+   "ido": "~15 óra",
+   "meret": 200
+  },
+  {
+   "tipus": "kartya",
+   "kep": 38593178,
+   "pos": "50% 50%",
+   "nap": "3–4. nap",
+   "nev": "MEKONG",
+   "jelmondat": "Úszó piacok és pálmás csatornák",
+   "honnan": "Saigonból autóval",
+   "ido": "~3 óra",
+   "meret": 220
+  },
+  {
+   "tipus": "duo",
+   "cim": "A Mekong-delta",
+   "elemek": [
+    {
+     "kep": 36713998,
+     "pos": "50% 50%",
+     "cimke": "3. nap",
+     "nev": "CSATORNÁK",
+     "szoveg": "Kis csónakkal a pálmaligetek között."
+    },
+    {
+     "kep": 36622643,
+     "pos": "50% 50%",
+     "cimke": "4. nap",
+     "nev": "A FOLYÓ",
+     "szoveg": "Élet a Mekong partján."
+    }
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 26742979,
+   "pos": "50% 50%",
+   "nap": "5–8. nap",
+   "nev": "PHU QUOC",
+   "jelmondat": "Fehér strandok és a tengeri felvonó",
+   "honnan": "Can Thóból repülővel",
+   "ido": "átszállással",
+   "meret": 200
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Mikor menj?",
+     "Februártól májusig vagy októbertől decemberig; a Tet (jan–feb) idején sok minden zárva."
+    ],
+    [
+     "Vízum",
+     "Kell, online e-vízum, 90 napig."
+    ],
+    [
+     "Repülés",
+     "Kb. 15 óra egy átszállással."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 12198347,
+   "pos": "50% 50%",
+   "benne": [
+    "Budapest–Ho Si Minh-város retúr repülőjegy, feladott poggyásszal",
+    "8 éjszaka szállás reggelivel",
+    "Belföldi járat",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

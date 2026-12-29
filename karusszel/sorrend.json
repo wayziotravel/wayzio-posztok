@@ -47,12 +47,49 @@
   "svajc-7",
   "mauritius-7",
   "ciprus-7",
-  "kambodzsa-7"
+  "kambodzsa-7",
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  "seychelle-7",
+  "phuket-8",
+  "barbados-7",
+  "komodo-8",
+  "nilus-8",
+  "maldiv-7",
+  "malajzia-8",
+  "puntacana-7",
+  "siargao-10",
+  "srilanka-8",
+  "costarica-12",
+  "delvietnam-9",
+  "jamaica-7",
+  "martinique-7"
  ],
  "proba": [
   "japan-7"
  ],
  "_proba": "A 'proba' utak a karusszel-kepek ág proba/<n>/ mappájába kerülnek, nem a napi sorba. Teszthez való.",
  "_kihagyva": "2026-12-08/1: a sor kifogyott, ez a hely üres maradt (a gorog-7 csak kitöltő, nem ment ki).",
- "_kihagyva_2": "2026-12-15/2 – 2026-12-19/1: a sor kifogyott, ezek a helyek üresek (null). Az új utak 2026-12-19 este indulnak."
+ "_kihagyva_2": "2026-12-15/2 – 2026-12-19/1: a sor kifogyott, ezek a helyek üresek (null). Az új utak 2026-12-19 este indulnak.",
+ "_kihagyva_3": "2026-12-26/2 – 2026-12-29/2: a sor kifogyott, ezek a helyek üresek (null). Az új, egzotikus utak 2026-12-30-án indulnak.",
+ "stilusok": [
+  {
+   "tol": "2026-12-30",
+   "stilus": "utinaplo"
+  },
+  {
+   "tol": "2027-01-06",
+   "stilus": "magazin"
+  },
+  {
+   "tol": "2027-01-13",
+   "stilus": "beszallo"
+  }
+ ],
+ "_stilusok": "Hetente váltakozó dizájn: utinaplo (világos, polaroid), magazin (teljes kép, balra zárt cím), beszallo (beszállókártya). A 'tol' naptól az adott stílus érvényes, amíg a következő el nem kezdődik."
 }

@@ -1,0 +1,170 @@
+{
+ "slug": "barbados-7",
+ "orszag": "Barbados",
+ "orszag_nagy": "BARBADOS",
+ "napok": 7,
+ "ut": "Barbados",
+ "ut_link": "https://wayziotravel.hu/utak/barbados/barbados",
+ "orszag_link": "https://wayziotravel.hu/utak/barbados",
+ "ig_szoveg": "7 nap Barbadoson: teknősök, rum és karibi strandok 🇧🇧\n\nA nyugati part nyugodt vize teknősökkel, rumlepárlók, Harrison's Cave és az atlanti oldal vad sziklái Bathshebánál. 610 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #barbados #karibitenger #trópusinyaralás #útiterv",
+ "fb_szoveg": "7 nap Barbadoson: teknősök, rum és karibi strandok 🇧🇧\n\nA nyugati part nyugodt vize teknősökkel, rumlepárlók, Harrison's Cave és az atlanti oldal vad sziklái Bathshebánál. 610 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/barbados\nEz a 7 napos út: https://wayziotravel.hu/utak/barbados/barbados",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🐢 Teknősök: https://www.getyourguide.com/s/?q=Barbados turtle snorkeling&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🥃 Rum: https://www.getyourguide.com/s/?q=Mount Gay rum tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "610 000 Ft",
+ "jarat": {
+  "honnan": [
+   "BUD",
+   "Budapest"
+  ],
+  "hova": [
+   "BGI",
+   "Barbados"
+  ]
+ },
+ "terkep": {
+  "iso": "BRB",
+  "sorrend": [
+   "Bridgetown",
+   "Nyugati part",
+   "Bathsheba"
+  ],
+  "kor": false,
+  "varosok": {
+   "Bridgetown": [
+    13.1,
+    -59.61,
+    -24,
+    24,
+    "end"
+   ],
+   "Nyugati part": [
+    13.19,
+    -59.64,
+    -24,
+    -10,
+    "end"
+   ],
+   "Bathsheba": [
+    13.21,
+    -59.52,
+    24,
+    10,
+    "start"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 30086886,
+   "pos": "50% 50%",
+   "alcim": "Bridgetown · Nyugati part · Bathsheba"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "7 nap · 1 bázis",
+   "szoveg": "Egy szállás a nyugati parton, innen jársz ki: Bridgetown óvárosa, a teknősök, Harrison's Cave és a vad keleti part Bathshebánál.",
+   "w": 800,
+   "h": 800
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 7 nap",
+   "napok": [
+    [
+     "1–2",
+     "Bridgetown",
+     "Óváros, Mount Gay rumlepárló."
+    ],
+    [
+     "3",
+     "Teknősök",
+     "Úszás teknősökkel a nyugati parton."
+    ],
+    [
+     "4",
+     "Keleti part",
+     "Bathsheba sziklái."
+    ],
+    [
+     "5",
+     "Harrison's Cave",
+     "Cseppkőbarlang a sziget közepén."
+    ],
+    [
+     "6",
+     "Oistins",
+     "Péntek esti halsütés a halászfaluban."
+    ],
+    [
+     "7",
+     "Hazautazás",
+     "Repülés Bridgetownból."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 32115340,
+   "pos": "50% 50%",
+   "nap": "1–2. nap",
+   "nev": "BRIDGETOWN",
+   "jelmondat": "Színes óváros és a rum hazája",
+   "honnan": "Érkezés repülővel",
+   "ido": "~13 óra",
+   "meret": 220
+  },
+  {
+   "tipus": "kartya",
+   "kep": 14250687,
+   "pos": "50% 50%",
+   "nap": "1–7. nap",
+   "nev": "NYUGATI PART",
+   "jelmondat": "Nyugodt, kristálytiszta víz",
+   "honnan": "A bázisod",
+   "ido": "—",
+   "meret": 170
+  },
+  {
+   "tipus": "kartya",
+   "kep": 35046488,
+   "pos": "50% 50%",
+   "nap": "4. nap",
+   "nev": "BATHSHEBA",
+   "jelmondat": "Az atlanti oldal vad sziklái",
+   "honnan": "A nyugati partról autóval",
+   "ido": "~45 perc",
+   "meret": 220
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Mikor menj?",
+     "Novembertől májusig a legjobb, júniustól novemberig hurrikánszezon."
+    ],
+    [
+     "Vízum",
+     "Nem kell, online érkezési űrlapot töltesz ki."
+    ],
+    [
+     "Közlekedés",
+     "Bérautó vagy taxi; bal oldali közlekedés."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 29097404,
+   "pos": "50% 50%",
+   "benne": [
+    "Budapest–Barbados retúr repülőjegy, feladott poggyásszal",
+    "6 éjszaka szállás reggelivel",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}

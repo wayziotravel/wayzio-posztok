@@ -1,0 +1,164 @@
+{
+ "slug": "jamaica-7",
+ "orszag": "Jamaica",
+ "orszag_nagy": "JAMAICA",
+ "napok": 7,
+ "ut": "Jamaica",
+ "ut_link": "https://wayziotravel.hu/utak/jamaica/jamaica",
+ "orszag_link": "https://wayziotravel.hu/utak/jamaica",
+ "ig_szoveg": "7 nap Jamaica: Negril és Ocho Rios 🇯🇲\n\nNegril hét mérföldes strandja és sziklái naplementekor, majd Ocho Rios Dunn's River-vízesése. 740 000 Ft-tól / fő.\n\nMentsd el, hogy meglegyen, amikor tervezel ✈️\nKommenteld, hogy ORSZÁG, és DM-ben elküldjük az összes útvonalunkat 👇\n\nFotók: Pexels\n#wayzio #jamaica #negril #karibitenger #útiterv",
+ "fb_szoveg": "7 nap Jamaica: Negril és Ocho Rios 🇯🇲\n\nNegril hét mérföldes strandja és sziklái naplementekor, majd Ocho Rios Dunn's River-vízesése. 740 000 Ft-tól / fő.\n\nLapozz végig, és mentsd el, ha egyszer te is mennél! 👇 A linkeket kommentben találod.\n\nFotók: Pexels",
+ "fb_komment1": "👉 Az összes útvonalunk ide: https://wayziotravel.hu/utak/jamaica\nEz a 7 napos út: https://wayziotravel.hu/utak/jamaica/jamaica",
+ "fb_komment2": "Programok és belépők az út állomásain 👇\n\n🌊 Ocho Rios: https://www.getyourguide.com/s/?q=Dunns River Falls tour&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn\n🌅 Negril: https://www.getyourguide.com/s/?q=Ricks Cafe Negril&partner_id=DZVBCYF&travel_agent=1&cmp=share_to_earn",
+ "ar": "740 000 Ft",
+ "jarat": {
+  "honnan": [
+   "BUD",
+   "Budapest"
+  ],
+  "hova": [
+   "MBJ",
+   "Montego Bay"
+  ]
+ },
+ "terkep": {
+  "iso": "JAM",
+  "sorrend": [
+   "Montego Bay",
+   "Negril",
+   "Ocho Rios"
+  ],
+  "kor": false,
+  "varosok": {
+   "Montego Bay": [
+    18.47,
+    -77.92,
+    0,
+    -26,
+    "middle"
+   ],
+   "Negril": [
+    18.27,
+    -78.35,
+    0,
+    44,
+    "middle"
+   ],
+   "Ocho Rios": [
+    18.41,
+    -77.1,
+    0,
+    44,
+    "middle"
+   ]
+  }
+ },
+ "diak": [
+  {
+   "tipus": "borito",
+   "kep": 11479765,
+   "pos": "50% 50%",
+   "alcim": "Montego Bay · Negril · Ocho Rios"
+  },
+  {
+   "tipus": "terkep",
+   "cim": "7 nap · 2 bázis",
+   "szoveg": "Montego Bayben landolsz, négy nap Negrilben a hét mérföldes strandon, aztán Ocho Rios és a Dunn's River-vízesés.",
+   "w": 860,
+   "h": 560
+  },
+  {
+   "tipus": "napok",
+   "cim": "Így néz ki a 7 nap",
+   "napok": [
+    [
+     "1–4",
+     "Negril",
+     "Seven Mile Beach, Rick's Café sziklaugrás."
+    ],
+    [
+     "5–6",
+     "Ocho Rios",
+     "Dunn's River-vízesés."
+    ],
+    [
+     "7",
+     "Hazautazás",
+     "Repülés Montego Bayből."
+    ]
+   ]
+  },
+  {
+   "tipus": "kartya",
+   "kep": 11479687,
+   "pos": "50% 50%",
+   "nap": "1–4. nap",
+   "nev": "NEGRIL",
+   "jelmondat": "Naplemente a sziklák fölött",
+   "honnan": "Montego Bayből autóval",
+   "ido": "~1,5 óra",
+   "meret": 220
+  },
+  {
+   "tipus": "kartya",
+   "kep": 30984391,
+   "pos": "50% 50%",
+   "nap": "5–7. nap",
+   "nev": "OCHO RIOS",
+   "jelmondat": "Zöld part és vízesések",
+   "honnan": "Negrilből autóval",
+   "ido": "~3 óra",
+   "meret": 200
+  },
+  {
+   "tipus": "duo",
+   "cim": "A part",
+   "elemek": [
+    {
+     "kep": 29273324,
+     "pos": "50% 50%",
+     "cimke": "Út közben",
+     "nev": "PELIKÁNOK",
+     "szoveg": "A karibi part állandó vendégei."
+    },
+    {
+     "kep": 16314764,
+     "pos": "50% 50%",
+     "cimke": "1–4. nap",
+     "nev": "STRAND",
+     "szoveg": "Pálmák közvetlenül a vízparton."
+    }
+   ]
+  },
+  {
+   "tipus": "tippek",
+   "tippek": [
+    [
+     "Mikor menj?",
+     "Novembertől májusig; júniustól novemberig hurrikánszezon."
+    ],
+    [
+     "Vízum",
+     "Nem kell."
+    ],
+    [
+     "Közlekedés",
+     "Sofőrrel; bal oldali közlekedés."
+    ]
+   ]
+  },
+  {
+   "tipus": "ar",
+   "kep": 28003666,
+   "pos": "50% 50%",
+   "benne": [
+    "Budapest–Montego Bay retúr repülőjegy, feladott poggyásszal",
+    "6 éjszaka szállás reggelivel",
+    "Személyre szabott napi útiterv és helyi tippek"
+   ]
+  },
+  {
+   "tipus": "cta"
+  }
+ ]
+}
